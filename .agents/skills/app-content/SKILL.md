@@ -13,7 +13,7 @@ Keine Klassenstufe in Texten. Orientierung ist die Lernlandkarte Chemie (`map/ch
 
 Kapitel `ketten`: `kohlenwasserstoffe-alkane` (Ich kann Alkane mit Molekülformel und Strukturformel darstellen und ihre homologe Reihe benennen.), `kunststoffe` (Ich kann Eigenschaften und Verwendung von Kunststoffen mit ihrem Bau aus Makromolekülen begründen.), dazu `eigenschaften-organischer-stoffe` auf der Seite `siedetemperatur`.
 Kapitel `gruppen`: `funktionelle-gruppen-und-stoffklassen` (Ich kann organische Stoffe an ihrer funktionellen Gruppe einer Stoffklasse zuordnen, etwa Alkanole.), `eigenschaften-organischer-stoffe` (Ich kann Siedetemperatur und Löslichkeit organischer Stoffe mit ihrer Molekülstruktur und den Wechselwirkungen zwischen den Molekülen erklären.).
-Seiten, Dateien und Übungs-IDs: Tabelle in `.vibe/plans/01-chemie-kohlenstoff.md`; Übungs-IDs hier nach dem Bau eintragen. `src/thema/` ist ein Platzhalter und wird ersetzt.
+Seiten, Dateien und Übungs-IDs: Tabelle in `.vibe/plans/01-chemie-kohlenstoff.md`; Gebaut: `ketten/das-brauchst-du` (self-test) und die Musterseite `ketten/alkane` mit den Übungen `beobachtung-oel`, `fehler-butan`, `name-formel`, `geknickte-kette`, `h-atome`, `c-atome`.
 
 ## Content structure
 
@@ -29,11 +29,11 @@ Aufgabenregeln: Plan, „Content method“. Muster: Formel aus Kettenlänge (`ge
 
 ## Figures
 
-Komponente `MolekuelBaukasten` (Plan); eigene SVG in `src/images/`. Marke über jedem Bild: Stoff grün, Teilchen blau, Formel violett, immer mit Wort. Atomfarben aus `konzepte/daten/elementfarben.yaml`, immer mit Symbol. `alt` und `caption` verraten keine Antwort.
+Komponente `MolekuelBaukasten` (Plan); eigene SVG in `src/images/`; `VersuchAnzeige` (C-02, Kopie mit zweiter Schicht `inhalt.oben`). Marke über jedem Bild: Stoff grün, Teilchen blau, Formel violett, immer mit Wort. Atomfarben aus `konzepte/daten/elementfarben.yaml`, immer mit Symbol. `alt` und `caption` verraten keine Antwort.
 
 ## Sources
 
-Lernlandkarte; Stoffwerte aus `konzepte/daten/stoffe.yaml` (vor Nutzung an der Quelle prüfen) und PubChem; Gefahren aus GESTIS (noch nicht abgeglichen). Geöffnete Quellen und Beleg je Versuch: Plan, „Notes“. Nur Geöffnetes nennen, Unbelegtes als „ungeprüft“ markieren. Keine Lernendendaten.
+Lernlandkarte; Stoffwerte aus `konzepte/daten/stoffe.yaml` (vor Nutzung an der Quelle prüfen) und PubChem; Gefahren aus Sicherheitsdatenblättern, ECHA oder RiSU (nie `gestis-api.dguv.de` oder fremde Token). Geöffnete Quellen und Beleg je Versuch: Plan, „Notes“. Nur Geöffnetes nennen, Unbelegtes als „ungeprüft“ markieren. Keine Lernendendaten.
 
 ## Adding a chapter or round
 

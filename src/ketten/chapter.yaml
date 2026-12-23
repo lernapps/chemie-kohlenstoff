@@ -1,3 +1,3 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: { de: Platzhalter, en: Placeholder }
-pages: [einstieg]
+title: { de: Ketten aus Kohlenstoff, en: Chains of carbon }
+pages: [das-brauchst-du, alkane]

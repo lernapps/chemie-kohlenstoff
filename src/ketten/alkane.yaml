@@ -1,0 +1,619 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Alkane bauen und benennen", "en": "Building and naming alkanes" },
+  "description":
+    {
+      "de": "Alkane im Baukasten bauen, ihre Formeln finden und die homologe Reihe benennen.",
+      "en": "Build alkanes, find their formulas and name the homologous series.",
+    },
+  "competencies": ["kohlenwasserstoffe-alkane"],
+  "blocks":
+    [
+      {
+        "type": "text",
+        "text":
+          {
+            "de": "Erdgas, Feuerzeuggas, Benzin: In allen stecken Stoffe aus Kohlenstoff und Wasserstoff. **Danach kannst du** solche Moleküle bauen, ihre Formeln angeben und sie benennen. Dafür brauchst du nur: Ein C-Atom hat vier Bindungen, ein H-Atom eine.",
+            "en": "Natural gas, lighter gas, petrol: all of them contain substances made of carbon and hydrogen. **Afterwards you can** build such molecules, give their formulas and name them. All you need: a C atom has four bonds, an H atom has one.",
+          },
+      },
+      {
+        "type": "section",
+        "id": "versuch",
+        "title": { "de": "Versuch: Öl und Wasser", "en": "Experiment: oil and water" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Paraffinöl ist ein klares, farbloses Öl. Was passiert, wenn man es mit Wasser schüttelt?",
+                  "en": "Paraffin oil is a clear, colourless oil. What happens if you shake it with water?",
+                },
+            },
+            {
+              "type": "vue-component",
+              "component": "VersuchAnzeige",
+              "props":
+                {
+                  "gefaess": "reagenzglas",
+                  "geraete": [],
+                  "sicherheit": ["schutzbrille"],
+                  "texte":
+                    {
+                      "bild":
+                        {
+                          "de": "Aufbau des Versuchs: ein Reagenzglas. Was man sieht, steht im Satz darunter.",
+                          "en": "Set-up of the experiment: a test tube. The sentence below says what you see.",
+                        },
+                      "ebene": { "de": "Stoff", "en": "Substance" },
+                      "schritt": { "de": "Schritt {n} von {m}:", "en": "Step {n} of {m}:" },
+                      "zurueck": { "de": "Zurück", "en": "Back" },
+                      "weiter": { "de": "Nächster Schritt", "en": "Next step" },
+                      "sicherheit": { "schutzbrille": { "de": "Schutzbrille tragen", "en": "Wear safety goggles" } },
+                    },
+                  "schritte":
+                    [
+                      {
+                        "satz": { "de": "Im Reagenzglas ist Wasser.", "en": "There is water in the test tube." },
+                        "inhalt": { "fluessig": 0.4, "farbe": "wasser" },
+                        "stand": {},
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Paraffinöl kommt dazu. Es bleibt oben. Du siehst zwei Schichten mit einer Grenze.",
+                            "en": "Paraffin oil is added. It stays on top. You see two layers with a boundary.",
+                          },
+                        "inhalt": { "fluessig": 0.4, "farbe": "wasser", "oben": 0.3, "obenFarbe": "farblos" },
+                        "stand": {},
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Das Glas wird verschlossen und kräftig geschüttelt. Alles ist trüb.",
+                            "en": "The tube is closed and shaken hard. Everything is cloudy.",
+                          },
+                        "inhalt": { "fluessig": 0.7, "farbe": "wasser", "trueb": true },
+                        "stand": {},
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Das Glas steht eine Weile still. Wieder siehst du zwei Schichten, das Öl oben.",
+                            "en": "The tube stands still for a while. Again you see two layers, with the oil on top.",
+                          },
+                        "inhalt": { "fluessig": 0.4, "farbe": "wasser", "oben": 0.3, "obenFarbe": "farblos" },
+                        "stand": {},
+                      },
+                    ],
+                },
+              "nojs":
+                {
+                  "de": "Bild: In einem Reagenzglas ist Wasser, darauf Paraffinöl. Es entstehen zwei Schichten. Nach kräftigem Schütteln ist alles trüb. Nach einer Weile Ruhe sind es wieder zwei Schichten, das Öl oben.",
+                  "en": "Picture: a test tube holds water with paraffin oil on top. There are two layers. After hard shaking everything is cloudy. After standing for a while there are two layers again, with the oil on top.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**So erklärst du es:** Öl und Wasser mischen sich nicht. Das Öl hat die kleinere Dichte, deshalb liegt es oben. Paraffinöl ist ein Gemisch. Seine Moleküle bestehen nur aus C- und H-Atomen. Wie sind solche Moleküle gebaut?",
+                  "en": "**How you explain it:** oil and water do not mix. The oil has the lower density, so it floats on top. Paraffin oil is a mixture. Its molecules consist only of C and H atoms. How are such molecules built?",
+                },
+            },
+            {
+              "type": "definition",
+              "term": { "de": "Kohlenwasserstoff", "en": "Hydrocarbon" },
+              "explanation":
+                {
+                  "de": "Ein Stoff, dessen Moleküle nur aus Kohlenstoff- und Wasserstoff-Atomen bestehen.",
+                  "en": "A substance whose molecules consist only of carbon and hydrogen atoms.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "modell",
+        "title": { "de": "Modell: der Baukasten", "en": "Model: the building set" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Stell dir C-Atome als Bausteine mit vier Steckplätzen vor. An die Plätze kommen weitere C-Atome. Alle freien Plätze füllt ein H-Atom. Echte Atome haben keine Stecker: Ein Strich steht für ein gemeinsames Elektronenpaar.",
+                  "en": "Think of C atoms as building bricks with four sockets. More C atoms plug into them. An H atom fills every free socket. Real atoms have no plugs: a line stands for a shared pair of electrons.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Das siehst du:** die Strukturformel, den Namen und die Summenformel. Sie zählt, wie viele Atome jeder Sorte das Molekül hat. **Das bedienst du:** „länger +“ und „− kürzer“. Baue Methan, Ethan und Propan. Zähle jedes Mal die H-Atome. Wie viele kommen mit jedem C-Atom dazu?",
+                  "en": "**What you see:** the structural formula, the name and the molecular formula. It counts how many atoms of each kind the molecule has. **What you operate:** “longer +” and “− shorter”. Build methane, ethane and propane. Count the H atoms each time. How many are added with every C atom?",
+                },
+            },
+            {
+              "type": "vue-component",
+              "component": "MolekuelBaukasten",
+              "props":
+                {
+                  "molekuele": { "data": "molekuele" },
+                  "start": { "kette": 1, "gruppe": "keine", "zweige": [] },
+                  "regler": ["kette"],
+                  "gruppen": ["keine"],
+                  "maxKette": 10,
+                  "ansichten": ["struktur", "summenformel"],
+                  "mitName": true,
+                  "leiter": "keine",
+                  "ebene": "formel",
+                  "texte":
+                    {
+                      "kette": { "de": "Kette", "en": "Chain" },
+                      "kuerzer": { "de": "− kürzer", "en": "− shorter" },
+                      "laenger": { "de": "länger +", "en": "longer +" },
+                      "zweigDazu": { "de": "Zweig dazu", "en": "Add a branch" },
+                      "zweigWeg": { "de": "Zweig weg", "en": "Remove branch" },
+                      "zweigOrt": { "de": "an C{n}", "en": "at C{n}" },
+                      "gruppe": { "de": "Gruppe am Kettenende", "en": "Group at the chain end" },
+                      "gruppeKeine": { "de": "keine (Alkan)", "en": "none (alkane)" },
+                      "gruppeOh": { "de": "-OH (Alkohol)", "en": "-OH (alcohol)" },
+                      "gruppeCho": { "de": "-CHO (Aldehyd)", "en": "-CHO (aldehyde)" },
+                      "gruppeCooh": { "de": "-COOH (Säure)", "en": "-COOH (acid)" },
+                      "zurueck": { "de": "Zurücksetzen", "en": "Reset" },
+                      "marke": { "de": "Formel", "en": "Formula" },
+                      "markeFormel": { "de": "Formel", "en": "Formula" },
+                      "markeStoff": { "de": "Stoff", "en": "Substance" },
+                      "summenformel": { "de": "Summenformel", "en": "Molecular formula" },
+                      "leiterTitel": { "de": "Siedetemperatur", "en": "Boiling temperature" },
+                      "leiterAchse": { "de": "Anzahl der C-Atome", "en": "Number of C atoms" },
+                      "siedeEinheit": { "de": "°C", "en": "°C" },
+                      "wasserGut": { "de": "gut", "en": "well" },
+                      "wasserMaessig": { "de": "mäßig", "en": "moderately" },
+                      "wasserKaum": { "de": "kaum", "en": "hardly" },
+                      "status": { "de": "{name}: {formel}", "en": "{name}: {formel}" },
+                    },
+                },
+              "nojs":
+                {
+                  "de": "Baukasten: Bei Methan (CH₄) hängen vier H-Atome an einem C-Atom. Ethan (C₂H₆) hat zwei C-Atome mit je drei H-Atomen. Bei Propan (C₃H₈) hat das mittlere C-Atom nur zwei H-Atome. Jedes weitere C-Atom bringt zwei H-Atome mit.",
+                  "en": "Building set: in methane (CH₄) four H atoms are attached to one C atom. Ethane (C₂H₆) has two C atoms with three H atoms each. In propane (C₃H₈) the middle C atom has only two H atoms. Each further C atom brings two H atoms.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "In der Zeichnung darf eine Kette auch abknicken. Es bleibt derselbe Stoff, solange die Atome gleich verbunden sind. Zähle deshalb entlang der Bindungen.",
+                  "en": "In a drawing a chain may also bend. It is still the same substance as long as the atoms are connected in the same way. So count along the bonds.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "merke",
+        "title": { "de": "Merke", "en": "Remember" },
+        "blocks":
+          [
+            {
+              "type": "definition",
+              "term": { "de": "Alkan", "en": "Alkane" },
+              "explanation":
+                {
+                  "de": "Ein Kohlenwasserstoff, in dem alle Atome durch Einfachbindungen verbunden sind (ohne Ringe).",
+                  "en": "A hydrocarbon in which all atoms are joined by single bonds (without rings).",
+                },
+            },
+            {
+              "type": "definition",
+              "term": { "de": "Homologe Reihe", "en": "Homologous series" },
+              "explanation":
+                {
+                  "de": "Stoffe, bei denen sich die Moleküle von Glied zu Glied um dieselbe Gruppe unterscheiden, bei den Alkanen um CH₂.",
+                  "en": "Substances whose molecules differ from one member to the next by the same group, CH₂ for alkanes.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Jedes C-Atom der Kette trägt zwei H-Atome. Die beiden Enden tragen je eines mehr. Deshalb gilt für $n$ C-Atome:",
+                  "en": "Every C atom of the chain carries two H atoms. Each of the two ends carries one more. So for $n$ C atoms:",
+                },
+            },
+            { "type": "formula", "formula": "\\text{C}_n\\text{H}_{2n+2}" },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Der Name endet bei allen Alkanen auf **-an**. Ab fünf C-Atomen verrät der Wortstamm die Zahl (penta = fünf, hexa = sechs).",
+                  "en": "The name of every alkane ends in **-ane**. From five C atoms on, the first part of the name tells the number (penta = five, hexa = six).",
+                },
+            },
+            {
+              "type": "table",
+              "caption": { "de": "Wie heißen die ersten zehn Alkane?", "en": "What are the first ten alkanes called?" },
+              "header":
+                [
+                  { "de": "C-Atome", "en": "C atoms" },
+                  { "de": "Name", "en": "Name" },
+                  { "de": "Summenformel", "en": "Formula" },
+                ],
+              "rows":
+                [
+                  [{ "de": "1", "en": "1" }, { "de": "Methan", "en": "Methane" }, { "de": "CH₄", "en": "CH₄" }],
+                  [{ "de": "2", "en": "2" }, { "de": "Ethan", "en": "Ethane" }, { "de": "C₂H₆", "en": "C₂H₆" }],
+                  [{ "de": "3", "en": "3" }, { "de": "Propan", "en": "Propane" }, { "de": "C₃H₈", "en": "C₃H₈" }],
+                  [{ "de": "4", "en": "4" }, { "de": "Butan", "en": "Butane" }, { "de": "C₄H₁₀", "en": "C₄H₁₀" }],
+                  [{ "de": "5", "en": "5" }, { "de": "Pentan", "en": "Pentane" }, { "de": "C₅H₁₂", "en": "C₅H₁₂" }],
+                  [{ "de": "6", "en": "6" }, { "de": "Hexan", "en": "Hexane" }, { "de": "C₆H₁₄", "en": "C₆H₁₄" }],
+                  [{ "de": "7", "en": "7" }, { "de": "Heptan", "en": "Heptane" }, { "de": "C₇H₁₆", "en": "C₇H₁₆" }],
+                  [{ "de": "8", "en": "8" }, { "de": "Octan", "en": "Octane" }, { "de": "C₈H₁₈", "en": "C₈H₁₈" }],
+                  [{ "de": "9", "en": "9" }, { "de": "Nonan", "en": "Nonane" }, { "de": "C₉H₂₀", "en": "C₉H₂₀" }],
+                  [{ "de": "10", "en": "10" }, { "de": "Decan", "en": "Decane" }, { "de": "C₁₀H₂₂", "en": "C₁₀H₂₂" }],
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung", "en": "Practice" },
+        "blocks":
+          [
+            {
+              "type": "multiple-choice",
+              "id": "beobachtung-oel",
+              "text":
+                {
+                  "de": "Was davon ist beim Versuch eine Beobachtung?",
+                  "en": "Which of these is an observation in the experiment?",
+                },
+              "explanation":
+                {
+                  "de": "Beobachten kannst du nur, was du mit den Sinnen wahrnimmst. Moleküle und Dichte gehören zur Erklärung.",
+                  "en": "You can only observe what your senses notice. Molecules and density belong to the explanation.",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Es gibt zwei Schichten mit einer Grenze.",
+                        "en": "There are two layers with a boundary.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Die Grenze sieht man direkt.", "en": "You can see the boundary directly." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Beim Schütteln wird die Flüssigkeit trüb.",
+                        "en": "The liquid turns cloudy when shaken.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Die Trübung sieht man.", "en": "You can see the cloudiness." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Die Öl-Moleküle bestehen aus C- und H-Atomen.",
+                        "en": "The oil molecules consist of C and H atoms.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Moleküle sieht man im Reagenzglas nicht. Das ist Wissen aus dem Modell.",
+                        "en": "You cannot see molecules in a test tube. This comes from the model.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Das Öl hat eine kleinere Dichte als Wasser.",
+                        "en": "The oil has a lower density than water.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Das erklärt, warum das Öl oben ist. Gesehen hast du nur, dass es oben ist.",
+                        "en": "This explains why the oil is on top. What you saw is only that it is on top.",
+                      },
+                  },
+                ],
+            },
+            {
+              "type": "single-choice",
+              "id": "fehler-butan",
+              "text":
+                {
+                  "de": "Sam schreibt für Butan die Summenformel C₄H₈. Was hat Sam übersehen?",
+                  "en": "Sam writes C₄H₈ as the molecular formula of butane. What did Sam miss?",
+                },
+              "explanation":
+                {
+                  "de": "Die beiden C-Atome am Ende haben nur einen C-Nachbarn. Deshalb haben sie drei H-Atome, nicht zwei.",
+                  "en": "The two C atoms at the ends have only one C neighbour. So they carry three H atoms, not two.",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Jedes C-Atom in der Kette hat drei Bindungen.",
+                        "en": "Each C atom in the chain has three bonds.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Ein C-Atom hat vier Bindungen, auch in der Kette.",
+                        "en": "A C atom has four bonds, also in a chain.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Die C-Atome am Ende haben eine freie Bindung mehr.",
+                        "en": "The C atoms at the ends have one more free bond.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Am Ende gibt es nur einen C-Nachbarn, also Platz für ein H mehr.",
+                        "en": "At an end there is only one C neighbour, so there is room for one more H.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Butan hat nur drei C-Atome.", "en": "Butane has only three C atoms." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Schau in die Tabelle: Bei Butan stimmt die Zahl der C-Atome.",
+                        "en": "Look at the table: the number of C atoms of butane is right.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Zwischen zwei C-Atomen sitzt noch ein H-Atom.",
+                        "en": "There is another H atom between two C atoms.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Ein H-Atom hat nur eine Bindung. Es kann nicht zwei C-Atome verbinden.",
+                        "en": "An H atom has only one bond. It cannot link two C atoms.",
+                      },
+                  },
+                ],
+            },
+            {
+              "type": "matching",
+              "id": "name-formel",
+              "text":
+                {
+                  "de": "Ordne jedem Alkan seine Summenformel zu.",
+                  "en": "Match each alkane with its molecular formula.",
+                },
+              "explanation":
+                {
+                  "de": "Der Name sagt die Zahl der C-Atome. Die H-Atome folgen aus CₙH₂ₙ₊₂.",
+                  "en": "The name tells the number of C atoms. The H atoms follow from CₙH₂ₙ₊₂.",
+                },
+              "hint":
+                {
+                  "de": "Bestimme erst aus dem Namen die C-Atome.",
+                  "en": "First get the number of C atoms from the name.",
+                },
+              "pairs":
+                [
+                  {
+                    "left": { "de": "Propan", "en": "Propane" },
+                    "right": { "de": "Molekül C₃H₈", "en": "molecule C₃H₈" },
+                  },
+                  {
+                    "left": { "de": "Pentan", "en": "Pentane" },
+                    "right": { "de": "Molekül C₅H₁₂", "en": "molecule C₅H₁₂" },
+                  },
+                  {
+                    "left": { "de": "Hexan", "en": "Hexane" },
+                    "right": { "de": "Molekül C₆H₁₄", "en": "molecule C₆H₁₄" },
+                  },
+                  {
+                    "left": { "de": "Octan", "en": "Octane" },
+                    "right": { "de": "Molekül C₈H₁₈", "en": "molecule C₈H₁₈" },
+                  },
+                ],
+              "distractors":
+                [{ "de": "Molekül C₆H₁₂", "en": "molecule C₆H₁₂" }, { "de": "Molekül C₈H₁₆", "en": "molecule C₈H₁₆" }],
+            },
+            {
+              "type": "single-choice",
+              "id": "geknickte-kette",
+              "text":
+                {
+                  "de": "Wie heißt der Stoff mit dieser Strukturformel?",
+                  "en": "What is the substance with this structural formula called?",
+                },
+              "material":
+                [
+                  {
+                    "type": "figure",
+                    "image": { "de": "images/kette-geknickt-de.svg", "en": "images/kette-geknickt-en.svg" },
+                    "source": { "de": "eigene Zeichnung", "en": "own drawing" },
+                    "licence": "CC0-1.0",
+                    "alt":
+                      {
+                        "de": "Strukturformel: eine Kohlenstoffkette mit allen H-Atomen. Von links: CH₃, CH₂, CH₂, dann nach unten CH₂, CH₂, dann nach rechts CH₃.",
+                        "en": "Structural formula: a carbon chain with all H atoms. From the left: CH₃, CH₂, CH₂, then downwards CH₂, CH₂, then to the right CH₃.",
+                      },
+                    "caption":
+                      {
+                        "de": "**Formel:** eine Kette, die nicht gerade gezeichnet ist.",
+                        "en": "**Formula:** a chain that is not drawn in a straight line.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Zählt man entlang der Bindungen, sind es sechs C-Atome ohne Abzweig. Der Knick ändert nichts daran.",
+                  "en": "Counting along the bonds gives six C atoms without any branch. The bend does not change that.",
+                },
+              "options":
+                [
+                  {
+                    "text": { "de": "Propan", "en": "Propane" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "So heißt eine Kette mit drei C-Atomen. Höre nicht am ersten Knick auf zu zählen.",
+                        "en": "That is a chain with three C atoms. Do not stop counting at the first bend.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Pentan", "en": "Pentane" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Pentan hat fünf C-Atome. Zähle noch einmal jedes C in der Zeichnung.",
+                        "en": "Pentane has five C atoms. Count every C in the drawing again.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Hexan", "en": "Hexane" },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Alle C-Atome liegen in einer Kette, auch um die Ecken.",
+                        "en": "All C atoms lie in one chain, also around the corners.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Kein Alkan, weil die Kette Ecken hat",
+                        "en": "Not an alkane, because the chain has corners",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Alle Bindungen sind Einfachbindungen. Die Ecken sind nur die Art der Zeichnung.",
+                        "en": "All bonds are single bonds. The corners are only the way it is drawn.",
+                      },
+                  },
+                ],
+            },
+            {
+              "type": "generated",
+              "id": "h-atome",
+              "given": { "n": { "int": [11, 30] } },
+              "task":
+                {
+                  "text":
+                    {
+                      "de": "Ein Alkan hat {{n}} C-Atome. Wie viele H-Atome hat ein Molekül?",
+                      "en": "An alkane has {{n}} C atoms. How many H atoms does one molecule have?",
+                    },
+                },
+              "answer": { "value": "2 * n + 2", "compare": { "number": { "format": "integer" } } },
+              "mistakes":
+                [
+                  {
+                    "value": "2 * n",
+                    "message":
+                      {
+                        "de": "Du hast pro C-Atom zwei H gerechnet. Schau dir die beiden Enden der Kette an.",
+                        "en": "You counted two H per C atom. Look at the two ends of the chain.",
+                      },
+                  },
+                  {
+                    "value": "4 * n",
+                    "message":
+                      {
+                        "de": "Nicht jede Bindung trägt ein H: Manche verbinden zwei C-Atome.",
+                        "en": "Not every bond carries an H: some of them join two C atoms.",
+                      },
+                  },
+                  {
+                    "value": "n + 2",
+                    "message":
+                      {
+                        "de": "Die C-Atome in der Mitte tragen mehr als ein H. Zähle sie im Baukasten.",
+                        "en": "The C atoms in the middle carry more than one H. Count them in the building set.",
+                      },
+                  },
+                ],
+              "hint":
+                { "de": "Zwei H an jedem C-Atom, dazu die Enden.", "en": "Two H on every C atom, plus the ends." },
+              "steps":
+                [
+                  {
+                    "de": "$2 \\cdot {{n}}$ H-Atome an den {{n}} C-Atomen, dazu je eines an beiden Enden: $2 \\cdot {{n}} + 2 = {{answer}}$.",
+                    "en": "$2 \\cdot {{n}}$ H atoms on the {{n}} C atoms, plus one at each of the two ends: $2 \\cdot {{n}} + 2 = {{answer}}$.",
+                  },
+                ],
+            },
+            {
+              "type": "generated",
+              "id": "c-atome",
+              "given": { "h": { "int": [24, 62], "step": 2 } },
+              "task":
+                {
+                  "text":
+                    {
+                      "de": "Ein Alkan hat {{h}} H-Atome im Molekül. Wie viele C-Atome hat es?",
+                      "en": "An alkane has {{h}} H atoms in its molecule. How many C atoms does it have?",
+                    },
+                },
+              "answer": { "value": "(h - 2) / 2", "compare": { "number": { "format": "integer" } } },
+              "mistakes":
+                [
+                  {
+                    "value": "h / 2",
+                    "message":
+                      {
+                        "de": "Du hast die beiden zusätzlichen H an den Enden nicht abgezogen.",
+                        "en": "You did not take away the two extra H atoms at the ends.",
+                      },
+                  },
+                  {
+                    "value": "(h + 2) / 2",
+                    "message":
+                      {
+                        "de": "Die zwei H an den Enden kommen vor dem Teilen weg, nicht dazu.",
+                        "en": "The two H at the ends are taken away before dividing, not added.",
+                      },
+                  },
+                  {
+                    "value": "h - 2",
+                    "message":
+                      {
+                        "de": "Jedes C-Atom trägt zwei H. Teile noch.",
+                        "en": "Every C atom carries two H. You still need to divide.",
+                      },
+                  },
+                ],
+              "hint": { "de": "Rechne die Regel rückwärts.", "en": "Work the rule backwards." },
+              "steps":
+                [
+                  {
+                    "de": "Zieh die zwei H an den Enden ab: ${{h}} - 2$. Je C-Atom bleiben zwei H, also teilst du durch 2: {{answer}}.",
+                    "en": "Take away the two H at the ends: ${{h}} - 2$. Two H remain per C atom, so divide by 2: {{answer}}.",
+                  },
+                ],
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Als Nächstes: Was ändert sich, wenn die Kette sich verzweigt?",
+                  "en": "Next: what changes when a chain branches?",
+                },
+            },
+          ],
+      },
+    ],
+}

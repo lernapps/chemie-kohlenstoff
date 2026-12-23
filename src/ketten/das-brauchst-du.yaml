@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Das brauchst du hier, en: What you need here }
+recap: [chemie/lewis-formeln, chemie/wechselwirkungen-zwischen-teilchen]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        - **Lewis-Formeln:** Ich kann Lewis-Formeln einfacher Moleküle zeichnen und lesen. Ein Strich zwischen zwei Atomen ist ein gemeinsames Elektronenpaar, also eine Bindung.
+        - **Zwischenmolekulare Wechselwirkungen:** Ich kann Wechselwirkungen zwischen Teilchen wie Wasserstoffbrücken nennen und mit ihnen Stoffeigenschaften erklären. Moleküle ziehen sich gegenseitig an.
+      en: |
+        Can you do this already?
+
+        - **Lewis structures:** I can draw and read Lewis structures of simple molecules. A line between two atoms is a shared pair of electrons, so it is a bond.
+        - **Intermolecular forces:** I can name interactions between particles, such as hydrogen bonds, and use them to explain properties of substances. Molecules attract each other.
+  - type: self-test
+    question:
+      {
+        de: Wie viele Bindungen geht ein Kohlenstoffatom in einem Molekül ein?,
+        en: How many bonds does a carbon atom form in a molecule?,
+      }
+    options:
+      - text: { de: Vier, en: Four }
+        correct: true
+        info:
+          {
+            de: "Ein C-Atom hat vier Außenelektronen. Jedes bildet ein Paar mit einem Elektron eines anderen Atoms.",
+            en: "A C atom has four outer electrons. Each forms a pair with an electron of another atom.",
+          }
+      - text: { de: Zwei, en: Two }
+        correct: false
+        info:
+          {
+            de: "Zwei Bindungen hat zum Beispiel das O-Atom. Zähle die Außenelektronen von Kohlenstoff.",
+            en: "An O atom has two bonds, for example. Count the outer electrons of carbon.",
+          }
+      - text: { de: Eine, en: One }
+        correct: false
+        info:
+          {
+            de: "Eine Bindung hat das H-Atom. Kohlenstoff hat mehr Außenelektronen.",
+            en: "An H atom has one bond. Carbon has more outer electrons.",
+          }

@@ -111,7 +111,11 @@ Gefahren laut PubChem sind alle **ungeprüft gegen GESTIS** (Regeln: Gefahren au
 
 Offene Stellen (Subagenten tragen ein):
 - Gerüst: `src/thema/` ist ein Platzhalter von `create`; die Musterseite ersetzt ihn (samt `chapters` in `src/app.yaml`).
-- `VersuchAnzeige` fehlt noch.
+- `VersuchAnzeige`: kopiert (Vorlage `konzepte/komponenten/C-02`), auf `alkane` eingesetzt; die übrigen Versuche fehlen noch.
+- C-02 hier erweitert um zwei Schichten (`inhalt.oben`, `obenFarbe`): im PR nennen, gehört zurück nach #418. In der Kopie liegen die Trübungspunkte im Reagenzglas in einer Linie.
+- Nachtrag 2 der Regeln: `gestis-api.dguv.de` und fremde Token sind tabu; „GESTIS“ heißt jetzt Sicherheitsdatenblatt, ECHA oder RiSU. Nichts davon wurde genutzt.
+- Musterseite `alkane`: Paraffinöl ist dickflüssig (subliquidum, CAS 8042-47-5): nicht eingestuft laut Sicherheitsdatenblatt CVH, Stand 25.06.2012 (alt), `https://www.tu-braunschweig.de/fileadmin/Redaktionsgruppen/Stabsstellen/ZLCHEM/zl3116-sdb.pdf`. Dünnflüssiges wäre H304 (Roth 9190), deshalb nicht verwenden. Zwei Schichten: Wikipedia Paraffinöl (unlöslich, 0,81–0,89 g/cm³). Ungeprüft: Trübung beim Schütteln und Trennung beim Stehen (nicht selbst durchgeführt).
+- Naiver Löser der zwei `generated`: kein Test; die Antworten 2n+2 (n 11–30) und (h−2)/2 (h 24–62) gleichen nie der gezeigten Zahl oder ihrem Doppelten.
 - GESTIS-Datenblätter nicht geöffnet (Schnittstelle antwortet 401, Seite nur mit JavaScript): Gefahrenangaben vom Fachprüfer im Browser abgleichen, sonst belegen mit anderer Quelle oder streichen.
 
 `eigenschaften-organischer-stoffe` schon in Kapitel 1 (`siedetemperatur`): Issue #423 verlangt dort „Eigenschaften aus der Kettenlänge erklären“ und die wachsende Leiter der Siedetemperaturen. Alkane brauchen dafür noch keine funktionelle Gruppe (laut Karte Voraussetzung, deshalb `ahead`); Kapitel 2 führt den Baustein weiter.
@@ -332,13 +336,13 @@ page, which a link. -->
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Komponente MolekuelBaukasten mit Logik, Test und src/data/molekuele.yaml bauen (Content method); Commit; Orchestrator melden (Repo, Pfad, Commit)
-- [ ] Musterseite src/ketten/alkane.yaml mit src/app.yaml und src/ketten/chapter.yaml bauen; zeigt Baukasten und Aufgabenregeln; Commit
+- [x] Komponente MolekuelBaukasten mit Logik, Test und src/data/molekuele.yaml bauen (Content method); Commit; Orchestrator melden (Repo, Pfad, Commit)
+- [x] Musterseite src/ketten/alkane.yaml mit src/app.yaml und src/ketten/chapter.yaml bauen; zeigt Baukasten und Aufgabenregeln; Commit
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
