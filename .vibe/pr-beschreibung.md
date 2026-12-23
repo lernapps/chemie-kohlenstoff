@@ -66,7 +66,9 @@ Ungeprüft nach den Änderungen: kein neuer Lernenden-Durchlauf, Selbsteinschät
 - Giftigkeit: Methanol in `alkohole` und `loeslichkeit` (H301, H311, H331, H370; Sicherheitsdatenblatt Carl Roth 8388, Version 2.1, 14.12.2015, Kopie der Uni Köln), Glykol in `vergleich` (H302, H373; Merck, Version 11.3, 16.04.2018, Kopie der Uni Köln). Beide Blätter sind alt; das neuere von ITW Reagents (25.05.2023) nennt für Ethandiol nur H302.
 - Siedetemperaturen: 2-Methylpropan −11 → −12, 2-Methylpentan 61 → 60 (PubChem, CRC: −11,7 und 60,21). Keine Seite zeigt diese zwei Werte zurzeit an (verzweigte Moleküle stehen auf keiner Leiter).
 - Leiter: „°C“ überlappt „200“ nicht mehr.
-- Nachprüfung: `loeslichkeit` Versuchsschritt 1 zeigt nur den Aufbau (vier Schritte), `siedetemperatur` Versuchstitel nennt kein Pentan, Methanol-Gefahr auch in `vergleich`. Auf `gruppen/einschaetzung` kann Methanol als Stoffname in Aufgaben stehen, ohne eigenen Gefahrensatz (die Seite wird aus den Übungen erzeugt).
+- Nachprüfung: `loeslichkeit` Versuchsschritt 1 zeigt nur den Aufbau (fünf Schritte), `siedetemperatur` Versuchstitel nennt kein Pentan, Methanol-Gefahr auch in `vergleich`. In den Aufgaben der Selbsteinschätzung kommt Methanol nicht mehr vor (dort andere Alkohole), weil diese Seiten keinen eigenen Gefahrensatz haben.
+
+`lernapps check`: ohne Fehler, zwei Hinweise `explainer-text-load` (`gruppen/vergleich` 354 Wörter, `ketten/alkane` 414 Wörter, Richtwert 350); nicht gekürzt.
 
 ## Ungeprüft
 

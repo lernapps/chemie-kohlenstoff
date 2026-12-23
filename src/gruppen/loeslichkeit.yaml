@@ -37,8 +37,8 @@ blocks:
         props:
           vermutung:
             frage:
-              de: "Vermute zuerst: Von jedem der drei Alkohole kommt reichlich in Wasser. Welcher oder welche bilden eine eigene Schicht?"
-              en: "Guess first: plenty of each of the three alcohols is added to water. Which one or ones form their own layer?"
+              de: "Vermute zuerst: Von jedem der drei Alkohole kommt reichlich in Wasser. Welche bilden eine eigene Schicht?"
+              en: "Guess first: plenty of each of the three alcohols is added to water. Which form their own layer?"
             optionen:
               - de: Keiner der drei
                 en: None of the three
@@ -290,7 +290,7 @@ blocks:
             Auch kurze Säuren mit -COOH lösen sich gut.
 
 
-            **Methanol ist giftig:** Verschlucken, Hautkontakt und Einatmen können vergiften und Organe schädigen (H301, H311, H331, H370).
+            **Methanol ist giftig beim Verschlucken, auf der Haut und beim Einatmen und schädigt Organe** (H301, H311, H331, H370).
 
 
             Ähnliches löst sich in Ähnlichem: Lange Ketten lösen sich gut in Öl und Fett."
@@ -302,7 +302,7 @@ blocks:
             Short acids with -COOH dissolve well too.
 
 
-            **Methanol is toxic:** swallowing it, skin contact and breathing it in can poison you and damage organs (H301, H311, H331, H370).
+            **Methanol is toxic if swallowed, on the skin and if breathed in, and it damages organs** (H301, H311, H331, H370).
 
 
             Like dissolves like: long chains dissolve well in oil and grease."
@@ -408,12 +408,12 @@ blocks:
               de: Heptan hat keine OH-Gruppe und sagt nichts darüber.
               en: Heptane has no OH group and says nothing about it.
           - text:
-              de: Methanol
-              en: Methanol
+              de: Propan-1-ol
+              en: Propan-1-ol
             correct: false
             info:
-              de: Methanol löst sich gut.
-              en: Methanol dissolves well.
+              de: Propan-1-ol löst sich gut.
+              en: Propan-1-ol dissolves well.
           - text:
               de: Nonan-1-ol
               en: Nonan-1-ol

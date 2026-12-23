@@ -2,8 +2,8 @@
 # (mal die beste, mal die schlechteste zuerst, damit das Alkan nicht immer am Ende steht). Stufen: molekuele.yaml.
 - frage: { de: die beste zuerst, en: best first }
   folge:
-    - de: Methanol
-      en: Methanol
+    - de: Propan-1-ol
+      en: Propan-1-ol
     - de: Butan-1-ol
       en: Butan-1-ol
     - de: Propan
@@ -12,10 +12,10 @@
   folge:
     - de: Butan
       en: Butane
-    - de: Pentan-1-ol
-      en: Pentan-1-ol
-    - de: Methanol
-      en: Methanol
+    - de: Butan-1-ol
+      en: Butan-1-ol
+    - de: Ethanol
+      en: Ethanol
 - frage: { de: die beste zuerst, en: best first }
   folge:
     - de: Ethanol
@@ -66,8 +66,8 @@
       en: Propan-1-ol
 - frage: { de: die beste zuerst, en: best first }
   folge:
-    - de: Methanol
-      en: Methanol
+    - de: Propan-1-ol
+      en: Propan-1-ol
     - de: Hexan-1-ol
       en: Hexan-1-ol
     - de: Pentan
@@ -76,10 +76,10 @@
   folge:
     - de: Hexan
       en: Hexane
-    - de: Heptan-1-ol
-      en: Heptan-1-ol
-    - de: Methanol
-      en: Methanol
+    - de: Butan-1-ol
+      en: Butan-1-ol
+    - de: Ethanol
+      en: Ethanol
 - frage: { de: die beste zuerst, en: best first }
   folge:
     - de: Ethanol
@@ -98,8 +98,8 @@
       en: Propan-1-ol
 - frage: { de: die beste zuerst, en: best first }
   folge:
-    - de: Methanol
-      en: Methanol
+    - de: Ethanol
+      en: Ethanol
     - de: Butan-1-ol
       en: Butan-1-ol
     - de: Decan-1-ol

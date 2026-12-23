@@ -259,7 +259,7 @@ blocks:
       - type: text
         text:
           de:
-            "**Methanol ist giftig:** Verschlucken, Hautkontakt und Einatmen können vergiften und Organe schädigen (H301, H311, H331, H370).
+            "**Methanol ist giftig beim Verschlucken, auf der Haut und beim Einatmen und schädigt Organe** (H301, H311, H331, H370).
 
 
             Der Name ist der Alkanname mit der Endung **-ol**: Ethan wird Ethanol. Ab drei C-Atomen sagt eine Zahl, an welchem
@@ -270,7 +270,7 @@ blocks:
             Die OH-Gruppe ist **kein Hydroxid-Ion**. Sie ist fest an ein C-Atom gebunden und löst sich in Wasser nicht ab. Deshalb
             ist eine Ethanol-Lösung nicht alkalisch."
           en:
-            "**Methanol is toxic:** swallowing it, skin contact and breathing it in can poison you and damage organs (H301, H311, H331, H370).
+            "**Methanol is toxic if swallowed, on the skin and if breathed in, and it damages organs** (H301, H311, H331, H370).
 
 
             The name is the alkane name with the ending **-ol**: ethane becomes ethanol. From three C atoms on, a number
@@ -345,8 +345,8 @@ blocks:
           value: a.name
           compare:
             choice:
-              - de: Methanol
-                en: Methanol
+              - de: Propan-2-ol
+                en: Propan-2-ol
               - de: Ethanol
                 en: Ethanol
               - de: Propan-1-ol
