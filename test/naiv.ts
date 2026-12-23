@@ -28,7 +28,9 @@ export const naiv: Record<string, (a: Aufgabe) => number | string | string[]> = 
   "loeslich-ordnen": (a) => {
     const stamm = ["Meth", "Eth", "Prop", "But", "Pent", "Hex", "Hept", "Oct", "Non", "Dec"];
     const laenge = (n: string) => stamm.reduce((treffer, s, i) => (n.startsWith(s) ? i : treffer), -1);
-    return [...(a.werte["r"] as { folge: string[] }).folge].sort((x, y) => laenge(x) - laenge(y));
+    const r = a.werte["r"] as { folge: string[]; frage: string };
+    const richtung = r.frage === "die beste zuerst" ? 1 : -1;
+    return [...r.folge].sort((x, y) => richtung * (laenge(x) - laenge(y)));
   },
   "siede-vergleich": (a) => [...(a.werte["r"] as { folge: string[] }).folge].sort(),
 };

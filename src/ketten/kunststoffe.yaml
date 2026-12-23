@@ -23,8 +23,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Nur zeigen lassen: Heißes Wasser verbrüht. Die weiche Masse erst anfassen, wenn die Lehrkraft es erlaubt."
-          en: "Demonstration only: hot water scalds. Do not touch the soft mass until your teacher allows it."
+          de: "Nur zeigen lassen: Heißes Wasser verbrüht. Nichts aus dem Wasser anfassen, bevor die Lehrkraft es erlaubt."
+          en: "Demonstration only: hot water scalds. Do not touch anything from the water until your teacher allows it."
       - type: vue-component
         component: VersuchAnzeige
         props:

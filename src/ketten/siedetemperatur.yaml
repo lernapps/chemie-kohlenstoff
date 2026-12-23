@@ -40,10 +40,10 @@ blocks:
             optionen:
               - de: Pentan und Heptan
                 en: Pentane and heptane
-              - de: Nur Heptan (längere Kette)
-                en: Only heptane (longer chain)
-              - de: Nur Pentan (kürzere Kette)
-                en: Only pentane (shorter chain)
+              - de: Nur Heptan
+                en: Only heptane
+              - de: Nur Pentan
+                en: Only pentane
             hinweis:
               de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
               en: Noted. Now step through the experiment and compare it with your guess.

@@ -1,7 +1,8 @@
 // Kopie von konzepte/komponenten/C-02 (Branch vorgaben, Stand 14f8988).
 // Eigene Änderungen: inhalt.oben/obenFarbe mit texte.unten/obenName (zweite Flüssigkeitsschicht), inhalt.gummi,
 // inhalt.tropfen mit texte.tropfenLinks/tropfenRechts, inhalt.glaeser (zwei Reagenzgläser im Becherglas),
-// inhalt.teile (Gegenstände), gefaess "keins", Prop deutung, Prop vermutung (Vermutung vor dem Versuch, ohne Bewertung), Zeichen GHS04 und GHS09 (dafür Pfad.stroke und Pfad.width).
+// inhalt.teile (Gegenstände), gefaess "keins", Prop deutung, Prop vermutung (Vermutung vor dem Versuch, ohne Bewertung), Zeichen GHS04 und GHS09 (dafür Pfad.stroke und Pfad.width),
+// .v-probe farblos statt gelb, Namen der zwei Gläser auseinandergerückt, Name des harten Teils innerhalb des Becherglases.
 // The types and the pure logic of VersuchAnzeige (C-02): what the step shows, what a screen reader reads of the devices
 // and the scale of the thermometer. A new device: a name in Geraet, its field in Stand, its texts in Texte, a line in
 // ablesungen and a layer in the .vue file.

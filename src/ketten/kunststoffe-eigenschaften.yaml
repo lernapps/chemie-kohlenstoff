@@ -38,8 +38,8 @@ blocks:
             optionen:
               - de: Länger als vorher
                 en: Longer than before
-              - de: So kurz wie vorher
-                en: As short as before
+              - de: Genauso lang wie vorher
+                en: As long as before
               - de: Kürzer als vorher
                 en: Shorter than before
             hinweis:

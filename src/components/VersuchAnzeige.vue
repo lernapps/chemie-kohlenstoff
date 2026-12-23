@@ -380,7 +380,8 @@ const eiswuerfel = computed(() => {
             <circle v-for="n in 5" :key="n" :cx="n % 2 ? 4 : -4" :cy="172 - n * 13 * g.fluessig" r="3" />
           </g>
           <path class="v-glas" d="M-14 62H-11V163A11 11 0 0 0 11 163V62H14" />
-          <text x="0" y="52" text-anchor="middle">{{ g.name }}</text>
+          <!-- the names stand apart, else long ones run together on a narrow screen -->
+          <text :x="i === 0 ? -8 : 8" y="52" text-anchor="middle">{{ g.name }}</text>
         </g>
       </g>
 
@@ -409,7 +410,7 @@ const eiswuerfel = computed(() => {
         </g>
         <text
           v-if="t.name"
-          :x="t.form === 'neu' ? 274 : t.form === 'teil' ? 186 : 158"
+          :x="t.form === 'neu' ? 274 : t.form === 'teil' ? 170 : 158"
           :y="t.form === 'neu' ? 202 : t.form === 'teil' ? 145 : 126"
           text-anchor="middle"
         >
@@ -726,8 +727,9 @@ const eiswuerfel = computed(() => {
   stroke-width: 2;
 }
 .v-probe {
-  fill: #fde68a;
-  stroke: #92400e;
+  fill: #bfdbfe;
+  fill-opacity: 0.5;
+  stroke: #475569;
   stroke-width: 1;
 }
 .v-kunststoff {

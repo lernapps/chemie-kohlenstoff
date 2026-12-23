@@ -1,103 +1,119 @@
-# Je Aufgabe ein Stoff je Stufe der Leiter (gut, mäßig, kaum), die beste Löslichkeit zuerst. Stufen: molekuele.yaml.
-- folge:
+# Je Aufgabe ein Stoff je Stufe der Leiter (gut, mäßig, kaum), in der gefragten Richtung
+# (mal die beste, mal die schlechteste zuerst, damit das Alkan nicht immer am Ende steht). Stufen: molekuele.yaml.
+- frage: { de: die beste zuerst, en: best first }
+  folge:
     - de: Methanol
       en: Methanol
     - de: Butan-1-ol
       en: Butan-1-ol
     - de: Propan
       en: Propane
-- folge:
-    - de: Methanol
-      en: Methanol
-    - de: Pentan-1-ol
-      en: Pentan-1-ol
+- frage: { de: die schlechteste zuerst, en: worst first }
+  folge:
     - de: Butan
       en: Butane
-- folge:
+    - de: Pentan-1-ol
+      en: Pentan-1-ol
+    - de: Methanol
+      en: Methanol
+- frage: { de: die beste zuerst, en: best first }
+  folge:
     - de: Ethanol
       en: Ethanol
     - de: Hexan-1-ol
       en: Hexan-1-ol
     - de: Pentan
       en: Pentane
-- folge:
-    - de: Ethanol
-      en: Ethanol
-    - de: Heptan-1-ol
-      en: Heptan-1-ol
+- frage: { de: die schlechteste zuerst, en: worst first }
+  folge:
     - de: Hexan
       en: Hexane
-- folge:
+    - de: Heptan-1-ol
+      en: Heptan-1-ol
+    - de: Ethanol
+      en: Ethanol
+- frage: { de: die beste zuerst, en: best first }
+  folge:
     - de: Ethanol
       en: Ethanol
     - de: Butan-1-ol
       en: Butan-1-ol
     - de: Propan
       en: Propane
-- folge:
-    - de: Propan-1-ol
-      en: Propan-1-ol
-    - de: Hexan-1-ol
-      en: Hexan-1-ol
+- frage: { de: die schlechteste zuerst, en: worst first }
+  folge:
     - de: Butan
       en: Butane
-- folge:
+    - de: Hexan-1-ol
+      en: Hexan-1-ol
+    - de: Propan-1-ol
+      en: Propan-1-ol
+- frage: { de: die beste zuerst, en: best first }
+  folge:
     - de: Propan-1-ol
       en: Propan-1-ol
     - de: Heptan-1-ol
       en: Heptan-1-ol
     - de: Pentan
       en: Pentane
-- folge:
-    - de: Propan-1-ol
-      en: Propan-1-ol
+- frage: { de: die schlechteste zuerst, en: worst first }
+  folge:
+    - de: Butan
+      en: Butane
     - de: Pentan-1-ol
       en: Pentan-1-ol
-    - de: Butan
-      en: Butane
-- folge:
+    - de: Propan-1-ol
+      en: Propan-1-ol
+- frage: { de: die beste zuerst, en: best first }
+  folge:
     - de: Methanol
       en: Methanol
     - de: Hexan-1-ol
       en: Hexan-1-ol
     - de: Pentan
       en: Pentane
-- folge:
-    - de: Methanol
-      en: Methanol
-    - de: Heptan-1-ol
-      en: Heptan-1-ol
+- frage: { de: die schlechteste zuerst, en: worst first }
+  folge:
     - de: Hexan
       en: Hexane
-- folge:
+    - de: Heptan-1-ol
+      en: Heptan-1-ol
+    - de: Methanol
+      en: Methanol
+- frage: { de: die beste zuerst, en: best first }
+  folge:
     - de: Ethanol
       en: Ethanol
     - de: Pentan-1-ol
       en: Pentan-1-ol
     - de: Butan
       en: Butane
-- folge:
-    - de: Propan-1-ol
-      en: Propan-1-ol
-    - de: Heptan-1-ol
-      en: Heptan-1-ol
+- frage: { de: die schlechteste zuerst, en: worst first }
+  folge:
     - de: Hexan
       en: Hexane
-- folge:
+    - de: Heptan-1-ol
+      en: Heptan-1-ol
+    - de: Propan-1-ol
+      en: Propan-1-ol
+- frage: { de: die beste zuerst, en: best first }
+  folge:
     - de: Methanol
       en: Methanol
     - de: Butan-1-ol
       en: Butan-1-ol
     - de: Decan-1-ol
       en: Decan-1-ol
-- folge:
-    - de: Ethanol
-      en: Ethanol
-    - de: Hexan-1-ol
-      en: Hexan-1-ol
+- frage: { de: die schlechteste zuerst, en: worst first }
+  folge:
     - de: Octan-1-ol
       en: Octan-1-ol
-- folge:
+    - de: Hexan-1-ol
+      en: Hexan-1-ol
+    - de: Ethanol
+      en: Ethanol
+- frage: { de: die beste zuerst, en: best first }
+  folge:
     - de: Propan-1-ol
       en: Propan-1-ol
     - de: Pentan-1-ol

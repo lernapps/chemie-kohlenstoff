@@ -210,7 +210,8 @@ const achse = computed(() => {
   return { unten, oben, nMax };
 });
 
-const L = { links: 40, rechts: 320, oben: 12, unten: 292 };
+// oben bleibt Platz für die Einheit über der obersten Zahl der Achse
+const L = { links: 40, rechts: 320, oben: 24, unten: 292 };
 const xVon = (c: number): number => L.links + ((c - 0.5) * (L.rechts - L.links)) / achse.value.nMax;
 const yVon = (t: number): number =>
   L.unten - ((t - achse.value.unten) * (L.unten - L.oben)) / (achse.value.oben - achse.value.unten);

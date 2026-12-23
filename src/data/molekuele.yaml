@@ -4,6 +4,7 @@
 # Quelle je Datensatz im Kommentar darüber, alle abgerufen am 2026-12-23:
 #   NIST <CAS>: NIST Chemistry WebBook, SRD 69, webbook.nist.gov, Phase change data, Tboil in K minus 273,15.
 #   WP <Artikel>: de.wikipedia.org, Infobox des Artikels, Feld "Löslichkeit".
+#   PubChem CID <Nr>: pubchem.ncbi.nlm.nih.gov, Feld "Boiling Point".
 # GESTIS wurde nicht ausgewertet (Datenblätter antworten mit 401).
 # siede: NIST 74-82-8; wasser: WP Methan
 - {
@@ -405,14 +406,14 @@
     siede: 269,
     wasser: kaum,
   }
-# siede: NIST 75-28-5; wasser: WP Isobutan
+# siede: PubChem CID 6360 (CRC Handbook: -11,7); wasser: WP Isobutan
 - {
     kette: 3,
     gruppe: keine,
     zweige: [2],
     name: { de: "2-Methylpropan", en: "2-Methylpropane" },
     stoffklasse: { de: "Alkan", en: "Alkane" },
-    siede: -11,
+    siede: -12,
     wasser: kaum,
   }
 # siede: NIST 463-82-1; wasser: WP Neopentan
@@ -455,14 +456,14 @@
     siede: 58,
     wasser: kaum,
   }
-# siede: NIST 107-83-5; wasser: ungeprüft
+# siede: PubChem CID 7892 (CRC Handbook: 60,21); wasser: ungeprüft
 - {
     kette: 5,
     gruppe: keine,
     zweige: [2],
     name: { de: "2-Methylpentan", en: "2-Methylpentane" },
     stoffklasse: { de: "Alkan", en: "Alkane" },
-    siede: 61,
+    siede: 60,
     wasser: kaum,
   }
 # siede: NIST 96-14-0; wasser: ungeprüft

@@ -24,10 +24,10 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Das kannst du zu Hause selbst tun: ein Glas, ein wenig Natron und Haushaltsessig. Nimm **keine Essig-Essenz**: Sie ist ätzend. Lass nichts in die Augen spritzen."
+          de: "Das kannst du zu Hause selbst tun: ein Glas, ein wenig Natron und Haushaltsessig. Nimm **keine Essig-Essenz**: Sie ist ätzend. Halte den Essig von deinen Augen fern."
           en:
-            "You can try this at home: a glass, a little baking soda and household vinegar. Do **not** use vinegar essence: it is corrosive. Do not let it splash into your
-            eyes."
+            "You can try this at home: a glass, a little baking soda and household vinegar. Do **not** use vinegar essence: it is corrosive. Keep it away from
+            your eyes."
       - type: vue-component
         component: VersuchAnzeige
         props:

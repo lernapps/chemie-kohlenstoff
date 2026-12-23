@@ -11,10 +11,10 @@ blocks:
   - type: text
     text:
       de:
-        Spiritus mischt sich mit Wasser, Lampenöl nicht. **Danach kannst du** Alkohole an ihrer Gruppe erkennen und benennen.
+        Spiritus und Lampenöl sehen beide wie klare Flüssigkeiten aus. Trotzdem sind es ganz verschiedene Stoffe. **Danach kannst du** Alkohole an ihrer Gruppe erkennen und benennen.
         Aus dem Kapitel davor nimmst du die Alkane und ihre Namen mit.
       en:
-        Methylated spirit mixes with water, lamp oil does not. **Afterwards you can** recognise alcohols by their group and name them.
+        Methylated spirit and lamp oil both look like clear liquids. Still they are very different substances. **Afterwards you can** recognise alcohols by their group and name them.
         From the chapter before you take the alkanes and their names.
   - type: section
     id: versuch
@@ -40,6 +40,8 @@ blocks:
             optionen:
               - de: Nur Ethanol mischt sich
                 en: Only ethanol mixes
+              - de: Nur Paraffinöl mischt sich
+                en: Only paraffin oil mixes
               - de: Beide mischen sich
                 en: Both mix
               - de: Keines mischt sich
@@ -257,7 +259,10 @@ blocks:
       - type: text
         text:
           de:
-            "Der Name ist der Alkanname mit der Endung **-ol**: Ethan wird Ethanol. Ab drei C-Atomen sagt eine Zahl, an welchem
+            "**Methanol ist giftig:** Verschlucken, Hautkontakt und Einatmen können vergiften und Organe schädigen (H301, H311, H331, H370).
+
+
+            Der Name ist der Alkanname mit der Endung **-ol**: Ethan wird Ethanol. Ab drei C-Atomen sagt eine Zahl, an welchem
             C-Atom die Gruppe sitzt: In **Propan-1-ol** ist es das C-Atom am Ende, in **Propan-2-ol** das mittlere. Wie beim Zweig zählst du von dem
             Ende, das die kleinere Zahl ergibt.
 
@@ -265,7 +270,10 @@ blocks:
             Die OH-Gruppe ist **kein Hydroxid-Ion**. Sie ist fest an ein C-Atom gebunden und löst sich in Wasser nicht ab. Deshalb
             ist eine Ethanol-Lösung nicht alkalisch."
           en:
-            "The name is the alkane name with the ending **-ol**: ethane becomes ethanol. From three C atoms on, a number
+            "**Methanol is toxic:** swallowing it, skin contact and breathing it in can poison you and damage organs (H301, H311, H331, H370).
+
+
+            The name is the alkane name with the ending **-ol**: ethane becomes ethanol. From three C atoms on, a number
             says which C atom carries the group: in **propan-1-ol** it is the C atom at the end, in **propan-2-ol** the middle one. As with a branch, count from the
             end that gives the smaller number.
 

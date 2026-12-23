@@ -25,7 +25,7 @@ Deutsch zuerst, Englisch vollständig; „du“/„you“. Regeln, Abschnitt 2 (
 
 ## Exercise patterns
 
-Aufgabenregeln: Plan, „Content method“. Muster: Formel aus Kettenlänge, Name aus Halbstrukturformel, Schritte in der homologen Reihe (`generated`, Daten in `src/data/`), Zuordnen (`matching`), Siedetemperaturen ordnen (`ordering`, Optionen ohne Zahlen), Fehler finden (`single-choice`), Beobachtung von Deutung trennen (`multiple-choice`).
+Aufgabenregeln: Plan, „Content method“. Muster: Formel aus Kettenlänge, Name aus Halbstrukturformel, Schritte in der homologen Reihe (`generated`, Daten in `src/data/`), Zuordnen (`matching`), Siedetemperaturen ordnen (`ordering`, Optionen ohne Zahlen), Fehler finden (`single-choice`), richtige Strukturformel unter Zeichnungen mit typischen Fehlern wählen (`alkane`, `butan-zeichnungen-*.svg`), Beobachtung von Deutung trennen (`multiple-choice`).
 
 Jedes Kapitel beginnt mit einfachen, nicht trivialen Übungen und endet mit schwierigeren (mehrere Schritte, neue Stoffe, Begründen; IDs `kapitel-…` auf der letzten Seite; Regeln, Nachtrag 3).
 
@@ -46,6 +46,9 @@ Lernlandkarte; Stoffwerte aus `konzepte/daten/stoffe.yaml` (vor Nutzung an der Q
 - Keine Aufgabe durch Ablesen oder Abschreiben: was in Versuchssatz, Tabelle oder Merke wörtlich steht, wird nicht gefragt. Frag an neuem Fall (andere Stoffe, längere Kette, Halbstrukturformel, Fehler einer Person).
 - Jeder Teil des Ziels wird geübt (benennen **und** homologe Reihe), nicht nur das Rechnen.
 - Versuch vor Erklärung: nichts Erklärendes sichtbar, bevor die Schritte durch sind.
+- Auch Einstieg und Sicherheitssätze verraten die Vermutung nicht; alle Vermutungen sind gleich gebaut (keine als einzige abgewogen oder begründet).
+- Ordnen: die gefragte Richtung wechseln, sonst steht ein Stofftyp immer am Ende (`data/loeslich.yaml`, Feld `frage`).
+- Giftige Stoffe (Methanol, Glykol) bekommen dort, wo die App sie nennt, einen Satz mit Gefahr.
 - Die richtige Option steht je Frage an anderer Stelle (die Seite mischt nicht).
 - Jede `generated`-Übung hat einen naiven Löser in `test/naiv.ts`; `test/generatoren.test.ts` prüft 67 Seeds (≥ 70 % falsch, keine Antwort > 30 %). Antworten gleichmäßig verteilen.
 - `ordering`-Optionen ohne Ziffern (auch keine Namen wie „2-Methylbutan“).

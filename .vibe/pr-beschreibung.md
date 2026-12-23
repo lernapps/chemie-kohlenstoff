@@ -45,7 +45,6 @@ Alle zehn Funde „muss vor dem Merge“ bearbeitet; Die Nachprüfung der behobe
 „Kann später“ miterledigt: 12 (`lang-kette-grund`), 13, 14, 15, 17, 19, 20, 21, 22.
 
 Nicht behoben:
-- 11 (Struktur bauen prüfen): der Baukasten gibt keine Antwort ab, dafür müsste die Komponente erweitert werden.
 - 16 (Dipol in der Wiederholung): kurze Wiederholung des Vorwissens zur Wasserstoffbrücke, bewusst belassen.
 - 18 (Zahlenfeld liest „80 H“ nicht): Laufzeit, nicht die App.
 - 23 (langer Gefahrenhinweis): Sicherheitsangaben bleiben vollständig.
@@ -58,10 +57,20 @@ Ungeprüft nach den Änderungen: kein neuer Lernenden-Durchlauf, Selbsteinschät
 
 **C-02:** Stand 14f8988 aus `vorgaben` übernommen (Probenname unter den Füßen, `bildMasse`/`FUSS_UNTEN`), unsere Erweiterungen wieder eingepflegt.
 
+## Nachbesserung nach Rückmeldung
+
+- Zwei Gläser: Flüssigkeit farblos statt gelb (Butan, Isobutan, Pentan, Heptan); Namen auseinandergerückt. „hartes Teil“ kreuzt den Becherrand nicht mehr.
+- Vermutungen: Einstieg (`alkohole`) und Sicherheitssätze (`kunststoffe`, `stoffklassen`) verraten die Antwort nicht mehr; Antworten in `alkohole`, `loeslichkeit`, `siedetemperatur`, `kunststoffe-eigenschaften` gleich gebaut.
+- Fund 11 behoben: neu `strukturformel-butan` (`alkane`), vier gezeichnete Strukturformeln, drei mit typischem Fehler. Eine Auswahl, noch kein selbst gebautes Molekül.
+- `loeslich-ordnen`: Richtung wechselt (beste oder schlechteste zuerst); das Alkan steht in 6 von 15 richtigen Reihen zuletzt.
+- Giftigkeit: Methanol in `alkohole` und `loeslichkeit` (H301, H311, H331, H370; Sicherheitsdatenblatt Carl Roth 8388, Version 2.1, 14.12.2015, Kopie der Uni Köln), Glykol in `vergleich` (H302, H373; Merck, Version 11.3, 16.04.2018, Kopie der Uni Köln). Beide Blätter sind alt; das neuere von ITW Reagents (25.05.2023) nennt für Ethandiol nur H302.
+- Siedetemperaturen: 2-Methylpropan −11 → −12, 2-Methylpentan 61 → 60 (PubChem, CRC: −11,7 und 60,21). Keine Seite zeigt diese zwei Werte zurzeit an (verzweigte Moleküle stehen auf keiner Leiter).
+- Leiter: „°C“ überlappt „200“ nicht mehr.
+
 ## Ungeprüft
 
 - Kein Versuch wurde real durchgeführt (Butan/Isobutan bei −5 °C, Pentan/Heptan bei 45 °C, Polycaprolacton bei 70 °C, Trübung und Schichten, Tropfenverlauf, Essig auf Natron).
-- Siedetemperaturen: erneut belegt nur Butan, Isobutan, Pentan, Hexan, Heptan. Die übrigen stammen aus der Baurunde (NIST, je Datensatz in `src/data/molekuele.yaml`); beim erneuten Abruf NIST 403, PubChem gedrosselt, de.wikipedia-API 429. Nichts umgangen.
+- Siedetemperaturen: erneut belegt nur Butan, Isobutan, Pentan, Hexan, Heptan, 2-Methylpentan. Die übrigen stammen aus der Baurunde (NIST, je Datensatz in `src/data/molekuele.yaml`); beim erneuten Abruf NIST 403, PubChem gedrosselt, de.wikipedia-API 429. Nichts umgangen.
 - Löslichkeitsklassen und Werte aus `konzepte/daten/`: nur auf Plausibilität.
 - Haushaltsessig ohne Sicherheitsdatenblatt; einige Datenblätter sind alt (Paraffinöl 2012, Butan-1-ol 2016).
 
@@ -86,6 +95,8 @@ Basis ist der nachgebesserte Stand aus `vorgaben` (14f8988: Probenname unter den
 - `inhalt.glaeser`: zwei Reagenzgläser im Becherglas, auch angehoben oder siedend; Thermometer weicht aus.
 - `inhalt.teile`: Kügelchen, Klumpen, hartes Teil, neue Form neben dem Gefäß.
 - Zeichen GHS04 und GHS09, dafür `Pfad.stroke`/`width`.
+- `.v-probe` farblos statt gelb.
+- Namen der zwei Gläser auseinandergerückt; Name des harten Teils innerhalb des Becherglases.
 - Entfallen: unser `inhalt.stopfen`; jetzt `stand.stopfen` aus der Vorlage.
 
 ## Funde an Vorlage, Werkzeug, Lernlandkarte

@@ -37,13 +37,15 @@ blocks:
         props:
           vermutung:
             frage:
-              de: "Vermute zuerst: Welche der drei Alkohole bilden in Wasser eine eigene Schicht?"
-              en: "Guess first: which of the three alcohols form their own layer in water?"
+              de: "Vermute zuerst: Von jedem der drei Alkohole kommt reichlich in Wasser. Welche bilden eine eigene Schicht?"
+              en: "Guess first: plenty of each of the three alcohols is added to water. Which form their own layer?"
             optionen:
-              - de: Keiner
-                en: None
-              - de: Manche, je nach Kette und Menge
-                en: Some, depending on chain and amount
+              - de: Keiner der drei
+                en: None of the three
+              - de: Nur Octan-1-ol
+                en: Only octan-1-ol
+              - de: Butan-1-ol und Octan-1-ol
+                en: Butan-1-ol and octan-1-ol
               - de: Alle drei
                 en: All three
             hinweis:
@@ -281,6 +283,9 @@ blocks:
             Auch kurze Säuren mit -COOH lösen sich gut.
 
 
+            **Methanol ist giftig:** Verschlucken, Hautkontakt und Einatmen können vergiften und Organe schädigen (H301, H311, H331, H370).
+
+
             Ähnliches löst sich in Ähnlichem: Lange Ketten lösen sich gut in Öl und Fett."
           en:
             "In short alkanols the OH group wins. In long ones the chain wins: it pushes in between water molecules and breaks
@@ -288,6 +293,9 @@ blocks:
 
 
             Short acids with -COOH dissolve well too.
+
+
+            **Methanol is toxic:** swallowing it, skin contact and breathing it in can poison you and damage organs (H301, H311, H331, H370).
 
 
             Like dissolves like: long chains dissolve well in oil and grease."
@@ -306,36 +314,32 @@ blocks:
               data: loeslich
         task:
           text:
-            de: Ordne nach der Löslichkeit in Wasser, die beste zuerst.
-            en: Order by solubility in water, best first.
+            de: Ordne nach der Löslichkeit in Wasser, {{r.frage}}.
+            en: Order by solubility in water, {{r.frage}}.
         answer:
           value: r.folge
           compare: order
         mistakes:
           - value: reverse(r.folge)
             message:
-              de: "Deine Reihenfolge läuft verkehrt herum: Gesucht ist die beste Löslichkeit zuerst."
-              en: "Your order runs the wrong way: the best solubility comes first."
+              de: "Deine Reihenfolge läuft verkehrt herum: Lies in der Aufgabe, welcher Stoff zuerst kommt."
+              en: "Your order runs the wrong way: check in the task which substance comes first."
           - value: "[r.folge[1], r.folge[0], r.folge[2]]"
             message:
-              de: "Vergleiche die ersten zwei auf deinen Plätzen: Welcher hat im Verhältnis zur OH-Gruppe die kürzere Kette?"
-              en: "Compare your first two places: which has the shorter chain relative to its OH group?"
+              de: "Vergleiche deine ersten zwei Plätze: Hat jeder Stoff eine OH-Gruppe, und wie lang ist seine Kette?"
+              en: "Compare your first two places: does each substance have an OH group, and how long is its chain?"
           - value: "[r.folge[0], r.folge[2], r.folge[1]]"
             message:
-              de:
-                "Vergleiche deine letzten zwei Plätze: Hat der Stoff eine OH-Gruppe, und wie lang ist seine Kette? Die Leiter
-                hilft."
-              en:
-                "Compare your last two places: does the substance have an OH group, and how long is its chain? The ladder
-                helps."
+              de: "Vergleiche deine letzten zwei Plätze: Hat jeder Stoff eine OH-Gruppe, und wie lang ist seine Kette?"
+              en: "Compare your last two places: does each substance have an OH group, and how long is its chain?"
           - value: "[r.folge[1], r.folge[2], r.folge[0]]"
             message:
-              de: "Prüfe deinen letzten Platz: Wie viele C-Atome hat die Kette dort neben ihrer OH-Gruppe?"
-              en: "Check your last place: how many C atoms does the chain there have next to its OH group?"
+              de: "Prüfe deinen letzten Platz: Hat der Stoff eine OH-Gruppe, und wie lang ist seine Kette?"
+              en: "Check your last place: does the substance have an OH group, and how long is its chain?"
           - value: "[r.folge[2], r.folge[0], r.folge[1]]"
             message:
-              de: "Prüfe deinen ersten Platz: Hat der Stoff eine OH-Gruppe, und ist seine Kette kurz genug?"
-              en: "Check your first place: does the substance have an OH group, and is its chain short enough?"
+              de: "Prüfe deinen ersten Platz: Hat der Stoff eine OH-Gruppe, und wie lang ist seine Kette?"
+              en: "Check your first place: does the substance have an OH group, and how long is its chain?"
         hint:
           de: "Lies jeden Stoff auf der Leiter ab: gut, mäßig oder kaum?"
           en: "Read each substance off the ladder: good, moderate or poor?"

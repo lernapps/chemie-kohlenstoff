@@ -77,6 +77,12 @@ Funde: `.vibe/pruefung-fach.md`, `.vibe/pruefung-lernende.md`. Zusammenfassung f
 - Ungeprüft: Siedetemperaturen außer Butan, Isobutan, Pentan, Hexan, Heptan nicht erneut nachgeprüft (Werte aus der Baurunde, NIST; erneuter Abruf: NIST 403, PubChem gedrosselt, de.wikipedia-API 429; nicht umgangen). Kein Versuch real durchgeführt. Löslichkeitsklassen nur plausibel. Haushaltsessig ohne Datenblatt.
 - Haltepunkte „research“, „confirm the plan“ und „pattern page“ bleiben im Werkzeug offen (kein Wortlaut einer Antwort; Genehmigung durch den Orchestrator, siehe oben). Nach dem Phasenwechsel lassen sich die ersten zwei nicht mehr abhaken.
 
+### Nachbesserung (2026-12-23), geöffnete Quellen
+
+- Methanol: Carl Roth 8388, Version 2.1, 14.12.2015: H225, H301+H311+H331, H370. `https://biochemistry.uni-koeln.de/fileadmin/einrichtungen/biochemie_inst/intranet/sicherheit/Sicherheitsdatenblaetter/G_bis_M/Methanol.pdf`
+- Ethandiol (Glykol): Merck, Version 11.3, 16.04.2018: H302, H373 (Niere). `https://biochemistry.uni-koeln.de/fileadmin/einrichtungen/biochemie_inst/intranet/sicherheit/Sicherheitsdatenblaetter/A_bis_F/Ethylenglycol.pdf`
+- Siedetemperaturen: PubChem CID 6360 (2-Methylpropan, −11,7 °C) und CID 7892 (2-Methylpentan, 60,21 °C).
+
 ### Kapitel und Seiten
 
 Wege unter `src/`. „Baustein“ = ID der Lernlandkarte (`map/chemie.yaml` in lernapps/apps). Platzhalter von `create` ersetzen.

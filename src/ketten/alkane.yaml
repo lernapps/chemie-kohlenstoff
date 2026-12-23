@@ -496,6 +496,61 @@ blocks:
           de: Jede CH₂-Gruppe bringt ein C-Atom mehr.
           en: Each CH₂ group adds one C atom.
       - type: single-choice
+        id: strukturformel-butan
+        text:
+          de: Welche Zeichnung ist eine richtige Strukturformel von Butan?
+          en: Which drawing is a correct structural formula of butane?
+        material:
+          - type: figure
+            image:
+              de: images/butan-zeichnungen-de.svg
+              en: images/butan-zeichnungen-en.svg
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC0-1.0
+            alt:
+              de: "Vier Zeichnungen mit je vier C-Atomen in einer Reihe. A: Die beiden äußeren C tragen je oben, unten und seitlich ein H; die beiden inneren je oben, unten und schräg ein H. B: Außen je drei H, innen je oben und unten ein H, und zwischen dem zweiten und dritten C steht ein H in der Kette. C: Außen je drei H, innen je oben und unten ein H. D: An jedem C nur oben und unten ein H."
+              en: "Four drawings, each with four C atoms in a row. A: the two outer C atoms carry an H above, below and to the side; the two inner ones an H above, below and at a slant. B: three H on each outer C, an H above and below on each inner one, and an H in the chain between the second and third C. C: three H on each outer C, an H above and below on each inner one. D: only an H above and below on every C."
+            caption:
+              de: "**Formel:** vier Zeichnungen, A bis D."
+              en: "**Formula:** four drawings, A to D."
+        options:
+          - text:
+              de: Zeichnung A
+              en: Drawing A
+            correct: false
+            info:
+              de: "Zähle bei den mittleren C-Atomen die Striche: Wie viele Bindungen hat ein C-Atom?"
+              en: "Count the lines at the middle C atoms: how many bonds does a C atom have?"
+          - text:
+              de: Zeichnung B
+              en: Drawing B
+            correct: false
+            info:
+              de: "Schau auf jedes H-Atom in der Kette: Mit wie vielen Atomen darf es verbunden sein?"
+              en: "Look at every H atom in the chain: to how many atoms may it be joined?"
+          - text:
+              de: Zeichnung C
+              en: Drawing C
+            correct: true
+            info:
+              de: "Jedes C-Atom hat vier Striche, jedes H-Atom einen."
+              en: "Every C atom has four lines, every H atom one."
+          - text:
+              de: Zeichnung D
+              en: Drawing D
+            correct: false
+            info:
+              de: "Zähle an den beiden Enden der Kette die Striche am C-Atom."
+              en: "Count the lines at the C atom at each end of the chain."
+        explanation:
+          de: "Prüfe eine Strukturformel Atom für Atom: Ein C-Atom hat vier Bindungen, ein H-Atom eine."
+          en: "Check a structural formula atom by atom: a C atom has four bonds, an H atom one."
+        hint:
+          de: Zähle die Striche an jedem einzelnen Atom.
+          en: Count the lines at every single atom.
+      - type: single-choice
         id: geknickte-kette
         text:
           de: Wie heißt der Stoff mit dieser Strukturformel?
