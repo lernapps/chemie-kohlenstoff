@@ -33,7 +33,7 @@ Komponente `MolekuelBaukasten` (Plan); eigene SVG in `src/images/`. Marke über 
 
 ## Sources
 
-Lernlandkarte; Stoffwerte aus `konzepte/daten/stoffe.yaml` (vor Nutzung an der Quelle prüfen) und GESTIS; Gefahren aus GESTIS. Noch nichts geprüft. Keine Lernendendaten.
+Lernlandkarte; Stoffwerte aus `konzepte/daten/stoffe.yaml` (vor Nutzung an der Quelle prüfen) und PubChem; Gefahren aus GESTIS (noch nicht abgeglichen). Geöffnete Quellen und Beleg je Versuch: Plan, „Notes“. Nur Geöffnetes nennen, Unbelegtes als „ungeprüft“ markieren. Keine Lernendendaten.
 
 ## Adding a chapter or round
 

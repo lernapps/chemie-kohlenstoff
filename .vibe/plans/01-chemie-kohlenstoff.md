@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { plan-file: 3 }
 ---
 
 # Plan: chemie-kohlenstoff, first version
@@ -29,7 +29,7 @@ Lernende bauen Kohlenstoffketten in einem Molekül-Steckbaukasten, benennen Alka
 - Keine Klassenstufe in Titel, Texten, Repo, README (Regeln).
 - LICENSE: „Copyright (c) 2026 Oliver Jägle“. Branch `work`, nie `main`; PR erst am Ende.
 - Vorrang: `konzepte/epic/regeln.md` > Komponentenbeschreibung > Issue > Skills von lernapps/tooling. Vorgaben lesen: `git show origin/vorgaben:konzepte/<datei>`.
-- Checkpoints: Recherche und Plan samt Inhaltsmethode genehmigt der Orchestrator (Regeln, Nachtrag 1). Bis zu seiner Antwort sind sie offen.
+- Checkpoints: Genehmiger ist der Orchestrator (Regeln, Nachtrag 1). Recherche und Plan samt Inhaltsmethode genehmigt am 2026-12-23 mit Auflagen (eingearbeitet). Kein Veröffentlichen, kein Katalogeintrag, kein Push auf `main`: Ende ist der PR `work` → `main`.
 - Eigene Komponente nur `MolekuelBaukasten` (Regeln/Komponenten: Molekülbaukasten baut #423 selbst). `VersuchAnzeige` (C-02) wird aus `chemie-stoffe` kopiert, nie nachgebaut.
 - Kein `open-task`, kein `scope` (guess): Begründen üben `ordering`, `matching`, `single-choice`.
 - Selbsteinschätzung: ja, am Ende (Skill `lernapps-explainer-self-assessment`).
@@ -54,6 +54,17 @@ Befehle (immer im Repo-Wurzelordner):
 
 Nie `--no-verify`. Ausgaben kürzen. Antwort in höchstens zehn Zeilen: fertig, offen, Commit. `src/app.yaml`, `chapter.yaml`, `src/data/`, Glossar-Wortlaut pflegt der Koordinator oder genau ein benannter Subagent.
 
+### Ablauf nach den Auflagen des Orchestrators (gilt vor den Aufgabenzeilen)
+
+Die Aufgabenzeilen ändert nur `lernapps plan`; deshalb steht die Abweichung hier.
+
+- Haltepunkte „research“ und „confirm the plan“: vom Orchestrator genehmigt am 2026-12-23, mit Auflagen. Die Kästchen bleiben leer, weil der Hook `plan-file` das Abhaken von Hand ablehnt und `plan done` in Phase `code` sie nicht erreicht.
+- Genehmiger an allen Haltepunkten ist der Orchestrator, auch wo eine Zeile „creator“ sagt.
+- Musterseite: ein frischer Agent prüft sie, Funde beheben, dann ohne Halt weiter (Haltepunkt „pattern page“ damit erledigt).
+- Schlussprüfung 1 (Aufgabe „whole-app check“): ein neuer Agent ohne Vorwissen als Kind der Zielstufe, ganze App in de und en.
+- Schlussprüfung 2 (Aufgabe „subject check … on all pages“): ein weiterer neuer Agent für Chemie, Sicherheit (GESTIS) und Bildrechte. Danach ist alles „ungeprüft“ belegt oder gestrichen.
+- Phase Commit: gestrichen sind „publish“, „lernapps-commit/Publish“, „lernapps-listing“, „list“ und beide Pushes auf `main` (`plan skip`, sobald an der Reihe; Haltepunkte bleiben offen). Ende ist der PR `work` → `main` mit Funden, Änderungen und Ungeprüftem; Merge und Katalogeintrag machen Mensch und Orchestrator.
+
 ### Kapitel und Seiten
 
 Wege unter `src/`. „Baustein“ = ID der Lernlandkarte (`map/chemie.yaml` in lernapps/apps). Platzhalter von `create` ersetzen.
@@ -65,8 +76,8 @@ Wege unter `src/`. „Baustein“ = ID der Lernlandkarte (`map/chemie.yaml` in l
 | `ketten/das-brauchst-du.yaml` | Das brauchst du hier | `recap: [chemie/lewis-formeln, chemie/wechselwirkungen-zwischen-teilchen]` | — | — |
 | `ketten/alkane.yaml` **(Musterseite)** | Alkane bauen und benennen | `kohlenwasserstoffe-alkane` | Paraffinöl und Wasser schütteln: zwei Schichten (Leitfrage: Woraus sind solche Stoffe gebaut?) | Kette 1–10 |
 | `ketten/verzweigungen.yaml` | Verzweigte Alkane | `kohlenwasserstoffe-alkane` | Zwei Feuerzeuggase: Butan und Isobutan haben dieselbe Formel, sieden verschieden (nur zeigen) | Kette, Zweig |
-| `ketten/siedetemperatur.yaml` | Die Leiter der Siedetemperaturen | `eigenschaften-organischer-stoffe`, `ahead: [funktionelle-gruppen-und-stoffklassen]` | Pentan siedet im handwarmen Wasserbad (nur zeigen, GHS02) | Kette, Leiter |
-| `ketten/kunststoffe.yaml` | Von der Kette zum Kunststoff | `kunststoffe` | PE-Folie und Duroplast-Teil in heißem Wasser (nur zeigen) | Ausschnitt als `figure` |
+| `ketten/siedetemperatur.yaml` | Die Leiter der Siedetemperaturen | `eigenschaften-organischer-stoffe`, `ahead: [funktionelle-gruppen-und-stoffklassen]` | Pentan siedet im handwarmen Wasserbad (nur zeigen; GHS02, 07, 08, 09) | Kette, Leiter |
+| `ketten/kunststoffe.yaml` | Von der Kette zum Kunststoff | `kunststoffe` | Polycaprolacton (Thermoplast, „Formgranulat“) wird in etwa 65 °C heißem Wasser knetbar weich, ein Duroplast-Teil bleibt hart (nur zeigen) | Ausschnitt als `figure` |
 | `ketten/kunststoffe-eigenschaften.yaml` | Weich, hart, elastisch | `kunststoffe` | Haushaltsgummi dehnen und loslassen (zu Hause harmlos) | — |
 
 **Kapitel 2 `gruppen/` „Funktionelle Gruppen“**
@@ -80,10 +91,30 @@ Wege unter `src/`. „Baustein“ = ID der Lernlandkarte (`map/chemie.yaml` in l
 | `gruppen/vergleich.yaml` | Alkan, Alkohol, Säure im Vergleich | `eigenschaften-organischer-stoffe` | Verdunsten: ein Tropfen Ethanol und einer Wasser auf der Glasplatte | Vergleich zweier Moleküle, Tabelle (`table`, `rowHeaders`) |
 
 Versuche: Block `vue-component` `VersuchAnzeige` (C-02, baut #418 im Repo `chemie-stoffe`; Beschreibung `konzepte/C-02-versuch.md`). Solange sie fehlt: Stelle offen lassen, Beobachtung als `text` („Das siehst du“), Eintrag unter „Offene Stellen“. Zwei Flüssigkeitsschichten kennt C-02 nicht ausdrücklich: falls die Kopie sie nicht kann, erweitern (Kern nicht umbauen) und melden. Jeder Versuch: Beobachtung getrennt von der Deutung; Gefahren aus GESTIS; gefährliche Versuche ohne Mengen. Die Versuche oben sind Vorschläge, die der fachliche Prüfer bestätigt.
+C-02 darf genutzt werden, sobald `VersuchAnzeige` in `vorgaben` liegt (`git fetch origin vorgaben`, unter `konzepte/` nachsehen; Stand 2026-12-23: `konzepte/komponenten/` noch leer).
+
+Beleg je Versuch (Quellen unten; „geprüft“ = Beobachtung folgt aus der geöffneten Quelle, selbst durchgeführt wurde keiner):
+
+| Versuch | Beleg | ungeprüft |
+|---|---|---|
+| Paraffinöl/Wasser | Wikipedia Paraffinöl: unlöslich, Dichte 0,81–0,89 (schwimmt oben) | Gefahren von Paraffinöl (GESTIS) |
+| Butan/Isobutan | PubChem: −0,5 / −11,7 °C; GHS02, 04 | — |
+| Pentan im Wasserbad | PubChem: 36 °C; GHS02, 07, 08, 09 | — |
+| Polycaprolacton/Duroplast | Wikipedia Polycaprolactone: bei 60 °C knetbar in heißem Wasser; Wikipedia Duroplaste: erweicht nicht | — |
+| Gummi dehnen | Wikipedia Elastomer | — |
+| Ethanol, Paraffinöl in Wasser | PubChem (mischbar), Wikipedia Paraffinöl | — |
+| Essig auf Natron | Wikipedia Natriumhydrogencarbonat: schäumt, CO₂, keine Piktogramme | — |
+| Ethanol/Butanol/Octanol in Wasser | PubChem: mischbar / 63–68 g/L / 0,54 g/L | — |
+| Ethanol und Wasser verdunsten | Dampfdruck bei 20 °C: Ethanol 58 hPa (Wikipedia Ethanol), Wasser 23 hPa (Wikipedia Vapour pressure of water) | — |
+
+Gefahren laut PubChem sind alle **ungeprüft gegen GESTIS** (Regeln: Gefahren aus GESTIS). Vor dem PR belegen oder streichen.
 
 Offene Stellen (Subagenten tragen ein):
 - Gerüst: `src/thema/` ist ein Platzhalter von `create`; die Musterseite ersetzt ihn (samt `chapters` in `src/app.yaml`).
 - `VersuchAnzeige` fehlt noch.
+- GESTIS-Datenblätter nicht geöffnet (Schnittstelle antwortet 401, Seite nur mit JavaScript): Gefahrenangaben vom Fachprüfer im Browser abgleichen, sonst belegen mit anderer Quelle oder streichen.
+
+`eigenschaften-organischer-stoffe` schon in Kapitel 1 (`siedetemperatur`): Issue #423 verlangt dort „Eigenschaften aus der Kettenlänge erklären“ und die wachsende Leiter der Siedetemperaturen. Alkane brauchen dafür noch keine funktionelle Gruppe (laut Karte Voraussetzung, deshalb `ahead`); Kapitel 2 führt den Baustein weiter.
 
 ### Wie man zu den Bausteinen kommt (mit Fehlvorstellung für die Rückmeldung)
 
@@ -94,12 +125,19 @@ Offene Stellen (Subagenten tragen ein):
 
 ### Umfang
 
-Drin: Alkane C1–C10, Methylzweige bis C6, Alkanole, Alkanale, Alkansäuren (Gruppe am Kettenende), Polyethen/Polypropen, Thermoplast/Duroplast/Elastomer. Draußen: Alkene/Alkine als Stoffklasse (Doppelbindung nur bei der Polymerisation von Ethen), Cyclen, Aromaten, Ester, Ketone, Reaktionsmechanismen; Verbrennung als Reaktion (#419); Elektronenpaarbindung und Wechselwirkungen neu einführen (#422, hier nur Wiederholung).
+Drin: Alkane unverzweigt C1–C10; verzweigte Alkane nur mit Hauptkette bis C6 und höchstens zwei Methylzweigen; Alkanole, Alkanale, Alkansäuren (Gruppe am Kettenende), Polyethen/Polypropen, Thermoplast/Duroplast/Elastomer. Draußen: Alkene/Alkine als Stoffklasse (Doppelbindung nur bei der Polymerisation von Ethen), Cyclen, Aromaten, Ester, Ketone, Reaktionsmechanismen; Verbrennung als Reaktion (#419); Elektronenpaarbindung und Wechselwirkungen neu einführen (#422, hier nur Wiederholung).
 
 ### Quellen und Daten
 
-- Bausteine und `requires`: `map/chemie.yaml` (lernapps/apps). `.vibe/research-chemie.md` dort enthält nichts Eigenes zu diesen vier Bausteinen.
-- `konzepte/daten/stoffe.yaml`: Werte für methan, ethan, propan, butan, ethanol, essigsaeure; an der Quelle prüfen. Übrige Siede-/Schmelztemperaturen und Löslichkeiten: GESTIS, je Wert Quelle in einem Kommentar.
+Nur geöffnete Quellen (2026-12-23):
+
+- Bausteine und `requires`: `https://raw.githubusercontent.com/lernapps/apps/main/map/chemie.yaml`. `.vibe/research-chemie.md` ebenda: nichts Eigenes zu diesen vier Bausteinen.
+- Issue: Kopie `konzepte/epic/issues/423.md` (`vorgaben`).
+- Siedetemperatur, Löslichkeit, GHS: PubChem, `https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/<CID>/JSON` (CID: Methan 297, Ethan 6324, Propan 6334, Butan 7843, Isobutan 6360, Pentan 8003, Ethanol 702, Essigsäure 176, 1-Butanol 263, 1-Octanol 957).
+- `konzepte/daten/stoffe.yaml`: `siede` und `ghs` für methan, ethan, propan, butan, ethanol, essigsaeure mit PubChem verglichen, passt. Schmelztemperaturen daraus: ungeprüft.
+- Übrige Werte in `src/data/molekuele.yaml`: je Wert eine geöffnete Quelle im Kommentar, sonst `ungeprüft` (vor dem PR belegen oder streichen).
+- Versuche: de.wikipedia.org (Paraffinöl, Duroplaste, Natriumhydrogencarbonat, Elastomer, Ethanol), en.wikipedia.org (Polycaprolactone, Vapour_pressure_of_water).
+- Atommassen (`konzepte/daten/elemente.yaml`, H, C, O): `https://ciaaw.org/abridged-atomic-weights.htm`, passt.
 - `konzepte/daten/elementfarben.yaml`: H `#ffffff`/Schrift `#111111`, C `#3f3f46`/`#ffffff`, O `#c62828`/`#ffffff`, Rand `#333333`, Radius 9 + 2 × groesse (H 1, C 2, O 2).
 - `konzepte/daten/piktogramme/` nach `src/images/` kopieren, nur gezeigte, mit `nachweis.yaml`.
 
@@ -320,9 +358,8 @@ page, which a link. -->
 ## Commit
 
 <!--
-- Put the app on GitHub, publish it with the creator's yes, then list it. A push to `main` publishes.
-- Open the pull requests (to `main`, to the catalog) without asking: they publish nothing.
-- The creator asked to stop before publishing (a trial): stop here and say so.
+- Regeln des Epics: kein Veröffentlichen, kein Listing, kein Push auf `main`. Ende ist der PR `work` → `main`;
+  Merge und Katalogeintrag machen Mensch und Orchestrator.
 -->
 
 ### Tasks
@@ -352,7 +389,7 @@ page, which a link. -->
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
+<!-- At the end of Commit, before the report of the pull request. Facts, short, no names. Read by review and evals. -->
 
 ### Phases reached
 
