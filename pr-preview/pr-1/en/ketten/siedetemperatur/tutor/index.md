@@ -43,7 +43,7 @@ How chain length and branching set the boiling temperature of alkanes.
 
 A gas cylinder sometimes gives no gas in winter. **Afterwards you can** compare boiling temperatures of alkanes and explain them by the structure of the molecules.
 
-### Experiment: pentane in warm water
+### Experiment: two alkanes in warm water
 
 Demonstration only, in a fume hood, no flame. Pentane: highly flammable (H225), may be fatal if swallowed and it enters the airways (H304), causes drowsiness (H336), harms aquatic life (H411), repeated contact dries the skin (EUH066). Heptane: highly flammable (H225), may be fatal if swallowed and it enters the airways (H304), irritates the skin (H315), causes drowsiness (H336), very toxic to aquatic life (H410).
 

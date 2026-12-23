@@ -43,7 +43,7 @@ Wie Kettenlänge und Verzweigung die Siedetemperatur der Alkane bestimmen.
 
 Eine Gasflasche liefert im Winter manchmal kein Gas. **Danach kannst du** Siedetemperaturen von Alkanen vergleichen und mit dem Bau der Moleküle erklären.
 
-### Versuch: Pentan im warmen Wasser
+### Versuch: Zwei Alkane im warmen Wasser
 
 Nur zeigen lassen, im Abzug, ohne Flamme. Pentan: leicht entzündbar (H225), kann beim Verschlucken und Eindringen in die Atemwege tödlich sein (H304), macht schläfrig (H336), schadet Wasserlebewesen (H411), wiederholter Kontakt macht die Haut spröde (EUH066). Heptan: leicht entzündbar (H225), kann beim Verschlucken und Eindringen in die Atemwege tödlich sein (H304), reizt die Haut (H315), macht schläfrig (H336), sehr giftig für Wasserlebewesen (H410).
 

@@ -85,7 +85,7 @@ Next: does the group also change the boiling temperature?
 
 ### Exercise loeslich-ordnen
 
-- Task: „Order by solubility in water, {r.frage}.“
+- Task: „Order by solubility in water, **{r.frage}**.“
 - Answer format: put the items in the right order (the app shows them shuffled)
 - The app's hint: „Read each substance off the ladder: good, moderate or poor?“
 - Typical mistakes and what the app says:

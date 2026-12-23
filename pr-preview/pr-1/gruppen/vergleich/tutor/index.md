@@ -53,6 +53,8 @@ Interaktiv: Bild: Von zwei Tropfen auf Glas verschwindet Ethanol vor Wasser. So 
 
 **Das siehst du:** oben das gewählte Molekül, darunter Propan, beide mit drei C-Atomen. Die Leiter zeigt die Siedetemperaturen. **Das bedienst du:** Wechsle die Gruppe und vergleiche die Höhe.
 
+**Methanol ist giftig:** Verschlucken, Hautkontakt und Einatmen können vergiften und Organe schädigen (H301, H311, H331, H370).
+
 Interaktiv: Siedetemperaturen mit drei C-Atomen: Propan −42 °C, Propan-1-ol 97 °C, Propansäure 141 °C.
 
 ### Merke

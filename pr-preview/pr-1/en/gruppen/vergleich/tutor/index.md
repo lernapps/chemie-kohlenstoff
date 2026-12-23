@@ -53,6 +53,8 @@ Interactive: Picture: of two drops on glass, ethanol disappears before water. Ho
 
 **What you see:** the chosen molecule on top, propane below, both with three C atoms. The ladder shows the boiling temperatures. **What you do:** switch the group and compare the height.
 
+**Methanol is toxic:** swallowing it, skin contact and breathing it in can poison you and damage organs (H301, H311, H331, H370).
+
 Interactive: Boiling temperatures with three C atoms: propane −42 °C, propan-1-ol 97 °C, propanoic acid 141 °C.
 
 ### Remember

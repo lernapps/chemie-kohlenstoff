@@ -85,7 +85,7 @@ Als Nächstes: Ändert die Gruppe auch die Siedetemperatur?
 
 ### Aufgabe loeslich-ordnen
 
-- Aufgabe: „Ordne nach der Löslichkeit in Wasser, {r.frage}.“
+- Aufgabe: „Ordne nach der Löslichkeit in Wasser, **{r.frage}**.“
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Tipp der App: „Lies jeden Stoff auf der Leiter ab: gut, mäßig oder kaum?“
 - Typische Fehler und was die App sagt:
