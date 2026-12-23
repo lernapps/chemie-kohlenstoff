@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: chemie/stoffe-und-teilchen
+title: { de: Kohlenstoffverbindungen, en: Carbon compounds }
+intro:
+  de: Kohlenstoffatome bilden Ketten. Wie diese Ketten gebaut sind, bestimmt die Eigenschaften der Stoffe.
+  en: Carbon atoms form chains. The way these chains are built decides the properties of the substances.
+languages: [de, en]
+chapters: [thema]

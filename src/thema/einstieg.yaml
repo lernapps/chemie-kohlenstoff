@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Platzhalter, en: Placeholder }
+competencies: [kohlenwasserstoffe-alkane]
+blocks:
+  - type: section
+    id: uebung
+    title: { de: Aufgaben, en: Exercises }
+    blocks:
+      - type: single-choice
+        id: platzhalter
+        text:
+          {
+            de: Diese Seite hält den Platz frei. Welche Antwort ist richtig?,
+            en: This page is a placeholder. Which answer is right?,
+          }
+        explanation: { de: Die Aufgabe ist ein Platzhalter., en: The task is a placeholder. }
+        options:
+          - text: { de: Diese, en: This one }
+            correct: true
+            info: { de: Diese Antwort ist als richtig markiert., en: This answer is marked as right. }
+          - text: { de: Diese nicht, en: Not this one }
+            correct: false
+            info: { de: Diese Antwort ist als falsch markiert., en: This answer is marked as wrong. }
