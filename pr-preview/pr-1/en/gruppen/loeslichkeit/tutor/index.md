@@ -41,7 +41,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Explain solubility in water by the OH group and the chain length.
 
-A cleaner should dissolve grease and still mix with water. **Afterwards you can** predict how well a substance dissolves in water and give the reason. You build on alkanols and hydrogen bonds.
+In the lab you examine everyday things. Today it is about a cleaner. It should dissolve grease and mix with water. Which substances dissolve well in water?
+
+**Afterwards you can** predict how well a substance dissolves in water. You can also give the reason. You build on hydrogen bonds and alkanols. Alkanols are certain alcohols.
 
 ### Experiment: three alcohols in water
 

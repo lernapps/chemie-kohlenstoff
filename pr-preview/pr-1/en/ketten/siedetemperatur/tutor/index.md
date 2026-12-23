@@ -41,7 +41,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 How chain length and branching set the boiling temperature of alkanes.
 
-A gas cylinder sometimes gives no gas in winter. **Afterwards you can** compare boiling temperatures of alkanes and explain them by the structure of the molecules.
+In the lab you examine everyday things. Today it is a gas cylinder. In winter it sometimes gives no gas. It holds alkanes. These are substances made of carbon and hydrogen. Why does no gas come out?
+
+**Afterwards you can** compare boiling temperatures of alkanes. You explain them by the structure of the molecules.
 
 ### Experiment: two alkanes in warm water
 

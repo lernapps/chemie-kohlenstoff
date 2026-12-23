@@ -41,7 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Siedetemperaturen mit den Anziehungen zwischen den Molekülen erklären.
 
-Erdgas ist ein Gas, Alkohol und Essigsäure sind Flüssigkeiten, obwohl ihre Ketten kurz sind. **Danach kannst du** das mit den Anziehungen zwischen den Molekülen erklären. Du kennst schon die drei Stoffklassen.
+Im Labor untersuchst du Dinge aus dem Alltag. Heute vergleichst du Erdgas, Alkohol und die Säure im Essig. Erdgas ist ein Gas. Die anderen zwei sind Flüssigkeiten. Dabei haben alle drei nur kurze Ketten aus Kohlenstoff. Woher kommt der Unterschied?
+
+**Danach kannst du** das mit den Anziehungen zwischen den Molekülen erklären. Du kennst schon Alkane, Alkanole und Alkansäuren.
 
 ### Versuch: Zwei Tropfen
 

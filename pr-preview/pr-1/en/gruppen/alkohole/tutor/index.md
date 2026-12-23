@@ -41,7 +41,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Recognise and name alkanols by the OH group.
 
-Methylated spirit and lamp oil both look like clear liquids. Still they are very different substances. **Afterwards you can** recognise alcohols by their group and name them. From the chapter before you take the alkanes and their names.
+In the lab you examine everyday things. Today there are methylated spirit and lamp oil. Both look like clear liquids. Still, they are very different substances. How do they differ?
+
+**Afterwards you can** recognise alcohols by their group and name them. From the chapter before you need the alkanes and their names. Alkanes are substances made of carbon and hydrogen.
 
 ### Experiment: two liquids in water
 

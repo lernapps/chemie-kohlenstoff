@@ -41,7 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Thermoplast, Duroplast und Elastomer am Bau der Ketten erkennen.
 
-Im Sortierhof liegen Flaschen, Reifen und Griffe. **Danach kannst du** sagen, welcher Kunststoff sich einschmelzen lässt und welchen Bau ein Gegenstand braucht.
+Im Labor untersuchst du Dinge aus dem Alltag. Heute sind es Flaschen, Reifen und Griffe. Sie wurden weggeworfen. In ihnen stecken Kunststoffe. Das sind Stoffe aus sehr großen Molekülen. Was davon kann man einschmelzen?
+
+**Danach kannst du** sagen, welcher Kunststoff sich einschmelzen lässt. Du weißt auch, welchen Bau ein Gegenstand braucht.
 
 ### Versuch: Ein Gummi dehnen
 

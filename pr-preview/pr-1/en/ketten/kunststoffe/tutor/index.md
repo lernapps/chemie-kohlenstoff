@@ -41,7 +41,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 How many small molecules become very long chains.
 
-A gas turns into a bag. **Afterwards you can** explain how a plastic forms from small molecules. You need the chains from the last pages.
+In the lab you examine everyday things. Today it is a plastic bag. Its material is called a plastic. It is made from a gas. How does something you cannot see become a solid bag?
+
+**Afterwards you can** explain how a plastic forms from small molecules. You need the chains from the last pages.
 
 ### Experiment: plastic in hot water
 

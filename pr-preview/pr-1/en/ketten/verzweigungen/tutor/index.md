@@ -41,7 +41,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Same formula, different substance: build and name branched alkanes.
 
-A lighter may contain butane or isobutane. **Afterwards you can** name branched alkanes and spot isomers. You build on the straight chains of the last page.
+In the lab you examine everyday things. Today they are lighters. A lighter contains the gas butane or the gas isobutane. Both are alkanes. These are certain substances made of carbon and hydrogen. Why are there two names?
+
+**Afterwards you can** name branched alkanes and spot isomers. You build on the straight chains of the last page.
 
 ### Experiment: two gases from lighters
 

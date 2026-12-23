@@ -41,7 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Löslichkeit in Wasser mit OH-Gruppe und Kettenlänge erklären.
 
-Ein Reiniger soll Fett lösen und sich trotzdem mit Wasser mischen. **Danach kannst du** vorhersagen, wie gut sich ein Stoff in Wasser löst, und es begründen. Du baust auf Alkanolen und Wasserstoffbrücken auf.
+Im Labor untersuchst du Dinge aus dem Alltag. Heute geht es um einen Reiniger. Er soll Fett lösen und sich mit Wasser mischen. Welche Stoffe lösen sich gut in Wasser?
+
+**Danach kannst du** vorhersagen, wie gut sich ein Stoff in Wasser löst. Du kannst es auch begründen. Du baust auf Wasserstoffbrücken und Alkanolen auf. Alkanole sind bestimmte Alkohole.
 
 ### Versuch: Drei Alkohole in Wasser
 

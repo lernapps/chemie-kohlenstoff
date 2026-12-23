@@ -41,7 +41,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Explain boiling temperatures by the attractions between molecules.
 
-Natural gas is a gas, alcohol and acetic acid are liquids, although their chains are short. **Afterwards you can** explain this with the attractions between molecules. You already know the three classes.
+In the lab you examine everyday things. Today you compare natural gas, alcohol and the acid in vinegar. Natural gas is a gas. The other two are liquids. Yet all three have only short carbon chains. Why are they different?
+
+**Afterwards you can** explain this with the attractions between molecules. You already know alkanes, alkanols and alkanoic acids.
 
 ### Experiment: two drops
 
