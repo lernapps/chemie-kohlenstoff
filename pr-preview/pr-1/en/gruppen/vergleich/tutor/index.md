@@ -53,7 +53,7 @@ Interactive: Picture: of two drops on glass, ethanol disappears before water. Ho
 
 **What you see:** the chosen molecule on top, propane below, both with three C atoms. The ladder shows the boiling temperatures. **What you do:** switch the group and compare the height.
 
-**Methanol is toxic:** swallowing it, skin contact and breathing it in can poison you and damage organs (H301, H311, H331, H370).
+**Methanol is toxic if swallowed, on the skin and if breathed in, and it damages organs** (H301, H311, H331, H370).
 
 Interactive: Boiling temperatures with three C atoms: propane −42 °C, propan-1-ol 97 °C, propanoic acid 141 °C.
 
@@ -101,7 +101,7 @@ Now you can explain natural gas, alcohol, vinegar and plastic bags by the struct
 No. | Solution | F1 | F2 | F3 | F4 | F5
 1 | 1. Butane, 2. Butan-1-ol, 3. Heptan-1-ol | Heptan-1-ol, Butan-1-ol, Butane | Butan-1-ol, Butane, Heptan-1-ol | Butane, Heptan-1-ol, Butan-1-ol | Butan-1-ol, Heptan-1-ol, Butane | Heptan-1-ol, Butane, Butan-1-ol
 2 | 1. Methane, 2. Propan-1-ol, 3. Hexan-1-ol | Hexan-1-ol, Propan-1-ol, Methane | Propan-1-ol, Methane, Hexan-1-ol | Methane, Hexan-1-ol, Propan-1-ol | Propan-1-ol, Hexan-1-ol, Methane | Hexan-1-ol, Methane, Propan-1-ol
-3 | 1. Methanol, 2. Butanoic acid, 3. Hexanoic acid | Hexanoic acid, Butanoic acid, Methanol | Butanoic acid, Methanol, Hexanoic acid | Methanol, Hexanoic acid, Butanoic acid | Butanoic acid, Hexanoic acid, Methanol | Hexanoic acid, Methanol, Butanoic acid
+3 | 1. Propan-1-ol, 2. Butanoic acid, 3. Hexanoic acid | Hexanoic acid, Butanoic acid, Propan-1-ol | Butanoic acid, Propan-1-ol, Hexanoic acid | Propan-1-ol, Hexanoic acid, Butanoic acid | Butanoic acid, Hexanoic acid, Propan-1-ol | Hexanoic acid, Propan-1-ol, Butanoic acid
 4 | 1. Propane, 2. Hexan-1-ol, 3. Hexanoic acid | Hexanoic acid, Hexan-1-ol, Propane | Hexan-1-ol, Propane, Hexanoic acid | Propane, Hexanoic acid, Hexan-1-ol | Hexan-1-ol, Hexanoic acid, Propane | Hexanoic acid, Propane, Hexan-1-ol
 5 | 1. Ethanol, 2. Ethanoic acid (acetic acid), 3. Heptanoic acid | Heptanoic acid, Ethanoic acid (acetic acid), Ethanol | Ethanoic acid (acetic acid), Ethanol, Heptanoic acid | Ethanol, Heptanoic acid, Ethanoic acid (acetic acid) | Ethanoic acid (acetic acid), Heptanoic acid, Ethanol | Heptanoic acid, Ethanol, Ethanoic acid (acetic acid)
 6 | 1. Hexan-1-ol, 2. Hexanoic acid, 3. Nonanoic acid | Nonanoic acid, Hexanoic acid, Hexan-1-ol | Hexanoic acid, Hexan-1-ol, Nonanoic acid | Hexan-1-ol, Nonanoic acid, Hexanoic acid | Hexanoic acid, Nonanoic acid, Hexan-1-ol | Nonanoic acid, Hexan-1-ol, Hexanoic acid
@@ -161,7 +161,7 @@ No. | Solution | F1 | F2 | F3 | F4 | F5
 
 ### Exercise kapitel-zwei-oh
 
-- Task: A new substance: antifreeze contains glycol, CH₂OH–CH₂OH. It is toxic: swallowing it is harmful (H302), and swallowing it repeatedly can damage the kidneys (H373). Each molecule has two OH groups. What do you predict compared with ethanol?
+- Task: A new substance: antifreeze contains glycol, CH₂OH–CH₂OH. Glycol is harmful if swallowed (H302), and swallowing it repeatedly can damage the kidneys (H373). Each molecule has two OH groups. What do you predict compared with ethanol?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ It boils higher. – Two OH groups allow more hydrogen bonds.

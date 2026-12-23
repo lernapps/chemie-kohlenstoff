@@ -65,7 +65,7 @@ Bei kurzen Alkanolen überwiegt die OH-Gruppe. Bei langen überwiegt die Kette: 
 
 Auch kurze Säuren mit -COOH lösen sich gut.
 
-**Methanol ist giftig:** Verschlucken, Hautkontakt und Einatmen können vergiften und Organe schädigen (H301, H311, H331, H370).
+**Methanol ist giftig beim Verschlucken, auf der Haut und beim Einatmen und schädigt Organe** (H301, H311, H331, H370).
 
 Ähnliches löst sich in Ähnlichem: Lange Ketten lösen sich gut in Öl und Fett.
 
@@ -107,13 +107,13 @@ Nr. | r.frage | Lösung | F1 | F2 | F3 | F4 | F5
 6 | die schlechteste zuerst | 1. Octan-1-ol, 2. Hexan-1-ol, 3. Ethanol | Ethanol, Hexan-1-ol, Octan-1-ol | Hexan-1-ol, Octan-1-ol, Ethanol | Octan-1-ol, Ethanol, Hexan-1-ol | Hexan-1-ol, Ethanol, Octan-1-ol | Ethanol, Octan-1-ol, Hexan-1-ol
 7 | die beste zuerst | 1. Propan-1-ol, 2. Pentan-1-ol, 3. Nonan-1-ol | Nonan-1-ol, Pentan-1-ol, Propan-1-ol | Pentan-1-ol, Propan-1-ol, Nonan-1-ol | Propan-1-ol, Nonan-1-ol, Pentan-1-ol | Pentan-1-ol, Nonan-1-ol, Propan-1-ol | Nonan-1-ol, Propan-1-ol, Pentan-1-ol
 8 | die beste zuerst | 1. Ethanol, 2. Butan-1-ol, 3. Propan | Propan, Butan-1-ol, Ethanol | Butan-1-ol, Ethanol, Propan | Ethanol, Propan, Butan-1-ol | Butan-1-ol, Propan, Ethanol | Propan, Ethanol, Butan-1-ol
-9 | die schlechteste zuerst | 1. Hexan, 2. Heptan-1-ol, 3. Methanol | Methanol, Heptan-1-ol, Hexan | Heptan-1-ol, Hexan, Methanol | Hexan, Methanol, Heptan-1-ol | Heptan-1-ol, Methanol, Hexan | Methanol, Hexan, Heptan-1-ol
-10 | die beste zuerst | 1. Methanol, 2. Butan-1-ol, 3. Propan | Propan, Butan-1-ol, Methanol | Butan-1-ol, Methanol, Propan | Methanol, Propan, Butan-1-ol | Butan-1-ol, Propan, Methanol | Propan, Methanol, Butan-1-ol
-11 | die beste zuerst | 1. Methanol, 2. Hexan-1-ol, 3. Pentan | Pentan, Hexan-1-ol, Methanol | Hexan-1-ol, Methanol, Pentan | Methanol, Pentan, Hexan-1-ol | Hexan-1-ol, Pentan, Methanol | Pentan, Methanol, Hexan-1-ol
-12 | die schlechteste zuerst | 1. Butan, 2. Pentan-1-ol, 3. Methanol | Methanol, Pentan-1-ol, Butan | Pentan-1-ol, Butan, Methanol | Butan, Methanol, Pentan-1-ol | Pentan-1-ol, Methanol, Butan | Methanol, Butan, Pentan-1-ol
+9 | die schlechteste zuerst | 1. Hexan, 2. Butan-1-ol, 3. Ethanol | Ethanol, Butan-1-ol, Hexan | Butan-1-ol, Hexan, Ethanol | Hexan, Ethanol, Butan-1-ol | Butan-1-ol, Ethanol, Hexan | Ethanol, Hexan, Butan-1-ol
+10 | die beste zuerst | 1. Propan-1-ol, 2. Butan-1-ol, 3. Propan | Propan, Butan-1-ol, Propan-1-ol | Butan-1-ol, Propan-1-ol, Propan | Propan-1-ol, Propan, Butan-1-ol | Butan-1-ol, Propan, Propan-1-ol | Propan, Propan-1-ol, Butan-1-ol
+11 | die beste zuerst | 1. Propan-1-ol, 2. Hexan-1-ol, 3. Pentan | Pentan, Hexan-1-ol, Propan-1-ol | Hexan-1-ol, Propan-1-ol, Pentan | Propan-1-ol, Pentan, Hexan-1-ol | Hexan-1-ol, Pentan, Propan-1-ol | Pentan, Propan-1-ol, Hexan-1-ol
+12 | die schlechteste zuerst | 1. Butan, 2. Butan-1-ol, 3. Ethanol | Ethanol, Butan-1-ol, Butan | Butan-1-ol, Butan, Ethanol | Butan, Ethanol, Butan-1-ol | Butan-1-ol, Ethanol, Butan | Ethanol, Butan, Butan-1-ol
 13 | die schlechteste zuerst | 1. Hexan, 2. Heptan-1-ol, 3. Propan-1-ol | Propan-1-ol, Heptan-1-ol, Hexan | Heptan-1-ol, Hexan, Propan-1-ol | Hexan, Propan-1-ol, Heptan-1-ol | Heptan-1-ol, Propan-1-ol, Hexan | Propan-1-ol, Hexan, Heptan-1-ol
 14 | die beste zuerst | 1. Propan-1-ol, 2. Heptan-1-ol, 3. Pentan | Pentan, Heptan-1-ol, Propan-1-ol | Heptan-1-ol, Propan-1-ol, Pentan | Propan-1-ol, Pentan, Heptan-1-ol | Heptan-1-ol, Pentan, Propan-1-ol | Pentan, Propan-1-ol, Heptan-1-ol
-15 | die beste zuerst | 1. Methanol, 2. Butan-1-ol, 3. Decan-1-ol | Decan-1-ol, Butan-1-ol, Methanol | Butan-1-ol, Methanol, Decan-1-ol | Methanol, Decan-1-ol, Butan-1-ol | Butan-1-ol, Decan-1-ol, Methanol | Decan-1-ol, Methanol, Butan-1-ol
+15 | die beste zuerst | 1. Ethanol, 2. Butan-1-ol, 3. Decan-1-ol | Decan-1-ol, Butan-1-ol, Ethanol | Butan-1-ol, Ethanol, Decan-1-ol | Ethanol, Decan-1-ol, Butan-1-ol | Butan-1-ol, Decan-1-ol, Ethanol | Decan-1-ol, Ethanol, Butan-1-ol
 ```
 
 ### Aufgabe mischbar-neu
@@ -136,7 +136,7 @@ Nr. | r.frage | Lösung | F1 | F2 | F3 | F4 | F5
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ethanol – Ethanol hat OH und löst sich gut: Das passt zu Noas Satz.
   - ✗ Heptan – Heptan hat keine OH-Gruppe und sagt nichts darüber.
-  - ✗ Methanol – Methanol löst sich gut.
+  - ✗ Propan-1-ol – Propan-1-ol löst sich gut.
   - ✓ Nonan-1-ol – Es hat OH und löst sich kaum.
 - Lösung: Nonan-1-ol
 - Erklärung: Es kommt auf das Verhältnis von Gruppe und Kette an.

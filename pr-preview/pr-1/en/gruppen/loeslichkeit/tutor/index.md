@@ -65,7 +65,7 @@ In short alkanols the OH group wins. In long ones the chain wins: it pushes in b
 
 Short acids with -COOH dissolve well too.
 
-**Methanol is toxic:** swallowing it, skin contact and breathing it in can poison you and damage organs (H301, H311, H331, H370).
+**Methanol is toxic if swallowed, on the skin and if breathed in, and it damages organs** (H301, H311, H331, H370).
 
 Like dissolves like: long chains dissolve well in oil and grease.
 
@@ -107,13 +107,13 @@ No. | r.frage | Solution | F1 | F2 | F3 | F4 | F5
 6 | worst first | 1. Octan-1-ol, 2. Hexan-1-ol, 3. Ethanol | Ethanol, Hexan-1-ol, Octan-1-ol | Hexan-1-ol, Octan-1-ol, Ethanol | Octan-1-ol, Ethanol, Hexan-1-ol | Hexan-1-ol, Ethanol, Octan-1-ol | Ethanol, Octan-1-ol, Hexan-1-ol
 7 | best first | 1. Propan-1-ol, 2. Pentan-1-ol, 3. Nonan-1-ol | Nonan-1-ol, Pentan-1-ol, Propan-1-ol | Pentan-1-ol, Propan-1-ol, Nonan-1-ol | Propan-1-ol, Nonan-1-ol, Pentan-1-ol | Pentan-1-ol, Nonan-1-ol, Propan-1-ol | Nonan-1-ol, Propan-1-ol, Pentan-1-ol
 8 | best first | 1. Ethanol, 2. Butan-1-ol, 3. Propane | Propane, Butan-1-ol, Ethanol | Butan-1-ol, Ethanol, Propane | Ethanol, Propane, Butan-1-ol | Butan-1-ol, Propane, Ethanol | Propane, Ethanol, Butan-1-ol
-9 | worst first | 1. Hexane, 2. Heptan-1-ol, 3. Methanol | Methanol, Heptan-1-ol, Hexane | Heptan-1-ol, Hexane, Methanol | Hexane, Methanol, Heptan-1-ol | Heptan-1-ol, Methanol, Hexane | Methanol, Hexane, Heptan-1-ol
-10 | best first | 1. Methanol, 2. Butan-1-ol, 3. Propane | Propane, Butan-1-ol, Methanol | Butan-1-ol, Methanol, Propane | Methanol, Propane, Butan-1-ol | Butan-1-ol, Propane, Methanol | Propane, Methanol, Butan-1-ol
-11 | best first | 1. Methanol, 2. Hexan-1-ol, 3. Pentane | Pentane, Hexan-1-ol, Methanol | Hexan-1-ol, Methanol, Pentane | Methanol, Pentane, Hexan-1-ol | Hexan-1-ol, Pentane, Methanol | Pentane, Methanol, Hexan-1-ol
-12 | worst first | 1. Butane, 2. Pentan-1-ol, 3. Methanol | Methanol, Pentan-1-ol, Butane | Pentan-1-ol, Butane, Methanol | Butane, Methanol, Pentan-1-ol | Pentan-1-ol, Methanol, Butane | Methanol, Butane, Pentan-1-ol
+9 | worst first | 1. Hexane, 2. Butan-1-ol, 3. Ethanol | Ethanol, Butan-1-ol, Hexane | Butan-1-ol, Hexane, Ethanol | Hexane, Ethanol, Butan-1-ol | Butan-1-ol, Ethanol, Hexane | Ethanol, Hexane, Butan-1-ol
+10 | best first | 1. Propan-1-ol, 2. Butan-1-ol, 3. Propane | Propane, Butan-1-ol, Propan-1-ol | Butan-1-ol, Propan-1-ol, Propane | Propan-1-ol, Propane, Butan-1-ol | Butan-1-ol, Propane, Propan-1-ol | Propane, Propan-1-ol, Butan-1-ol
+11 | best first | 1. Propan-1-ol, 2. Hexan-1-ol, 3. Pentane | Pentane, Hexan-1-ol, Propan-1-ol | Hexan-1-ol, Propan-1-ol, Pentane | Propan-1-ol, Pentane, Hexan-1-ol | Hexan-1-ol, Pentane, Propan-1-ol | Pentane, Propan-1-ol, Hexan-1-ol
+12 | worst first | 1. Butane, 2. Butan-1-ol, 3. Ethanol | Ethanol, Butan-1-ol, Butane | Butan-1-ol, Butane, Ethanol | Butane, Ethanol, Butan-1-ol | Butan-1-ol, Ethanol, Butane | Ethanol, Butane, Butan-1-ol
 13 | worst first | 1. Hexane, 2. Heptan-1-ol, 3. Propan-1-ol | Propan-1-ol, Heptan-1-ol, Hexane | Heptan-1-ol, Hexane, Propan-1-ol | Hexane, Propan-1-ol, Heptan-1-ol | Heptan-1-ol, Propan-1-ol, Hexane | Propan-1-ol, Hexane, Heptan-1-ol
 14 | best first | 1. Propan-1-ol, 2. Heptan-1-ol, 3. Pentane | Pentane, Heptan-1-ol, Propan-1-ol | Heptan-1-ol, Propan-1-ol, Pentane | Propan-1-ol, Pentane, Heptan-1-ol | Heptan-1-ol, Pentane, Propan-1-ol | Pentane, Propan-1-ol, Heptan-1-ol
-15 | best first | 1. Methanol, 2. Butan-1-ol, 3. Decan-1-ol | Decan-1-ol, Butan-1-ol, Methanol | Butan-1-ol, Methanol, Decan-1-ol | Methanol, Decan-1-ol, Butan-1-ol | Butan-1-ol, Decan-1-ol, Methanol | Decan-1-ol, Methanol, Butan-1-ol
+15 | best first | 1. Ethanol, 2. Butan-1-ol, 3. Decan-1-ol | Decan-1-ol, Butan-1-ol, Ethanol | Butan-1-ol, Ethanol, Decan-1-ol | Ethanol, Decan-1-ol, Butan-1-ol | Butan-1-ol, Decan-1-ol, Ethanol | Decan-1-ol, Ethanol, Butan-1-ol
 ```
 
 ### Exercise mischbar-neu
@@ -136,7 +136,7 @@ No. | r.frage | Solution | F1 | F2 | F3 | F4 | F5
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Ethanol – Ethanol has OH and dissolves well: that fits Noa’s claim.
   - ✗ Heptane – Heptane has no OH group and says nothing about it.
-  - ✗ Methanol – Methanol dissolves well.
+  - ✗ Propan-1-ol – Propan-1-ol dissolves well.
   - ✓ Nonan-1-ol – It has OH and hardly dissolves.
 - Solution: Nonan-1-ol
 - Explanation: What matters is the balance between group and chain.

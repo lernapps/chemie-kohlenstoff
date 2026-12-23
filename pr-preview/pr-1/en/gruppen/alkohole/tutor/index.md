@@ -61,7 +61,7 @@ Interactive: Building set: ethane (C₂H₆) becomes ethanol (C₂H₆O) when on
 
 - **Alkanol**: An alcohol whose molecule is an alkane chain with the hydroxy group -OH.
 
-**Methanol is toxic:** swallowing it, skin contact and breathing it in can poison you and damage organs (H301, H311, H331, H370).
+**Methanol is toxic if swallowed, on the skin and if breathed in, and it damages organs** (H301, H311, H331, H370).
 
 The name is the alkane name with the ending **-ol**: ethane becomes ethanol. From three C atoms on, a number says which C atom carries the group: in **propan-1-ol** it is the C atom at the end, in **propan-2-ol** the middle one. As with a branch, count from the end that gives the smaller number.
 
@@ -109,13 +109,13 @@ Next: which other groups can a chain carry?
 
 ```
 No. | a.k | Choices | Solution | F1
-1 | 5 | Methanol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Hexan-1-ol | Pentan-1-ol
-2 | 4 | Methanol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Pentan-1-ol | Butan-1-ol
-3 | 6 | Methanol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Heptan-1-ol | Hexan-1-ol
-4 | 7 | Methanol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Octan-1-ol | Heptan-1-ol
-5 | 3 | Methanol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Butan-1-ol | Propan-1-ol
-6 | 2 | Methanol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Propan-1-ol | Ethanol
-7 | 8 | Methanol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Nonan-1-ol | Octan-1-ol
+1 | 5 | Propan-2-ol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Hexan-1-ol | Pentan-1-ol
+2 | 4 | Propan-2-ol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Pentan-1-ol | Butan-1-ol
+3 | 6 | Propan-2-ol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Heptan-1-ol | Hexan-1-ol
+4 | 7 | Propan-2-ol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Octan-1-ol | Heptan-1-ol
+5 | 3 | Propan-2-ol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Butan-1-ol | Propan-1-ol
+6 | 2 | Propan-2-ol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Propan-1-ol | Ethanol
+7 | 8 | Propan-2-ol; Ethanol; Propan-1-ol; Butan-1-ol; Pentan-1-ol; Hexan-1-ol; Heptan-1-ol; Octan-1-ol; Nonan-1-ol; Decan-1-ol | Nonan-1-ol | Octan-1-ol
 ```
 
 ### Exercise alkanol-reihe

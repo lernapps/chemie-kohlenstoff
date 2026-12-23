@@ -53,7 +53,7 @@ Interaktiv: Bild: Von zwei Tropfen auf Glas verschwindet Ethanol vor Wasser. So 
 
 **Das siehst du:** oben das gewählte Molekül, darunter Propan, beide mit drei C-Atomen. Die Leiter zeigt die Siedetemperaturen. **Das bedienst du:** Wechsle die Gruppe und vergleiche die Höhe.
 
-**Methanol ist giftig:** Verschlucken, Hautkontakt und Einatmen können vergiften und Organe schädigen (H301, H311, H331, H370).
+**Methanol ist giftig beim Verschlucken, auf der Haut und beim Einatmen und schädigt Organe** (H301, H311, H331, H370).
 
 Interaktiv: Siedetemperaturen mit drei C-Atomen: Propan −42 °C, Propan-1-ol 97 °C, Propansäure 141 °C.
 
@@ -101,7 +101,7 @@ Damit erklärst du Erdgas, Alkohol, Essig und Tüte mit dem Bau ihrer Moleküle.
 Nr. | Lösung | F1 | F2 | F3 | F4 | F5
 1 | 1. Butan, 2. Butan-1-ol, 3. Heptan-1-ol | Heptan-1-ol, Butan-1-ol, Butan | Butan-1-ol, Butan, Heptan-1-ol | Butan, Heptan-1-ol, Butan-1-ol | Butan-1-ol, Heptan-1-ol, Butan | Heptan-1-ol, Butan, Butan-1-ol
 2 | 1. Methan, 2. Propan-1-ol, 3. Hexan-1-ol | Hexan-1-ol, Propan-1-ol, Methan | Propan-1-ol, Methan, Hexan-1-ol | Methan, Hexan-1-ol, Propan-1-ol | Propan-1-ol, Hexan-1-ol, Methan | Hexan-1-ol, Methan, Propan-1-ol
-3 | 1. Methanol, 2. Butansäure, 3. Hexansäure | Hexansäure, Butansäure, Methanol | Butansäure, Methanol, Hexansäure | Methanol, Hexansäure, Butansäure | Butansäure, Hexansäure, Methanol | Hexansäure, Methanol, Butansäure
+3 | 1. Propan-1-ol, 2. Butansäure, 3. Hexansäure | Hexansäure, Butansäure, Propan-1-ol | Butansäure, Propan-1-ol, Hexansäure | Propan-1-ol, Hexansäure, Butansäure | Butansäure, Hexansäure, Propan-1-ol | Hexansäure, Propan-1-ol, Butansäure
 4 | 1. Propan, 2. Hexan-1-ol, 3. Hexansäure | Hexansäure, Hexan-1-ol, Propan | Hexan-1-ol, Propan, Hexansäure | Propan, Hexansäure, Hexan-1-ol | Hexan-1-ol, Hexansäure, Propan | Hexansäure, Propan, Hexan-1-ol
 5 | 1. Ethanol, 2. Ethansäure (Essigsäure), 3. Heptansäure | Heptansäure, Ethansäure (Essigsäure), Ethanol | Ethansäure (Essigsäure), Ethanol, Heptansäure | Ethanol, Heptansäure, Ethansäure (Essigsäure) | Ethansäure (Essigsäure), Heptansäure, Ethanol | Heptansäure, Ethanol, Ethansäure (Essigsäure)
 6 | 1. Hexan-1-ol, 2. Hexansäure, 3. Nonansäure | Nonansäure, Hexansäure, Hexan-1-ol | Hexansäure, Hexan-1-ol, Nonansäure | Hexan-1-ol, Nonansäure, Hexansäure | Hexansäure, Nonansäure, Hexan-1-ol | Nonansäure, Hexan-1-ol, Hexansäure
@@ -161,7 +161,7 @@ Nr. | Lösung | F1 | F2 | F3 | F4 | F5
 
 ### Aufgabe kapitel-zwei-oh
 
-- Aufgabe: Neuer Stoff: In Frostschutzmittel steckt Glykol, CH₂OH–CH₂OH. Es ist giftig: Verschlucken ist gesundheitsschädlich (H302), und wiederholtes Verschlucken kann die Nieren schädigen (H373). Jedes Molekül hat zwei OH-Gruppen. Was sagst du im Vergleich zu Ethanol voraus?
+- Aufgabe: Neuer Stoff: In Frostschutzmittel steckt Glykol, CH₂OH–CH₂OH. Glykol ist beim Verschlucken gesundheitsschädlich (H302) und kann bei wiederholtem Verschlucken die Nieren schädigen (H373). Jedes Molekül hat zwei OH-Gruppen. Was sagst du im Vergleich zu Ethanol voraus?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er siedet höher. – Zwei OH-Gruppen erlauben mehr Wasserstoffbrücken.
