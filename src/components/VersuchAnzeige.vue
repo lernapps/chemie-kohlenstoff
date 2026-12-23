@@ -468,7 +468,7 @@ const eiswuerfel = computed(() => {
         <path
           class="v-kabel"
           :d="
-            inhalt.glaeser
+            inhalt.glaeser || inhalt.teile
               ? 'M43 196H70C100 196 80 90 116 100V170'
               : gefaess === 'becherglas'
                 ? 'M43 196H70C100 196 80 60 126 72V168'

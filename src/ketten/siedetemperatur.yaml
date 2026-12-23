@@ -19,8 +19,8 @@ blocks:
   - type: section
     id: versuch
     title:
-      de: "Versuch: Pentan im warmen Wasser"
-      en: "Experiment: pentane in warm water"
+      de: "Versuch: Zwei Alkane im warmen Wasser"
+      en: "Experiment: two alkanes in warm water"
     blocks:
       - type: text
         text:

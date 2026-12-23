@@ -66,6 +66,7 @@ Ungeprüft nach den Änderungen: kein neuer Lernenden-Durchlauf, Selbsteinschät
 - Giftigkeit: Methanol in `alkohole` und `loeslichkeit` (H301, H311, H331, H370; Sicherheitsdatenblatt Carl Roth 8388, Version 2.1, 14.12.2015, Kopie der Uni Köln), Glykol in `vergleich` (H302, H373; Merck, Version 11.3, 16.04.2018, Kopie der Uni Köln). Beide Blätter sind alt; das neuere von ITW Reagents (25.05.2023) nennt für Ethandiol nur H302.
 - Siedetemperaturen: 2-Methylpropan −11 → −12, 2-Methylpentan 61 → 60 (PubChem, CRC: −11,7 und 60,21). Keine Seite zeigt diese zwei Werte zurzeit an (verzweigte Moleküle stehen auf keiner Leiter).
 - Leiter: „°C“ überlappt „200“ nicht mehr.
+- Nachprüfung: `loeslichkeit` Versuchsschritt 1 zeigt nur den Aufbau (vier Schritte), `siedetemperatur` Versuchstitel nennt kein Pentan, Methanol-Gefahr auch in `vergleich`. Auf `gruppen/einschaetzung` kann Methanol als Stoffname in Aufgaben stehen, ohne eigenen Gefahrensatz (die Seite wird aus den Übungen erzeugt).
 
 ## Ungeprüft
 
@@ -97,6 +98,7 @@ Basis ist der nachgebesserte Stand aus `vorgaben` (14f8988: Probenname unter den
 - Zeichen GHS04 und GHS09, dafür `Pfad.stroke`/`width`.
 - `.v-probe` farblos statt gelb.
 - Namen der zwei Gläser auseinandergerückt; Name des harten Teils innerhalb des Becherglases.
+- Thermometerkabel weicht auch Gegenständen aus (`inhalt.teile`), damit es nicht durch „Kügelchen“ läuft.
 - Entfallen: unser `inhalt.stopfen`; jetzt `stand.stopfen` aus der Vorlage.
 
 ## Funde an Vorlage, Werkzeug, Lernlandkarte

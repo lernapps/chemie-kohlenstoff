@@ -37,8 +37,8 @@ blocks:
         props:
           vermutung:
             frage:
-              de: "Vermute zuerst: Von jedem der drei Alkohole kommt reichlich in Wasser. Welche bilden eine eigene Schicht?"
-              en: "Guess first: plenty of each of the three alcohols is added to water. Which form their own layer?"
+              de: "Vermute zuerst: Von jedem der drei Alkohole kommt reichlich in Wasser. Welcher oder welche bilden eine eigene Schicht?"
+              en: "Guess first: plenty of each of the three alcohols is added to water. Which one or ones form their own layer?"
             optionen:
               - de: Keiner der drei
                 en: None of the three
@@ -95,8 +95,15 @@ blocks:
               en: alcohol
           schritte:
             - satz:
-                de: "Glas 1: Ethanol in Wasser. Eine klare Flüssigkeit, auch mit viel Ethanol."
-                en: "Tube 1: ethanol in water. One clear liquid, even with a lot of ethanol."
+                de: "Glas 1: Im Reagenzglas ist Wasser. Gleich kommt Ethanol dazu."
+                en: "Tube 1: there is water in the test tube. Ethanol will be added next."
+              inhalt:
+                fluessig: 0.4
+                farbe: wasser
+              stand: {}
+            - satz:
+                de: "Viel Ethanol kommt in Glas 1 und wird geschwenkt. Du siehst eine einzige klare Flüssigkeit."
+                en: "A lot of ethanol goes into tube 1 and is swirled. You see one clear liquid."
               inhalt:
                 fluessig: 0.7
                 farbe: wasser
@@ -314,8 +321,8 @@ blocks:
               data: loeslich
         task:
           text:
-            de: Ordne nach der Löslichkeit in Wasser, {{r.frage}}.
-            en: Order by solubility in water, {{r.frage}}.
+            de: Ordne nach der Löslichkeit in Wasser, **{{r.frage}}**.
+            en: Order by solubility in water, **{{r.frage}}**.
         answer:
           value: r.folge
           compare: order

@@ -126,10 +126,16 @@ blocks:
         text:
           de:
             "**Das siehst du:** oben das gewählte Molekül, darunter Propan, beide mit drei C-Atomen. Die Leiter zeigt die
-            Siedetemperaturen. **Das bedienst du:** Wechsle die Gruppe und vergleiche die Höhe."
+            Siedetemperaturen. **Das bedienst du:** Wechsle die Gruppe und vergleiche die Höhe.
+
+
+            **Methanol ist giftig:** Verschlucken, Hautkontakt und Einatmen können vergiften und Organe schädigen (H301, H311, H331, H370)."
           en:
             "**What you see:** the chosen molecule on top, propane below, both with three C atoms. The ladder shows the boiling
-            temperatures. **What you do:** switch the group and compare the height."
+            temperatures. **What you do:** switch the group and compare the height.
+
+
+            **Methanol is toxic:** swallowing it, skin contact and breathing it in can poison you and damage organs (H301, H311, H331, H370)."
       - type: vue-component
         component: MolekuelBaukasten
         props:
