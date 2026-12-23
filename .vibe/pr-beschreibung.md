@@ -29,7 +29,7 @@ Neu: Komponente `MolekuelBaukasten`, Versuche mit `VersuchAnzeige` (C-02), Selbs
 
 ## Lernbarkeitsprüfung (Nachtrag 3, `.vibe/lernpruefung.md`)
 
-Alle zehn Funde „muss vor dem Merge“ bearbeitet; die Nachprüfung der Stellen durch `fable` steht aus.
+Alle zehn Funde „muss vor dem Merge“ bearbeitet; Die Nachprüfung der behobenen Stellen durch `fable` findet keinen offenen Muss-Punkt (de und en, 360 px; Details und neue „kann später“-Funde im Abschnitt „Nachprüfung“ des Berichts). Nicht nachgeprüft: Selbsteinschätzung, Tutor-Seiten, 1280 px.
 
 1. `loeslich-ordnen`: je ein Stoff aus gut, mäßig, kaum; jede falsche Folge hat eine eigene Rückmeldung.
 2. `-COOH` bildet Wasserstoffbrücken: steht jetzt im Modell und im Merke vor `mischbar-neu`.
