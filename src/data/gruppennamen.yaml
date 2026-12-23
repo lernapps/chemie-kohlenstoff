@@ -3,47 +3,119 @@
   name:
     de: Propan-1-ol
     en: Propan-1-ol
+  falle:
+    de: Butan-1-ol
+    en: Butan-1-ol
+  verwechselt:
+    de: Propanal
+    en: Propanal
 - f: CH₃CH₂CHO
   name:
     de: Propanal
     en: Propanal
+  falle:
+    de: Butanal
+    en: Butanal
+  verwechselt:
+    de: Propansäure
+    en: Propanoic acid
 - f: CH₃CH₂COOH
   name:
     de: Propansäure
     en: Propanoic acid
+  falle:
+    de: Butansäure
+    en: Butanoic acid
+  verwechselt:
+    de: Propan-1-ol
+    en: Propan-1-ol
 - f: CH₃(CH₂)₃OH
   name:
     de: Butan-1-ol
     en: Butan-1-ol
+  falle:
+    de: Propan-1-ol
+    en: Propan-1-ol
+  verwechselt:
+    de: Butanal
+    en: Butanal
 - f: CH₃(CH₂)₂CHO
   name:
     de: Butanal
     en: Butanal
+  falle:
+    de: Propanal
+    en: Propanal
+  verwechselt:
+    de: Butansäure
+    en: Butanoic acid
 - f: CH₃(CH₂)₂COOH
   name:
     de: Butansäure
     en: Butanoic acid
+  falle:
+    de: Propansäure
+    en: Propanoic acid
+  verwechselt:
+    de: Butan-1-ol
+    en: Butan-1-ol
 - f: CH₃(CH₂)₄OH
   name:
     de: Pentan-1-ol
     en: Pentan-1-ol
+  falle:
+    de: Butan-1-ol
+    en: Butan-1-ol
+  verwechselt:
+    de: Pentanal
+    en: Pentanal
 - f: CH₃(CH₂)₃CHO
   name:
     de: Pentanal
     en: Pentanal
+  falle:
+    de: Butanal
+    en: Butanal
+  verwechselt:
+    de: Pentansäure
+    en: Pentanoic acid
 - f: CH₃(CH₂)₃COOH
   name:
     de: Pentansäure
     en: Pentanoic acid
+  falle:
+    de: Butansäure
+    en: Butanoic acid
+  verwechselt:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
 - f: CH₃(CH₂)₅OH
   name:
     de: Hexan-1-ol
     en: Hexan-1-ol
+  falle:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
+  verwechselt:
+    de: Hexanal
+    en: Hexanal
 - f: CH₃(CH₂)₄CHO
   name:
     de: Hexanal
     en: Hexanal
+  falle:
+    de: Pentanal
+    en: Pentanal
+  verwechselt:
+    de: Hexansäure
+    en: Hexanoic acid
 - f: CH₃(CH₂)₄COOH
   name:
     de: Hexansäure
     en: Hexanoic acid
+  falle:
+    de: Pentansäure
+    en: Pentanoic acid
+  verwechselt:
+    de: Hexan-1-ol
+    en: Hexan-1-ol

@@ -24,9 +24,9 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Das kannst du zu Hause selbst tun: ein Glas, ein wenig Natron und Haushaltsessig. Lass nichts in die Augen spritzen."
+          de: "Das kannst du zu Hause selbst tun: ein Glas, ein wenig Natron und Haushaltsessig. Nimm **keine Essig-Essenz**: Sie ist ätzend. Lass nichts in die Augen spritzen."
           en:
-            "You can try this at home: a glass, a little baking soda and household vinegar. Do not let it splash into your
+            "You can try this at home: a glass, a little baking soda and household vinegar. Do **not** use vinegar essence: it is corrosive. Do not let it splash into your
             eyes."
       - type: vue-component
         component: VersuchAnzeige
@@ -98,8 +98,7 @@ blocks:
             bedienst du:** Wechsle zwischen -OH, -CHO und -COOH und ändere die Länge. Beachte: Das C-Atom in CHO und COOH zählt
             zur Kette."
           en:
-            "**What you see:** the chain with a group on the right. A double line is a double bond to the O atom. **What you
-            operate:** switch between -OH, -CHO and -COOH and change the length. Note: the C atom in CHO and COOH belongs to
+            "**What you see:** the chain with a group on the right. A double line is a double bond to the O atom. **What you do:** switch between -OH, -CHO and -COOH and change the length. Note: the C atom in CHO and COOH belongs to
             the chain."
       - type: vue-component
         component: MolekuelBaukasten
@@ -210,15 +209,15 @@ blocks:
           de: Alkanal
           en: Alkanal
         explanation:
-          de: "Ein Aldehyd: Kette mit der Aldehydgruppe -CHO am Ende."
-          en: "An aldehyde: a chain with the aldehyde group -CHO at the end."
+          de: "Stoff, dessen Kette am Ende die Gruppe -CHO trägt. Man nennt ihn auch Aldehyd."
+          en: "A substance whose chain carries the group -CHO at the end. It is also called an aldehyde."
       - type: definition
         term:
           de: Alkansäure
           en: Alkanoic acid
         explanation:
-          de: "Eine Carbonsäure: Kette mit der Carboxygruppe -COOH am Ende."
-          en: "A carboxylic acid: a chain with the carboxy group -COOH at the end."
+          de: "Stoff, dessen Kette am Ende die Gruppe -COOH (Carboxygruppe) trägt. Man nennt ihn auch Carbonsäure."
+          en: "A substance whose chain carries the group -COOH (carboxy group) at the end. It is also called a carboxylic acid."
       - type: table
         caption:
           de: Woran erkennst du die Stoffklasse?
@@ -282,6 +281,11 @@ blocks:
                 en: Alkanal
               - de: Alkansäure
                 en: Alkanoic acid
+        mistakes:
+          - value: r.falle
+            message:
+              de: "Lies die ganze Gruppe am Kettenende: Welche Atome gehören dazu?"
+              en: "Read the whole group at the chain end: which atoms belong to it?"
         hint:
           de: Schau auf das rechte Ende der Formel.
           en: Look at the right end of the formula.
@@ -324,6 +328,15 @@ blocks:
                 en: Hexanal
               - de: Hexansäure
                 en: Hexanoic acid
+        mistakes:
+          - value: r.falle
+            message:
+              de: "Die Klasse stimmt, die Zahl der C-Atome nicht. Zähle alle, auch das C in der Gruppe."
+              en: "The class is right, the number of C atoms is not. Count all, including the C in the group."
+          - value: r.verwechselt
+            message:
+              de: "Die Zahl der C-Atome stimmt, die Gruppe nicht. Vergleiche das Kettenende mit der Tabelle."
+              en: "The number of C atoms is right, the group is not. Compare the chain end with the table."
         hint:
           de: Erst die Gruppe bestimmen, dann alle C-Atome zählen, auch das in der Gruppe.
           en: First find the group, then count all C atoms, including the one in the group.

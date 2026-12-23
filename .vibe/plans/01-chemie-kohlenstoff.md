@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 4, plan-file: 3 }
+failedChecks: { checks-pass: 6, plan-file: 3 }
 ---
 
 # Plan: chemie-kohlenstoff, first version
@@ -64,6 +64,18 @@ Die Aufgabenzeilen ändert nur `lernapps plan`; deshalb steht die Abweichung hie
 - Schlussprüfung 1 (Aufgabe „whole-app check“): ein neuer Agent ohne Vorwissen als Kind der Zielstufe, ganze App in de und en.
 - Schlussprüfung 2 (Aufgabe „subject check … on all pages“): ein weiterer neuer Agent für Chemie, Sicherheit (GESTIS) und Bildrechte. Danach ist alles „ungeprüft“ belegt oder gestrichen.
 - Phase Commit: gestrichen sind „publish“, „lernapps-commit/Publish“, „lernapps-listing“, „list“ und beide Pushes auf `main` (`plan skip`, sobald an der Reihe; Haltepunkte bleiben offen). Ende ist der PR `work` → `main` mit Funden, Änderungen und Ungeprüftem; Merge und Katalogeintrag machen Mensch und Orchestrator.
+
+### Stand nach den zwei Schlussprüfungen (2026-12-23)
+
+Funde: `.vibe/pruefung-fach.md`, `.vibe/pruefung-lernende.md`. Zusammenfassung für den PR: `.vibe/pr-beschreibung.md`.
+
+- Behoben: Fach 1–12; Lernende S1–S4, M1–M9 (M3 nur für typische Fehler), leichte bis auf zwei (siehe unten).
+- Nachtrag 3 der Regeln: schwierigere Aufgaben `kapitel-…` am Ende beider Kapitel. Lernbarkeitsprüfung (fable) steht noch aus.
+- Selbsteinschätzung in beiden Kapiteln (9 und 8 Aufgaben), je ein Durchlauf im Browser.
+- Neu belegt: n-Heptan (ITW Reagents, Druckdatum 11.07.2025: H225, H304, H315, H336, H410, Siedetemperatur 98 °C), `https://itwreagents.com/download_file/sds/322062/de/sds_322062_de.pdf`; Ethylenglycol und Löslichkeit von Pentan: de.wikipedia.
+- Nicht behoben: Umbruch „Propansäu-re“ (Ordnen-Komponente der Laufzeit); 404 im Lernenden-Check in 18 Seitenaufrufen nicht wieder aufgetreten.
+- Ungeprüft: Siedetemperaturen außer Butan, Isobutan, Pentan, Hexan, Heptan nicht erneut nachgeprüft (Werte aus der Baurunde, NIST; erneuter Abruf: NIST 403, PubChem gedrosselt, de.wikipedia-API 429; nicht umgangen). Kein Versuch real durchgeführt. Löslichkeitsklassen nur plausibel. Haushaltsessig ohne Datenblatt.
+- Haltepunkte „research“, „confirm the plan“ und „pattern page“ bleiben im Werkzeug offen (kein Wortlaut einer Antwort; Genehmigung durch den Orchestrator, siehe oben). Nach dem Phasenwechsel lassen sich die ersten zwei nicht mehr abhaken.
 
 ### Kapitel und Seiten
 
@@ -354,7 +366,7 @@ page, which a link. -->
 - [x] Musterseite src/ketten/alkane.yaml mit src/app.yaml und src/ketten/chapter.yaml bauen; zeigt Baukasten und Aufgabenregeln; Commit
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel ketten: Wiederholung, verzweigungen, siedetemperatur, kunststoffe, kunststoffe-eigenschaften bauen (ein Subagent); Commit

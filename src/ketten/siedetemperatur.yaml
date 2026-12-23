@@ -24,10 +24,12 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Nur zeigen lassen, ohne Flamme: Pentan ist leicht entzündbar (H225), beim Verschlucken gefährlich für
-            die Lunge (H304), macht schläfrig (H336) und schadet Wasserlebewesen (H411)."
-          en: "Demonstration only, no flame: pentane is highly flammable (H225), dangerous to the lungs if swallowed
-            (H304), causes drowsiness (H336) and harms aquatic life (H411)."
+          de: "Nur zeigen lassen, im Abzug, ohne Flamme. Pentan: leicht entzündbar (H225), kann beim Verschlucken
+            und Eindringen in die Atemwege tödlich sein (H304), macht schläfrig (H336), schadet Wasserlebewesen (H411),
+            wiederholter Kontakt macht die Haut spröde (EUH066). Heptan: leicht entzündbar (H225), kann beim Verschlucken und Eindringen in die Atemwege tödlich sein (H304), reizt die Haut (H315), macht schläfrig (H336), sehr giftig für Wasserlebewesen (H410)."
+          en: "Demonstration only, in a fume hood, no flame. Pentane: highly flammable (H225), may be fatal if swallowed
+            and it enters the airways (H304), causes drowsiness (H336), harms aquatic life (H411), repeated contact
+            dries the skin (EUH066). Heptane: highly flammable (H225), may be fatal if swallowed and it enters the airways (H304), irritates the skin (H315), causes drowsiness (H336), very toxic to aquatic life (H410)."
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -68,8 +70,8 @@ blocks:
                 de: "GHS02: entzündbar"
                 en: "GHS02: flammable"
               ghs07:
-                de: "GHS07: Achtung"
-                en: "GHS07: warning"
+                de: "GHS07: reizend, gesundheitsschädlich"
+                en: "GHS07: irritant, harmful"
               ghs08:
                 de: "GHS08: Gesundheitsgefahr"
                 en: "GHS08: health hazard"
@@ -81,43 +83,55 @@ blocks:
               en: "Thermometer: {t} °C"
           schritte:
             - satz:
-                de:
-                  "Im Becherglas steht Wasser mit 45 °C, ohne Brenner. Zwei Reagenzgläser sind bereit: eines mit Pentan,
-                  eines mit Hexan."
-                en: "The beaker holds water at 45 °C, no burner. Two test tubes are ready: one with pentane, one with
-                  hexane."
+                de: "Im Becherglas steht Wasser mit 45 °C, ohne Brenner. Darüber hängen zwei Reagenzgläser: eines mit Pentan, eines mit Heptan."
+                en: "The beaker holds water at 45 °C, no burner. Two test tubes hang above it: one with pentane, one with heptane."
               inhalt:
-                fluessig: 0.7
+                fluessig: 0.55
                 farbe: wasser
+                glaeser:
+                  - name: { de: Pentan, en: pentane }
+                    fluessig: 0.5
+                    hoch: true
+                  - name: { de: Heptan, en: heptane }
+                    fluessig: 0.5
+                    hoch: true
               stand:
                 thermometer: 45
             - satz:
                 de: "Das Glas mit Pentan taucht in das warme Wasser: Im Pentan steigen Blasen auf, es siedet."
                 en: "The tube with pentane goes into the warm water: bubbles rise in the pentane, it boils."
               inhalt:
-                fluessig: 0.7
+                fluessig: 0.55
                 farbe: wasser
-                blasen: true
+                glaeser:
+                  - name: { de: Pentan, en: pentane }
+                    fluessig: 0.45
+                    blasen: true
+                  - name: { de: Heptan, en: heptane }
+                    fluessig: 0.5
+                    hoch: true
               stand:
                 thermometer: 45
             - satz:
-                de: "Das Glas mit Hexan taucht in dasselbe Wasser: Es bleibt ruhig."
-                en: "The tube with hexane goes into the same water: it stays calm."
+                de: "Auch das Glas mit Heptan taucht ein: Im Heptan passiert nichts, es bleibt ruhig."
+                en: "The tube with heptane goes in too: nothing happens in the heptane, it stays calm."
               inhalt:
-                fluessig: 0.7
+                fluessig: 0.55
                 farbe: wasser
+                glaeser:
+                  - name: { de: Pentan, en: pentane }
+                    fluessig: 0.35
+                    blasen: true
+                  - name: { de: Heptan, en: heptane }
+                    fluessig: 0.5
               stand:
                 thermometer: 45
           deutung:
-            de: "So erklärst du es: Die Siedetemperatur von Pentan (36 °C) liegt unter 45 °C, die von Hexan (69 °C)
-              darüber. Ein C-Atom mehr in der Kette macht so viel aus."
-            en: "How you explain it: the boiling temperature of pentane (36 °C) is below 45 °C, that of hexane (69 °C)
-              above. One more C atom in the chain makes that much difference."
+            de: "So erklärst du es: Die Siedetemperatur von Pentan (36 °C) liegt unter 45 °C, die von Heptan (98 °C) darüber. Zwei C-Atome mehr in der Kette machen so viel aus."
+            en: "How you explain it: the boiling temperature of pentane (36 °C) is below 45 °C, that of heptane (98 °C) above. Two more C atoms in the chain make that much difference."
         nojs:
-          de: "Bild: In 45 °C warmem Wasser siedet Pentan, Hexan bleibt ruhig. So erklärst du es: Pentan siedet bei
-            36 °C, Hexan erst bei 69 °C."
-          en: "Picture: in water at 45 °C pentane boils while hexane stays calm. How you explain it: pentane boils at
-            36 °C, hexane only at 69 °C."
+          de: "Bild: In 45 °C warmem Wasser siedet Pentan, Heptan bleibt ruhig. So erklärst du es: Pentan siedet bei 36 °C, Heptan erst bei 98 °C."
+          en: "Picture: in water at 45 °C pentane boils while heptane stays calm. How you explain it: pentane boils at 36 °C, heptane only at 98 °C."
   - type: section
     id: modell
     title:
@@ -131,7 +145,7 @@ blocks:
             Die gestrichelte Linie ist Raumtemperatur: Punkte darunter sind Gase. **Das bedienst du:** Verlängere die
             Kette Schritt für Schritt und beobachte die Abstände."
           en: "**What you see:** each dot is an alkane, further right with more C atoms, higher up with a higher boiling
-            temperature. The dashed line is room temperature: dots below it are gases. **What you operate:** lengthen
+            temperature. The dashed line is room temperature: dots below it are gases. **What you do:** lengthen
             the chain step by step and watch the gaps."
       - type: vue-component
         component: MolekuelBaukasten
@@ -244,7 +258,8 @@ blocks:
 
 
             Ein verzweigtes Molekül ist kompakter als sein gerades Isomer. Es berührt andere weniger und siedet tiefer:
-            Pentan bei 36 °C, 2,2-Dimethylpropan bei 9 °C."
+            Pentan bei 36 °C, 2,2-Dimethylpropan bei 9 °C. Genauso bei den Feuerzeuggasen: Butan siedet bei −1 °C, Isobutan
+            (2-Methylpropan) schon bei −12 °C."
           en: "When a liquid boils, whole molecules separate. The bonds **inside** the molecule stay.
 
 
@@ -252,8 +267,8 @@ blocks:
             touch. Then the attraction is stronger and the boiling temperature higher.
 
 
-            A branched molecule is more compact than its straight isomer. It touches others less and boils lower: pentane
-            at 36 °C, 2,2-dimethylpropane at 9 °C."
+            A branched molecule is more compact than its straight isomer. It touches others less and boils lower: pentane at 36 °C, 2,2-dimethylpropane at 9 °C. The same with the lighter gases: butane boils at −1 °C, isobutane
+            (2-methylpropane) already at −12 °C."
       - type: definition
         term:
           de: Van-der-Waals-Kräfte
@@ -302,6 +317,8 @@ blocks:
           value: k.name
           compare:
             choice:
+              - de: Methan
+                en: Methane
               - de: Ethan
                 en: Ethane
               - de: Propan
@@ -320,6 +337,11 @@ blocks:
                 en: Nonane
               - de: Decan
                 en: Decane
+        mistakes:
+          - value: k.davor
+            message:
+              de: "Dieses Alkan siedet bei der Temperatur schon. Vergleiche seinen Wert auf der Leiter mit ihr, auch das Minuszeichen."
+              en: "This alkane already boils at that temperature. Compare its value on the ladder with it, including the minus sign."
         hint:
           de: Suche den ersten Punkt, dessen Wert über der Temperatur liegt.
           en: Find the first dot whose value is above the temperature.
@@ -338,6 +360,11 @@ blocks:
         answer:
           value: map(sortBy(a, siede), name)
           compare: order
+        mistakes:
+          - value: reverse(map(sortBy(a, siede), name))
+            message:
+              de: "Deine Reihenfolge läuft verkehrt herum: Gesucht ist die niedrigste Siedetemperatur zuerst."
+              en: "Your order runs the wrong way: the lowest boiling temperature comes first."
         hint:
           de: Der Name verrät die Kettenlänge.
           en: The name tells the chain length.
@@ -386,14 +413,14 @@ blocks:
         options:
           - text:
               de: Butan ist bei dieser Kälte noch flüssig, es verdampft kaum.
-              en: At this cold butane is still liquid and hardly evaporates.
+              en: At this temperature butane is still liquid and hardly evaporates.
             correct: true
             info:
               de: −10 °C liegt unter der Siedetemperatur von Butan, aber über der von Propan.
               en: −10 °C is below the boiling temperature of butane but above that of propane.
           - text:
               de: Butan ist bei dieser Kälte gefroren.
-              en: At this cold butane has frozen.
+              en: At this temperature butane has frozen.
             correct: false
             info:
               de: "Im Kocher hört man es noch schwappen: Es ist flüssig, nur verdampft es nicht."

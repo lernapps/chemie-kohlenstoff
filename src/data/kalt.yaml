@@ -3,35 +3,62 @@
   name:
     de: Ethan
     en: Ethane
+  davor:
+    de: Methan
+    en: Methane
 - t: -60
   name:
     de: Propan
     en: Propane
+  davor:
+    de: Ethan
+    en: Ethane
 - t: -20
   name:
     de: Butan
     en: Butane
+  davor:
+    de: Propan
+    en: Propane
 - t: 20
   name:
     de: Pentan
     en: Pentane
+  davor:
+    de: Butan
+    en: Butane
 - t: 50
   name:
     de: Hexan
     en: Hexane
+  davor:
+    de: Pentan
+    en: Pentane
 - t: 80
   name:
     de: Heptan
     en: Heptane
+  davor:
+    de: Hexan
+    en: Hexane
 - t: 110
   name:
     de: Octan
     en: Octane
+  davor:
+    de: Heptan
+    en: Heptane
 - t: 140
   name:
     de: Nonan
     en: Nonane
+  davor:
+    de: Octan
+    en: Octane
 - t: 160
   name:
     de: Decan
     en: Decane
+  davor:
+    de: Nonan
+    en: Nonane

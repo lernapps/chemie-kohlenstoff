@@ -18,7 +18,7 @@ blocks:
     id: versuch
     title:
       de: "Versuch: Zwei Feuerzeuggase"
-      en: "Experiment: two lighter gases"
+      en: "Experiment: two gases from lighters"
     blocks:
       - type: text
         text:
@@ -29,8 +29,9 @@ blocks:
       - type: vue-component
         component: VersuchAnzeige
         props:
-          gefaess: reagenzglas
-          geraete: []
+          gefaess: becherglas
+          geraete:
+            - thermometer
           sicherheit:
             - schutzbrille
             - abzug
@@ -40,6 +41,9 @@ blocks:
             bild:
               de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
               en: Set-up of the experiment. The sentence below says what you see.
+            thermometer:
+              de: "Thermometer: {t} °C"
+              en: "Thermometer: {t} °C"
             ebene:
               de: Stoff
               en: Substance
@@ -67,33 +71,56 @@ blocks:
                 en: "GHS04: gas under pressure"
           schritte:
             - satz:
-                de: Ein Kältebad ist auf −5 °C gekühlt. Ein leeres Reagenzglas steht bereit.
-                en: A cooling bath is at −5 °C. An empty test tube is ready.
-              inhalt: {}
-              stand: {}
-            - satz:
-                de: Gas A wird in das gekühlte Glas geleitet. Es sammelt sich als Flüssigkeit und bleibt ruhig.
-                en: Gas A is led into the cooled tube. It collects as a liquid and stays calm.
+                de: Zwei Gase wurden im Kältebad bei −20 °C zu Flüssigkeiten abgekühlt, jedes in einem eigenen Reagenzglas.
+                en: Two gases have been cooled to liquids in a cooling bath at −20 °C, each in its own test tube.
               inhalt:
-                fluessig: 0.35
-              stand: {}
+                fluessig: 0.7
+                farbe: farblos
+                glaeser:
+                  - name: { de: Gas A, en: gas A }
+                    fluessig: 0.5
+                  - name: { de: Gas B, en: gas B }
+                    fluessig: 0.5
+              stand:
+                thermometer: -20
             - satz:
-                de: "Jetzt Gas B in ein zweites gekühltes Glas: Es bleibt nicht ruhig flüssig, sondern siedet."
-                en: "Now gas B into a second cooled tube: it does not stay a calm liquid, it boils."
+                de: "Beide Gläser stehen jetzt in einem Bad von −5 °C: Im Glas mit Gas B steigen Blasen auf, es siedet. Gas A bleibt ruhig."
+                en: "Both tubes now stand in a bath at −5 °C: bubbles rise in the tube with gas B, it boils. Gas A stays calm."
               inhalt:
-                fluessig: 0.25
-                blasen: true
-              stand: {}
+                fluessig: 0.7
+                farbe: farblos
+                glaeser:
+                  - name: { de: Gas A, en: gas A }
+                    fluessig: 0.5
+                  - name: { de: Gas B, en: gas B }
+                    fluessig: 0.5
+                    blasen: true
+              stand:
+                thermometer: -5
+            - satz:
+                de: Nach einer Weile ist von Gas B viel weniger Flüssigkeit übrig. Gas A steht noch gleich hoch.
+                en: After a while much less liquid is left of gas B. Gas A is still as high as before.
+              inhalt:
+                fluessig: 0.7
+                farbe: farblos
+                glaeser:
+                  - name: { de: Gas A, en: gas A }
+                    fluessig: 0.5
+                  - name: { de: Gas B, en: gas B }
+                    fluessig: 0.2
+                    blasen: true
+              stand:
+                thermometer: -5
           deutung:
-            de: "So erklärst du es: Gas A ist Butan, Gas B ist Isobutan. Eine Analyse ergibt für beide C₄H₁₀. Trotzdem
+            de:
+              "So erklärst du es: Gas A ist Butan, Gas B ist Isobutan (2-Methylpropan). Eine Analyse ergibt für beide C₄H₁₀. Trotzdem
               sind es zwei Stoffe. Die Atome müssen also verschieden verbunden sein."
-            en: "How you explain it: gas A is butane, gas B is isobutane. Analysis gives C₄H₁₀ for both. Still they
+            en:
+              "How you explain it: gas A is butane, gas B is isobutane (2-methylpropane). Analysis gives C₄H₁₀ for both. Still they
               are two substances. So the atoms must be connected differently."
         nojs:
-          de: "Bild: Bei −5 °C bleibt Gas A als Flüssigkeit ruhig, Gas B siedet. So erklärst du es: Beide haben die
-            Summenformel C₄H₁₀, ihre Moleküle sind aber verschieden gebaut."
-          en: "Picture: at −5 °C gas A stays a calm liquid while gas B boils. How you explain it: both have the formula
-            C₄H₁₀, but their molecules are built differently."
+          de: "Bild: Zwei bei −20 °C verflüssigte Gase stehen in einem Bad von −5 °C. Gas A bleibt ruhig, Gas B siedet. So erklärst du es: A ist Butan, B ist Isobutan (2-Methylpropan). Beide haben die Summenformel C₄H₁₀, ihre Moleküle sind aber verschieden gebaut."
+          en: "Picture: two gases liquefied at −20 °C stand in a bath at −5 °C. Gas A stays calm, gas B boils. How you explain it: A is butane, B is isobutane (2-methylpropane). Both have the formula C₄H₁₀, but their molecules are built differently."
   - type: section
     id: modell
     title:
@@ -112,7 +139,7 @@ blocks:
           en: "A chain can have a side branch, like a tree. The branch here is a CH₃ group, called **methyl**.
 
 
-            **What you see:** the numbers on the C atoms count the longest chain. **What you operate:** make the chain
+            **What you see:** the numbers on the C atoms count the longest chain. **What you do:** make the chain
             four long, then press “at C2”. Read the name and formula. “Remove branch” takes it off. Then try two branches."
       - type: vue-component
         component: MolekuelBaukasten
@@ -235,7 +262,14 @@ blocks:
             3. Schreibe Zahl und „Methyl“ davor, bei zwei Zweigen „Dimethyl“ mit beiden Zahlen.
 
 
-            In der Kurzschreibweise steht ein Zweig in Klammern hinter seinem C-Atom."
+            In der Kurzschreibweise steht ein Zweig in Klammern hinter seinem C-Atom:
+
+
+            - CH₃–CH(CH₃)–CH₃: Am zweiten C-Atom hängt ein Zweig CH₃.
+
+            - CH₃–C(CH₃)₂–CH₃: (CH₃)₂ heißt **zwei** Zweige CH₃ am selben C-Atom.
+
+            - CH₃–CH(CH₂–CH₃)–CH₃: Der Zweig hat zwei C-Atome. Prüfe, ob die längste Kette durch ihn läuft."
           en: "How to name:
 
 
@@ -246,7 +280,14 @@ blocks:
             3. Put number and “methyl” in front, with two branches “dimethyl” and both numbers.
 
 
-            In the short notation a branch is written in brackets after its C atom."
+            In the short notation a branch is written in brackets after its C atom:
+
+
+            - CH₃–CH(CH₃)–CH₃: the second C atom carries one CH₃ branch.
+
+            - CH₃–C(CH₃)₂–CH₃: (CH₃)₂ means **two** CH₃ branches on the same C atom.
+
+            - CH₃–CH(CH₂–CH₃)–CH₃: the branch has two C atoms. Check whether the longest chain runs through it."
   - type: section
     id: uebung
     title:
@@ -288,6 +329,11 @@ blocks:
                 en: 3-Methylhexane
               - de: 3,3-Dimethylpentan
                 en: 3,3-Dimethylpentane
+        mistakes:
+          - value: v.falle
+            message:
+              de: "Prüfe zwei Dinge: Wie lang ist die längste Kette, auch um die Ecke? Wie viele Zweige hängen wo?"
+              en: "Check two things: how long is the longest chain, also around corners? How many branches sit where?"
         hint:
           de: Eine Klammer kann zur längsten Kette gehören.
           en: A bracket can belong to the longest chain.
@@ -328,6 +374,11 @@ blocks:
                 en: Nonane
               - de: Decan
                 en: Decane
+        mistakes:
+          - value: i.stamm
+            message:
+              de: "Das ist nur die Stammkette. Die C-Atome der Methylgruppen gehören mit dazu."
+              en: "That is only the parent chain. The C atoms of the methyl groups count too."
         hint:
           de: "Zähle alle C-Atome: Stammkette und jede Methylgruppe."
           en: "Count all C atoms: parent chain and every methyl group."

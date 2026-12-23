@@ -25,11 +25,11 @@ blocks:
       - type: text
         text:
           de:
-            "Nur zeigen lassen, ohne Flamme. Ethanol: leicht entzündbar, reizt die Augen. Butan-1-ol: entzündbar (H226), gesundheitsschädlich
+            "Nur zeigen lassen, ohne Flamme. Ethanol: leicht entzündbar (H225), reizt die Augen (H319). Butan-1-ol: entzündbar (H226), gesundheitsschädlich
             beim Verschlucken (H302), reizt Haut und Atemwege (H315, H335), schwere Augenschäden (H318), macht benommen (H336).
             Octan-1-ol: reizt die Augen (H319), schadet Wasserlebewesen (H412)."
           en:
-            "Demonstration only, no flame. Ethanol: highly flammable, irritates the eyes. Butan-1-ol: flammable (H226), harmful
+            "Demonstration only, no flame. Ethanol: highly flammable (H225), irritates the eyes (H319). Butan-1-ol: flammable (H226), harmful
             if swallowed (H302), irritates skin and airways (H315, H335), serious eye damage (H318), causes drowsiness (H336).
             Octan-1-ol: irritates the eyes (H319), harms aquatic life (H412)."
       - type: vue-component
@@ -69,8 +69,8 @@ blocks:
                 de: "GHS05: ätzend"
                 en: "GHS05: corrosive"
               ghs07:
-                de: "GHS07: Achtung"
-                en: "GHS07: warning"
+                de: "GHS07: reizend, gesundheitsschädlich"
+                en: "GHS07: irritant, harmful"
             unten:
               de: Wasser
               en: water
@@ -144,7 +144,7 @@ blocks:
             it cannot.
 
 
-            **What you see:** a ladder with “well”, “moderately” or “hardly” for each chain length. **What you operate:** lengthen
+            **What you see:** a ladder with “well”, “moderately” or “hardly” for each chain length. **What you do:** lengthen
             the chain and remove the OH group."
       - type: vue-component
         component: MolekuelBaukasten
@@ -290,11 +290,16 @@ blocks:
             de: Ordne nach der Löslichkeit in Wasser, die beste zuerst.
             en: Order by solubility in water, best first.
         answer:
-          value: map(sortBy(a, c), name)
+          value: map(sortBy(a, rang), name)
           compare: order
+        mistakes:
+          - value: reverse(map(sortBy(a, rang), name))
+            message:
+              de: "Deine Reihenfolge läuft verkehrt herum: Gesucht ist die beste Löslichkeit zuerst."
+              en: "Your order runs the wrong way: the best solubility comes first."
         hint:
-          de: Vergleiche die Länge der Ketten.
-          en: Compare the chain lengths.
+          de: Hat der Stoff eine OH-Gruppe? Wie lang ist seine Kette?
+          en: Does the substance have an OH group? How long is its chain?
       - type: multiple-choice
         id: mischbar-neu
         text:
@@ -372,36 +377,36 @@ blocks:
       - type: matching
         id: teil-wirkung
         text:
-          de: Ordne zu.
-          en: Match.
+          de: Ordne jedem Stoff zu, was du in Wasser erwartest.
+          en: Match each substance with what you expect in water.
         pairs:
           - left:
-              de: OH-Gruppe
-              en: OH group
+              de: Methanol, CH₃OH
+              en: methanol, CH₃OH
             right:
-              de: bildet Wasserstoffbrücken mit Wasser
-              en: forms hydrogen bonds with water
+              de: "mischt sich in jedem Verhältnis mit Wasser"
+              en: "mixes with water in any ratio"
           - left:
-              de: lange Kette
-              en: long chain
+              de: Hexan-1-ol
+              en: hexan-1-ol
             right:
-              de: passt zu Fett und Öl
-              en: suits grease and oil
+              de: "löst sich nur zum Teil: ein paar Gramm je Liter"
+              en: "dissolves only partly: a few grams per litre"
           - left:
-              de: Molekül mit kurzer Kette und OH
-              en: molecule with short chain and OH
+              de: Decan-1-ol
+              en: decan-1-ol
             right:
-              de: mischt sich mit Wasser
-              en: mixes with water
+              de: "löst sich kaum, obwohl eine OH-Gruppe da ist"
+              en: "hardly dissolves although an OH group is there"
           - left:
-              de: Molekül ohne O-Atom
-              en: molecule without O atom
+              de: Octan
+              en: octane
             right:
-              de: bleibt als Schicht auf Wasser
-              en: stays as a layer on water
+              de: "löst sich kaum, und eine OH-Gruppe fehlt"
+              en: "hardly dissolves, and an OH group is missing"
         explanation:
-          de: Ein Molekül kann zwei Teile mit verschiedenem Verhalten haben.
-          en: A molecule can have two parts that behave differently.
+          de: Die OH-Gruppe zieht zum Wasser, die Kette hält dagegen. Es zählt, was überwiegt.
+          en: The OH group pulls towards water, the chain works against it. What counts is which one wins.
       - type: text
         text:
           de: "Als Nächstes: Ändert die Gruppe auch die Siedetemperatur?"

@@ -1,29 +1,33 @@
-# Alkanole, deren Löslichkeit in Wasser mit jedem C-Atom sinkt (Werte je Datensatz in molekuele.yaml, de.wikipedia).
+# Reihenfolge der Löslichkeit in Wasser, kleiner rang = löst sich besser (Werte je Datensatz in molekuele.yaml, de.wikipedia).
 - name:
     de: Butan-1-ol
     en: Butan-1-ol
-  c: 4
+  rang: 4
 - name:
     de: Pentan-1-ol
     en: Pentan-1-ol
-  c: 5
+  rang: 5
 - name:
     de: Hexan-1-ol
     en: Hexan-1-ol
-  c: 6
+  rang: 6
 - name:
     de: Heptan-1-ol
     en: Heptan-1-ol
-  c: 7
+  rang: 7
 - name:
     de: Octan-1-ol
     en: Octan-1-ol
-  c: 8
+  rang: 8
 - name:
-    de: Nonan-1-ol
-    en: Nonan-1-ol
-  c: 9
+    de: Pentan
+    en: Pentane
+  rang: 20
 - name:
-    de: Decan-1-ol
-    en: Decan-1-ol
-  c: 10
+    de: Hexan
+    en: Hexane
+  rang: 21
+- name:
+    de: Heptan
+    en: Heptane
+  rang: 22

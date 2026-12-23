@@ -27,9 +27,11 @@ Deutsch zuerst, Englisch vollständig; „du“/„you“. Regeln, Abschnitt 2 (
 
 Aufgabenregeln: Plan, „Content method“. Muster: Formel aus Kettenlänge, Name aus Halbstrukturformel, Schritte in der homologen Reihe (`generated`, Daten in `src/data/`), Zuordnen (`matching`), Siedetemperaturen ordnen (`ordering`, Optionen ohne Zahlen), Fehler finden (`single-choice`), Beobachtung von Deutung trennen (`multiple-choice`).
 
+Jedes Kapitel beginnt mit einfachen, nicht trivialen Übungen und endet mit schwierigeren (mehrere Schritte, neue Stoffe, Begründen; IDs `kapitel-…` auf der letzten Seite; Regeln, Nachtrag 3).
+
 ## Figures
 
-Komponente `MolekuelBaukasten` (Plan); eigene SVG in `src/images/`; `VersuchAnzeige` (C-02, Kopie mit zweiter Schicht `inhalt.oben` und Tropfen `inhalt.tropfen`). Marke über jedem Bild: Stoff grün, Teilchen blau, Formel violett, immer mit Wort. Atomfarben aus `konzepte/daten/elementfarben.yaml`, immer mit Symbol. `alt` und `caption` verraten keine Antwort.
+Komponente `MolekuelBaukasten` (Plan); eigene SVG in `src/images/`; `VersuchAnzeige` (C-02, Kopie, erweitert um `inhalt.oben`, `tropfen`, `glaeser` (zwei Reagenzgläser im Becherglas), `teile` (Gegenstände)). Nachweis der Sicherheitszeichen: `nachweis.yaml` im Wurzelordner (der Build lässt in `src/` keine zu). Marke über jedem Bild: Stoff grün, Teilchen blau, Formel violett, immer mit Wort. Atomfarben aus `konzepte/daten/elementfarben.yaml`, immer mit Symbol. `alt` und `caption` verraten keine Antwort.
 
 ## Sources
 
@@ -37,7 +39,7 @@ Lernlandkarte; Stoffwerte aus `konzepte/daten/stoffe.yaml` (vor Nutzung an der Q
 
 ## Adding a chapter or round
 
-1. Ordner `src/<kapitel>/` mit `chapter.yaml`, in `chapters` von `src/app.yaml` eintragen. 2. Wiederholung, dann Seiten nach „Content structure“. 3. Daten in `src/data/`. 4. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`. 5. Diese Datei und den Plan nachführen, committen.
+1. Ordner `src/<kapitel>/` mit `chapter.yaml`, in `chapters` von `src/app.yaml` eintragen. 2. Wiederholung, dann Seiten nach „Content structure“. 3. Daten in `src/data/`. 4. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`. 5. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. 6. Diese Datei und den Plan nachführen, committen.
 
 ## Rules learned from mistakes
 
@@ -49,3 +51,8 @@ Lernlandkarte; Stoffwerte aus `konzepte/daten/stoffe.yaml` (vor Nutzung an der Q
 - `ordering`-Optionen ohne Ziffern (auch keine Namen wie „2-Methylbutan“).
 - Fachwort erklären, bevor Bild oder Bedienung es nutzt; die Marken Stoff/Teilchen/Formel erklärt `alkane`.
 - Eigene SVG: `width`/`height` setzen (sonst riesig), unten 34 px frei für den Lizenzhinweis, Marke im Bild.
+- Zahlenfelder lesen keine Tausendertrennzeichen: Ergebnisse unter 1000 halten.
+- Jede `generated`-Übung hat `mistakes` zum typischen Fehler (`value` nur aus `given`, `answer` gibt es dort nicht).
+- Zuordnungen: jede rechte Seite passt zu genau einer linken.
+- Versuchsbild zeigt, was der Satz sagt (wer siedet, wo die Blasen sind). Bei Kondensieren und Sieden die Temperaturen beider Stoffe prüfen.
+- Jeder Stoff im Versuch hat seine Gefahren aus einem geöffneten Sicherheitsdatenblatt.

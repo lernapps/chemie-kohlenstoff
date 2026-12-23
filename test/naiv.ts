@@ -27,7 +27,11 @@ export const naiv: Record<string, (a: Aufgabe) => number | string | string[]> = 
   "alkanol-reihe": (a) => platz(a, Number(feld(a, "r", "k"))),
   "klasse-erkennen": erste,
   "gruppen-name": erste,
-  // ohne die Seite: die Namen so lassen oder nach dem Alphabet ordnen
-  "loeslich-ordnen": (a) => (a.werte["a"] as { name: unknown }[]).map((e) => String(e.name)),
+  // ohne die Seite: nach der Länge ordnen, die der Name verrät, oder die Namen so lassen
+  "loeslich-ordnen": (a) => {
+    const stamm = ["Meth", "Eth", "Prop", "But", "Pent", "Hex", "Hept", "Oct", "Non", "Dec"];
+    const laenge = (n: string) => stamm.reduce((treffer, s, i) => (n.startsWith(s) ? i : treffer), -1);
+    return (a.werte["a"] as { name: unknown }[]).map((e) => String(e.name)).sort((x, y) => laenge(x) - laenge(y));
+  },
   "siede-vergleich": (a) => [...(a.werte["r"] as { folge: string[] }).folge].sort(),
 };

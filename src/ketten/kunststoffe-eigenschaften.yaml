@@ -147,6 +147,12 @@ blocks:
               en: many bridges
             - de: bleibt hart
               en: stays hard
+          - - de: Wachs (kein Kunststoff)
+              en: Wax (not a plastic)
+            - de: kurze Moleküle
+              en: short molecules
+            - de: schmilzt, dünnflüssig
+              en: melts, runs like water
       - type: text
         text:
           de: Ein Thermoplast wird weich, weil nur die schwache Anziehung zwischen den Ketten zu überwinden ist. Brücken
@@ -230,6 +236,11 @@ blocks:
                 en: closely cross-linked (thermoset)
               - de: weitmaschig vernetzt (Elastomer)
                 en: loosely cross-linked (elastomer)
+        mistakes:
+          - value: g.falle
+            message:
+              de: "Prüfe die Anforderung noch einmal: Soll der Gegenstand beim Erwärmen weich werden, flüssig werden, federn oder fest bleiben?"
+              en: "Check the requirement again: should the object soften when heated, turn runny, spring back or stay firm?"
         hint:
           de: "Überlege zuerst: Soll etwas schmelzen, federn oder fest bleiben?"
           en: "First ask: should it melt, spring back or stay firm?"
@@ -277,29 +288,29 @@ blocks:
           en: Why does a thermoset not soften when heated?
         options:
           - text:
-              de: Die Brücken zwischen den Ketten sind echte Bindungen und halten.
-              en: The bridges between the chains are real bonds and hold.
+              de: Brücken aus echten Bindungen halten die Ketten fest.
+              en: Bridges of real bonds hold the chains in place.
             correct: true
             info:
               de: Die Ketten bleiben an ihrem Platz.
               en: The chains stay in place.
           - text:
-              de: Seine Atome sind größer als beim Thermoplast.
-              en: Its atoms are bigger than in a thermoplastic.
+              de: Seine Atome sind größer und bewegen sich deshalb kaum.
+              en: Its atoms are bigger and therefore hardly move.
             correct: false
             info:
               de: Die Atome sind gleich groß. Der Unterschied ist die Vernetzung.
               en: The atoms are the same size. The difference is the cross-linking.
           - text:
-              de: Er besteht aus sehr kurzen Molekülen.
-              en: It consists of very short molecules.
+              de: Seine sehr kurzen Moleküle verhaken sich besonders fest.
+              en: Its very short molecules hook together very tightly.
             correct: false
             info:
               de: Kurze Moleküle schmelzen leicht.
               en: Short molecules melt easily.
           - text:
-              de: Er enthält keine Kohlenstoffketten.
-              en: It contains no carbon chains.
+              de: Ohne Kohlenstoffketten kann nichts aneinander vorbeigleiten.
+              en: Without carbon chains nothing can slide past anything.
             correct: false
             info:
               de: Auch Duroplaste haben Kohlenstoffketten.
@@ -307,6 +318,117 @@ blocks:
         explanation:
           de: Um die Ketten zu trennen, müssten Bindungen brechen, und dann zersetzt sich der Stoff.
           en: To separate the chains, bonds would have to break, and then the substance decomposes.
+      - type: multiple-choice
+        id: kapitel-neues-alkan
+        text:
+          de: "Knobeln zum ganzen Kapitel: Welche Sätze stimmen für CH₃–C(CH₃)₂–CH₂–CH₃?"
+          en: "A challenge on the whole chapter: which sentences are true for CH₃–C(CH₃)₂–CH₂–CH₃?"
+        options:
+          - text:
+              de: "Er ist ein Isomer von Hexan."
+              en: "It is an isomer of hexane."
+            correct: true
+            info:
+              de: "Zähle alle C-Atome: längste Kette und Zweige."
+              en: "Count all C atoms: longest chain and branches."
+          - text:
+              de: "Seine längste Kette hat sechs C-Atome."
+              en: "Its longest chain has six C atoms."
+            correct: false
+            info:
+              de: "Die CH₃ in Klammern hängen seitlich."
+              en: "The CH₃ in brackets hang sideways."
+          - text:
+              de: "Er siedet tiefer als Hexan."
+              en: "It boils lower than hexane."
+            correct: true
+            info:
+              de: "Kompakte Moleküle berühren sich weniger."
+              en: "Compact molecules touch each other less."
+          - text:
+              de: "Er siedet tiefer, weil seine C–C-Bindungen leichter brechen."
+              en: "It boils lower because its C–C bonds break more easily."
+            correct: false
+            info:
+              de: "Beim Sieden bricht keine Bindung im Molekül."
+              en: "No bond inside the molecule breaks on boiling."
+        explanation:
+          de: "Erst die Kette finden, dann zählen, dann über die Berührungsfläche nachdenken."
+          en: "First find the chain, then count, then think about the contact area."
+      - type: single-choice
+        id: kapitel-neues-monomer
+        text:
+          de: "Aus Chlorethen CH₂=CHCl entsteht der Kunststoff PVC. Welches Kettenstück passt?"
+          en: "The plastic PVC forms from chloroethene CH₂=CHCl. Which piece of chain fits?"
+        options:
+          - text:
+              de: "–CH₂–CH₂–CH₂–CH₂– und das Chlor entweicht als Gas"
+              en: "–CH₂–CH₂–CH₂–CH₂– and the chlorine escapes as a gas"
+            correct: false
+            info:
+              de: "Bei der Polymerisation bleiben alle Atome im Polymer."
+              en: "In polymerisation all atoms stay in the polymer."
+          - text:
+              de: "–CH₂=CHCl–CH₂=CHCl–"
+              en: "–CH₂=CHCl–CH₂=CHCl–"
+            correct: false
+            info:
+              de: "Von der Doppelbindung muss eine Bindung zum Nachbarn gehen."
+              en: "One bond of the double bond has to go to the neighbour."
+          - text:
+              de: "–CH₂–CHCl–CH₂–CHCl–"
+              en: "–CH₂–CHCl–CH₂–CHCl–"
+            correct: true
+            info:
+              de: "Die Doppelbindung klappt auf, alle Atome bleiben."
+              en: "The double bond opens, all atoms stay."
+          - text:
+              de: "–CHCl–CHCl–CHCl–CHCl–"
+              en: "–CHCl–CHCl–CHCl–CHCl–"
+            correct: false
+            info:
+              de: "Dafür fehlen Chlor-Atome: Jedes Monomer bringt nur eines mit."
+              en: "There are not enough chlorine atoms: each monomer brings only one."
+        explanation:
+          de: "Du kennst das Muster von Ethen und Propen: Es gilt auch für ein neues Monomer."
+          en: "You know the pattern from ethene and propene: it holds for a new monomer too."
+      - type: single-choice
+        id: kapitel-zwei-proben
+        text:
+          de: "Probe X wird bei Hitze weich und lässt sich neu formen. Probe Y bleibt hart und verkohlt schließlich. Welche Erklärung passt zu beiden?"
+          en: "Sample X softens when hot and can be reshaped. Sample Y stays hard and finally chars. Which explanation fits both?"
+        options:
+          - text:
+              de: "X hat kurze Ketten mit starken Bindungen, Y lange Ketten mit schwachen Bindungen."
+              en: "X has short chains with strong bonds, Y long chains with weak bonds."
+            correct: false
+            info:
+              de: "Entscheidend sind Bindungen zwischen den Ketten, nicht innerhalb."
+              en: "What matters are bonds between the chains, not inside them."
+          - text:
+              de: "X hat keine Brücken, bei Y halten viele Brücken die Ketten fest, bis Bindungen brechen."
+              en: "X has no bridges, in Y many bridges hold the chains until bonds break."
+            correct: true
+            info:
+              de: "Brücken sind echte Bindungen: Verkohlen heißt, der Stoff zersetzt sich."
+              en: "Bridges are real bonds: charring means the substance decomposes."
+          - text:
+              de: "Bei X schmelzen die Atome, bei Y sind die Atome hitzefest."
+              en: "In X the atoms melt, in Y the atoms resist heat."
+            correct: false
+            info:
+              de: "Atome schmelzen nicht. Schmelzen ist eine Eigenschaft des Stoffs."
+              en: "Atoms do not melt. Melting is a property of the substance."
+          - text:
+              de: "In X ist Luft zwischen den Ketten, in Y nicht."
+              en: "X has air between its chains, Y does not."
+            correct: false
+            info:
+              de: "Zwischen den Teilchen ist keine Luft, die etwas weich macht."
+              en: "There is no air between particles that makes anything soft."
+        explanation:
+          de: "Vom Verhalten schließt du auf den Bau."
+          en: "From the behaviour you infer the structure."
       - type: text
         text:
           de: "Das war Kapitel 1. Als Nächstes: Was ändert ein Sauerstoff-Atom am Kettenende?"

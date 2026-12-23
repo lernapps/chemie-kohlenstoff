@@ -28,12 +28,12 @@ blocks:
             Moleküle) oder **Formel** (Schreibweise).
 
 
-            Paraffinöl ist ein klares, farbloses Öl. Was passiert, wenn man es mit Wasser schüttelt?"
+            Dickflüssiges Paraffinöl ist ein klares, farbloses Öl. Was passiert, wenn man es mit Wasser schüttelt?"
           en: "Each picture says what it is about: **Substance** (what you can see and touch), **Particle** (atoms,
             molecules) or **Formula** (the notation).
 
 
-            Paraffin oil is a clear, colourless oil. What happens if you shake it with water?"
+            Thick (viscous) paraffin oil is a clear, colourless oil. What happens if you shake it with water?"
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -154,7 +154,7 @@ blocks:
 
 
             **What you see:** structural formula (each line is a bond), name and molecular formula (how many atoms of
-            each kind). **What you operate:** “longer +” and “− shorter”. Build methane, ethane and propane. Compare
+            each kind). **What you do:** “longer +” and “− shorter”. Build methane, ethane and propane. Compare
             the number of H atoms each time."
       - type: vue-component
         component: MolekuelBaukasten
@@ -474,6 +474,11 @@ blocks:
                 en: Nonane
               - de: Decan
                 en: Decane
+        mistakes:
+          - value: a.falle
+            message:
+              de: "Zähle alle C-Atome: die beiden CH₃ und jedes CH₂ dazwischen."
+              en: "Count all C atoms: both CH₃ and every CH₂ in between."
         hint:
           de: Zähle alle C-Atome, auch die beiden in den CH₃-Gruppen.
           en: Count all C atoms, including the two in the CH₃ groups.
@@ -494,6 +499,11 @@ blocks:
           value: r.ziel
           compare:
             choice: *id001
+        mistakes:
+          - value: r.falle
+            message:
+              de: "Zähle noch einmal: Jeder CH₂-Schritt verlängert die Kette um genau ein C-Atom."
+              en: "Count again: every CH₂ step lengthens the chain by exactly one C atom."
         hint:
           de: Jede CH₂-Gruppe bringt ein C-Atom mehr.
           en: Each CH₂ group adds one C atom.

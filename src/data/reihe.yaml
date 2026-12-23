@@ -1,84 +1,211 @@
 # Schritte in der homologen Reihe: von start um k CH2-Gruppen weiter.
-- start: &id001
+- start:
     de: Methan
-    en: Methane
+    en: methane
   k: 2
-  ziel: &id005
+  ziel:
     de: Propan
     en: Propane
-- start: *id001
-  k: 3
-  ziel: &id002
-    de: Butan
-    en: Butane
-- start: *id001
-  k: 4
-  ziel: &id004
-    de: Pentan
-    en: Pentane
-- start: &id003
+  falle:
     de: Ethan
     en: Ethane
-  k: 2
-  ziel: *id002
-- start: *id003
+- start:
+    de: Methan
+    en: methane
   k: 3
-  ziel: *id004
-- start: *id003
+  ziel:
+    de: Butan
+    en: Butane
+  falle:
+    de: Propan
+    en: Propane
+- start:
+    de: Methan
+    en: methane
   k: 4
-  ziel: &id006
+  ziel:
+    de: Pentan
+    en: Pentane
+  falle:
+    de: Butan
+    en: Butane
+- start:
+    de: Ethan
+    en: ethane
+  k: 2
+  ziel:
+    de: Butan
+    en: Butane
+  falle:
+    de: Propan
+    en: Propane
+- start:
+    de: Ethan
+    en: ethane
+  k: 3
+  ziel:
+    de: Pentan
+    en: Pentane
+  falle:
+    de: Butan
+    en: Butane
+- start:
+    de: Ethan
+    en: ethane
+  k: 4
+  ziel:
     de: Hexan
     en: Hexane
-- start: *id005
+  falle:
+    de: Pentan
+    en: Pentane
+- start:
+    de: Propan
+    en: propane
   k: 2
-  ziel: *id004
-- start: *id005
+  ziel:
+    de: Pentan
+    en: Pentane
+  falle:
+    de: Butan
+    en: Butane
+- start:
+    de: Propan
+    en: propane
   k: 3
-  ziel: *id006
-- start: *id005
+  ziel:
+    de: Hexan
+    en: Hexane
+  falle:
+    de: Pentan
+    en: Pentane
+- start:
+    de: Propan
+    en: propane
   k: 4
-  ziel: &id007
+  ziel:
     de: Heptan
     en: Heptane
-- start: *id002
+  falle:
+    de: Hexan
+    en: Hexane
+- start:
+    de: Butan
+    en: butane
   k: 2
-  ziel: *id006
-- start: *id002
+  ziel:
+    de: Hexan
+    en: Hexane
+  falle:
+    de: Pentan
+    en: Pentane
+- start:
+    de: Butan
+    en: butane
   k: 3
-  ziel: *id007
-- start: *id002
+  ziel:
+    de: Heptan
+    en: Heptane
+  falle:
+    de: Hexan
+    en: Hexane
+- start:
+    de: Butan
+    en: butane
   k: 4
-  ziel: &id008
+  ziel:
     de: Octan
     en: Octane
-- start: *id004
+  falle:
+    de: Heptan
+    en: Heptane
+- start:
+    de: Pentan
+    en: pentane
   k: 2
-  ziel: *id007
-- start: *id004
+  ziel:
+    de: Heptan
+    en: Heptane
+  falle:
+    de: Hexan
+    en: Hexane
+- start:
+    de: Pentan
+    en: pentane
   k: 3
-  ziel: *id008
-- start: *id004
+  ziel:
+    de: Octan
+    en: Octane
+  falle:
+    de: Heptan
+    en: Heptane
+- start:
+    de: Pentan
+    en: pentane
   k: 4
-  ziel: &id009
+  ziel:
     de: Nonan
     en: Nonane
-- start: *id006
+  falle:
+    de: Octan
+    en: Octane
+- start:
+    de: Hexan
+    en: hexane
   k: 2
-  ziel: *id008
-- start: *id006
+  ziel:
+    de: Octan
+    en: Octane
+  falle:
+    de: Heptan
+    en: Heptane
+- start:
+    de: Hexan
+    en: hexane
   k: 3
-  ziel: *id009
-- start: *id006
+  ziel:
+    de: Nonan
+    en: Nonane
+  falle:
+    de: Octan
+    en: Octane
+- start:
+    de: Hexan
+    en: hexane
   k: 4
-  ziel: &id010
+  ziel:
     de: Decan
     en: Decane
-- start: *id007
+  falle:
+    de: Nonan
+    en: Nonane
+- start:
+    de: Heptan
+    en: heptane
   k: 2
-  ziel: *id009
-- start: *id007
+  ziel:
+    de: Nonan
+    en: Nonane
+  falle:
+    de: Octan
+    en: Octane
+- start:
+    de: Heptan
+    en: heptane
   k: 3
-  ziel: *id010
-- start: *id008
+  ziel:
+    de: Decan
+    en: Decane
+  falle:
+    de: Nonan
+    en: Nonane
+- start:
+    de: Octan
+    en: octane
   k: 2
-  ziel: *id010
+  ziel:
+    de: Decan
+    en: Decane
+  falle:
+    de: Nonan
+    en: Nonane

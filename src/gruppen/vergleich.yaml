@@ -59,8 +59,8 @@ blocks:
                 de: "GHS02: entzündbar"
                 en: "GHS02: flammable"
               ghs07:
-                de: "GHS07: Achtung"
-                en: "GHS07: warning"
+                de: "GHS07: reizend, gesundheitsschädlich"
+                en: "GHS07: irritant, harmful"
             tropfenLinks:
               de: Ethanol
               en: ethanol
@@ -93,10 +93,8 @@ blocks:
                   - 0.6
               stand: {}
           deutung:
-            de: "So erklärst du es: Ethanol verdunstet schneller, weil seine Moleküle sich weniger fest zusammenhalten als Wasser-Moleküle."
-            en:
-              "How you explain it: ethanol evaporates faster because its molecules hold together less strongly than water
-              molecules."
+            de: "So erklärst du es: Ethanol verdunstet schneller, weil seine Moleküle sich weniger fest zusammenhalten als Wasser-Moleküle. Wie fest Moleküle zusammenhalten, vergleichst du jetzt bei Alkan, Alkohol und Säure."
+            en: "How you explain it: ethanol evaporates faster because its molecules hold together less strongly than water molecules. Now you compare how strongly molecules hold together in an alkane, an alcohol and an acid."
         nojs:
           de:
             "Bild: Von zwei Tropfen auf Glas verschwindet Ethanol vor Wasser. So erklärst du es: Ethanol-Moleküle halten weniger
@@ -117,7 +115,7 @@ blocks:
             Siedetemperaturen. **Das bedienst du:** Wechsle die Gruppe und vergleiche die Höhe."
           en:
             "**What you see:** the chosen molecule on top, propane below, both with three C atoms. The ladder shows the boiling
-            temperatures. **What you operate:** switch the group and compare the height."
+            temperatures. **What you do:** switch the group and compare the height."
       - type: vue-component
         component: MolekuelBaukasten
         props:
@@ -258,11 +256,11 @@ blocks:
           de:
             Zwischen Alkan-Molekülen wirken nur Van-der-Waals-Kräfte. Alkanol-Moleküle bilden zusätzlich Wasserstoffbrücken.
             Zwei Säure-Moleküle können sich sogar über zwei Wasserstoffbrücken zu einem Paar verbinden. Je stärker die Anziehung,
-            desto höher die Siedetemperatur. Die Bindungen im Molekül bleiben ganz.
+            desto höher die Siedetemperatur. Die Bindungen im Molekül bleiben ganz. Ethansäure ist der systematische Name der Essigsäure.
           en:
             Between alkane molecules only van der Waals forces act. Alkanol molecules also form hydrogen bonds. Two acid molecules
             can even join into a pair by two hydrogen bonds. The stronger the attraction, the higher the boiling temperature.
-            The bonds inside the molecules stay intact.
+            The bonds inside the molecules stay intact. Ethanoic acid is the systematic name of acetic acid.
   - type: section
     id: uebung
     title:
@@ -283,6 +281,11 @@ blocks:
         answer:
           value: r.folge
           compare: order
+        mistakes:
+          - value: reverse(r.folge)
+            message:
+              de: "Deine Reihenfolge läuft verkehrt herum: Gesucht ist die niedrigste Siedetemperatur zuerst."
+              en: "Your order runs the wrong way: the lowest boiling temperature comes first."
         hint:
           de: Erst nach der Gruppe schauen, dann nach der Länge.
           en: Look at the group first, then at the length.
@@ -353,8 +356,8 @@ blocks:
       - type: ordering
         id: verdunsten-neu
         text:
-          de: Auf der Haut liegen Tropfen. Welcher verdunstet am schnellsten? Ordne, den schnellsten zuerst.
-          en: Drops lie on your skin. Which evaporates fastest? Order them, fastest first.
+          de: Auf einer Glasplatte liegen Tropfen. Welcher verdunstet am schnellsten? Ordne, den schnellsten zuerst.
+          en: Drops lie on a glass plate. Which evaporates fastest? Order them, fastest first.
         items:
           - de: Pentan
             en: Pentane
@@ -365,6 +368,80 @@ blocks:
         explanation:
           de: Wer tiefer siedet, verdunstet in der Regel auch schneller.
           en: What boils lower usually evaporates faster too.
+      - type: single-choice
+        id: kapitel-unbekannt
+        text:
+          de: "Knobeln zum ganzen Kapitel: Ein Stoff hat vier C-Atome je Molekül. Er mischt sich mit Wasser, lässt Natron sprudeln und siedet höher als Butan-1-ol. Welcher ist es?"
+          en: "A challenge on the whole chapter: a substance has four C atoms per molecule. It mixes with water, makes baking soda fizz and boils higher than butan-1-ol. Which is it?"
+        options:
+          - text:
+              de: "Butanal, CH₃CH₂CH₂CHO"
+              en: "butanal, CH₃CH₂CH₂CHO"
+            correct: false
+            info:
+              de: "Eine Säure-Gruppe fehlt, und Aldehyd-Moleküle bilden untereinander keine Wasserstoffbrücken."
+              en: "The acid group is missing, and aldehyde molecules form no hydrogen bonds with each other."
+          - text:
+              de: "Butan, CH₃CH₂CH₂CH₃"
+              en: "butane, CH₃CH₂CH₂CH₃"
+            correct: false
+            info:
+              de: "Ohne O-Atom mischt sich der Stoff kaum mit Wasser."
+              en: "Without an O atom the substance hardly mixes with water."
+          - text:
+              de: "Butansäure, CH₃CH₂CH₂COOH"
+              en: "butanoic acid, CH₃CH₂CH₂COOH"
+            correct: true
+            info:
+              de: "Säure-Gruppe, kurze Kette und Paare aus zwei Molekülen passen zu allen drei Befunden."
+              en: "Acid group, short chain and pairs of two molecules fit all three findings."
+          - text:
+              de: "Decansäure, eine Säure mit langer Kette"
+              en: "decanoic acid, an acid with a long chain"
+            correct: false
+            info:
+              de: "Vergleiche die Zahl der C-Atome mit der Angabe."
+              en: "Compare the number of C atoms with what is given."
+        explanation:
+          de: "Jeder Befund schließt etwas aus."
+          en: "Each finding rules something out."
+      - type: multiple-choice
+        id: kapitel-zwei-oh
+        text:
+          de: "Neuer Stoff: In Frostschutzmittel steckt CH₂OH–CH₂OH. Jedes Molekül hat zwei OH-Gruppen. Was sagst du im Vergleich zu Ethanol voraus?"
+          en: "A new substance: antifreeze contains CH₂OH–CH₂OH. Each molecule has two OH groups. What do you predict compared with ethanol?"
+        options:
+          - text:
+              de: "Er siedet höher."
+              en: "It boils higher."
+            correct: true
+            info:
+              de: "Zwei OH-Gruppen erlauben mehr Wasserstoffbrücken."
+              en: "Two OH groups allow more hydrogen bonds."
+          - text:
+              de: "Er siedet tiefer, weil das Molekül mehr O-Atome hat."
+              en: "It boils lower because the molecule has more O atoms."
+            correct: false
+            info:
+              de: "Denke an die Anziehung zwischen den Molekülen."
+              en: "Think of the attraction between the molecules."
+          - text:
+              de: "Er mischt sich gut mit Wasser."
+              en: "It mixes well with water."
+            correct: true
+            info:
+              de: "Kurze Kette, zwei Gruppen für Wasserstoffbrücken."
+              en: "Short chain, two groups for hydrogen bonds."
+          - text:
+              de: "Er bildet eine Schicht auf Wasser, weil er zwei Gruppen hat."
+              en: "It forms a layer on water because it has two groups."
+            correct: false
+            info:
+              de: "OH-Gruppen passen zu Wasser."
+              en: "OH groups suit water."
+        explanation:
+          de: "Was du über eine OH-Gruppe weißt, überträgst du auf zwei."
+          en: "What you know about one OH group you transfer to two."
       - type: text
         text:
           de: Damit erklärst du Erdgas, Alkohol, Essig und Tüte mit dem Bau ihrer Moleküle.

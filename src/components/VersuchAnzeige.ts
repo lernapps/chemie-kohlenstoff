@@ -1,6 +1,7 @@
 // Kopie aus lernapps/chemie-stoffe (Commit 9bc18a6), Vorlage konzepte/komponenten/C-02 (Branch vorgaben).
 // Erweitert hier: eine zweite Flüssigkeitsschicht (inhalt.oben, inhalt.obenFarbe), Tropfen auf
-// einer Glasplatte (inhalt.tropfen).
+// einer Glasplatte (inhalt.tropfen), zwei Reagenzgläser in einem Becherglas (inhalt.glaeser), Gegenstände im und am
+// Becherglas (inhalt.teile).
 // The types and the pure logic of VersuchAnzeige (C-02): what the step shows, what a screen reader reads of the devices
 // and the scale of the thermometer. A new device: a name in Geraet, its field in Stand, its texts in Texte, a line in
 // ablesungen and a layer in the .vue file.
@@ -29,6 +30,26 @@ export interface Inhalt {
   glut?: boolean;
   /** Drops on a glass plate (vessel "keins"), left and right: width from 0 (gone) to 1. */
   tropfen?: number[];
+  /** Two test tubes in a beaker (vessel "becherglas"), left and right. */
+  glaeser?: Glas[];
+  /** Things in the beaker ("neu": taken out, beside it). */
+  teile?: Teil[];
+}
+
+export interface Glas {
+  /** Written above the tube. */
+  name: string;
+  /** Level of the liquid, 0 to 1. */
+  fluessig: number;
+  blasen?: boolean;
+  /** Held above the bath, not dipped in yet. */
+  hoch?: boolean;
+}
+
+export interface Teil {
+  form: "kuegelchen" | "klumpen" | "teil" | "neu";
+  /** Written below the beaker or below the part beside it. */
+  name?: string;
 }
 
 export interface Stand {

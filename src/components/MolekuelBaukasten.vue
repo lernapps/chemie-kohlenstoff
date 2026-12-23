@@ -288,7 +288,7 @@ const aktuell = (e: Eintrag): boolean => gleich(e, molekuel.value);
         </button>
       </div>
       <div v-if="regler.includes('zweig')" class="mb-gruppe" role="group" :aria-label="texte.zweigDazu">
-        <span class="mb-titel">{{ texte.zweigDazu }}</span>
+        <span v-if="zweigOrte(molekuel).length" class="mb-titel">{{ texte.zweigDazu }}</span>
         <button v-for="ort in zweigOrte(molekuel)" :key="ort" type="button" @click="tu({ art: 'zweigDazu', ort })">
           {{ texte.zweigOrt.replace("{n}", String(ort)) }}
         </button>
@@ -319,9 +319,9 @@ const aktuell = (e: Eintrag): boolean => gleich(e, molekuel.value);
         <span class="mb-marke mb-stoff">{{ texte.markeStoff }}</span>
         <span class="mb-titel">{{ texte.leiterTitel }}</span>
       </p>
-      <p v-if="reihen.length > 1" class="mb-legende">
+      <p v-if="reihen.length > 1 && leiter === 'siede'" class="mb-legende">
         <span v-for="(r, i) in reihen" :key="r.gruppe">
-          <span aria-hidden="true">{{ leiter === "siede" ? (i === 0 ? "●" : "□") : `${i + 1}.` }}</span>
+          <span aria-hidden="true">{{ i === 0 ? "●" : "□" }}</span>
           {{ gruppenName[r.gruppe] }}
         </span>
       </p>
@@ -374,11 +374,22 @@ const aktuell = (e: Eintrag): boolean => gleich(e, molekuel.value);
       </template>
 
       <ul v-else class="mb-sprossen">
+        <!-- the columns are named where they stand -->
+        <template v-if="reihen.length > 1">
+          <li
+            v-for="(r, i) in reihen"
+            :key="`kopf-${r.gruppe}`"
+            class="mb-spalte"
+            :style="{ gridColumn: i + 1, gridRow: 1 }"
+          >
+            {{ gruppenName[r.gruppe] }}
+          </li>
+        </template>
         <template v-for="(r, i) in reihen" :key="r.gruppe">
           <li
             v-for="e in r.eintraege"
             :key="e.name"
-            :style="{ gridColumn: i + 1, gridRow: e.kette }"
+            :style="{ gridColumn: i + 1, gridRow: e.kette + 1 }"
             :class="{ 'mb-sprosse-jetzt': aktuell(e) }"
             :aria-current="aktuell(e) || undefined"
           >
@@ -391,7 +402,7 @@ const aktuell = (e: Eintrag): boolean => gleich(e, molekuel.value);
         <li
           v-for="(e, i) in verzweigte"
           :key="e.name"
-          :style="{ gridColumn: 1, gridRow: 11 + i }"
+          :style="{ gridColumn: 1, gridRow: 12 + i }"
           :class="{ 'mb-sprosse-jetzt': aktuell(e) }"
         >
           <span class="mb-muster" :class="`mb-${e.wasser}`" aria-hidden="true"></span>
@@ -613,6 +624,11 @@ const aktuell = (e: Eintrag): boolean => gleich(e, molekuel.value);
   border-radius: 0.25rem;
   overflow-wrap: anywhere;
   font-size: 0.9rem;
+}
+
+.mb-sprossen li.mb-spalte {
+  border: 0;
+  font-weight: 700;
 }
 
 .mb-sprossen li.mb-sprosse-jetzt {

@@ -47,6 +47,8 @@ const props = defineProps<{
       stopfen?: boolean;
       gummi?: number;
       tropfen?: number[];
+      glaeser?: { name: string; fluessig: number; blasen?: boolean; hoch?: boolean }[];
+      teile?: { form: "kuegelchen" | "klumpen" | "teil" | "neu"; name?: string }[];
     };
     stand: {
       thermometer?: number;
@@ -328,6 +330,52 @@ const eiswuerfel = computed(() => {
       />
       <path v-else-if="kopfueber" class="v-glas" d="M136 172H140V64A20 20 0 0 1 180 64V172H184" />
 
+      <!-- two test tubes in the beaker: each with its liquid and, if it boils, its bubbles -->
+      <g v-if="inhalt.glaeser">
+        <g v-for="(g, i) in inhalt.glaeser" :key="i" :transform="`translate(${136 + 48 * i} ${g.hoch ? -42 : 0})`">
+          <path class="v-rohr" d="M-11 62V163A11 11 0 0 0 11 163V62" />
+          <path class="v-probe" :d="`M-9.5 ${172 - 70 * g.fluessig}H9.5V163A9.5 9.5 0 0 1 -9.5 163Z`" />
+          <g v-if="g.blasen" :key="nummer" class="v-blasen">
+            <circle v-for="n in 5" :key="n" :cx="n % 2 ? 4 : -4" :cy="172 - n * 13 * g.fluessig" r="3" />
+          </g>
+          <path class="v-glas" d="M-14 62H-11V163A11 11 0 0 0 11 163V62H14" />
+          <text x="0" y="52" text-anchor="middle">{{ g.name }}</text>
+        </g>
+      </g>
+
+      <!-- things in the beaker, or taken out and set down beside it -->
+      <g v-for="(t, i) in inhalt.teile ?? []" :key="`${t.form}-${i}`">
+        <g v-if="t.form === 'kuegelchen'" class="v-kunststoff">
+          <circle
+            v-for="n in 11"
+            :key="n"
+            :cx="118 + ((n - 1) % 6) * 9 + (n > 6 ? 4 : 0)"
+            :cy="n > 6 ? 166 : 175"
+            r="4.5"
+          />
+        </g>
+        <path
+          v-else-if="t.form === 'klumpen'"
+          class="v-kunststoff"
+          d="M116 180Q112 166 126 165Q130 153 144 160Q160 154 162 167Q174 172 166 180Z"
+        />
+        <path v-else-if="t.form === 'teil'" class="v-teil" d="M174 180V160H186V150H198V160H204V180Z" />
+        <g v-else-if="t.form === 'neu'">
+          <path class="v-strich" d="M236 184H312" />
+          <path class="v-kunststoff" d="M274 140l8 14 16 3-11 12 2 16-15-7-15 7 2-16-11-12 16-3z" />
+          <!-- tongs -->
+          <path class="v-teilung" d="M318 92L282 142M326 98L296 150" />
+        </g>
+        <text
+          v-if="t.name"
+          :x="t.form === 'neu' ? 274 : t.form === 'teil' ? 186 : 158"
+          :y="t.form === 'neu' ? 202 : t.form === 'teil' ? 145 : 126"
+          text-anchor="middle"
+        >
+          {{ t.name }}
+        </text>
+      </g>
+
       <!-- stopper -->
       <path v-if="inhalt.stopfen && gefaess === 'reagenzglas'" d="M138 44H182L178 66H142Z" class="v-stopfen" />
 
@@ -373,7 +421,13 @@ const eiswuerfel = computed(() => {
       <g v-if="hat('thermometer') && stand.thermometer !== undefined">
         <path
           class="v-kabel"
-          :d="gefaess === 'becherglas' ? 'M43 196H70C100 196 80 60 126 72V168' : 'M43 196H70C110 196 90 30 152 40V164'"
+          :d="
+            inhalt.glaeser
+              ? 'M43 196H70C100 196 80 90 116 100V170'
+              : gefaess === 'becherglas'
+                ? 'M43 196H70C100 196 80 60 126 72V168'
+                : 'M43 196H70C110 196 90 30 152 40V164'
+          "
         />
         <rect x="26" y="20" width="12" height="166" rx="6" class="v-rohr" />
         <rect
@@ -590,6 +644,21 @@ const eiswuerfel = computed(() => {
 .v-tropfen {
   fill: #93c5fd;
   stroke: #1e40af;
+  stroke-width: 2;
+}
+.v-probe {
+  fill: #fde68a;
+  stroke: #92400e;
+  stroke-width: 1;
+}
+.v-kunststoff {
+  fill: #f8fafc;
+  stroke: #475569;
+  stroke-width: 1.5;
+}
+.v-teil {
+  fill: #9ca3af;
+  stroke: var(--page-text);
   stroke-width: 2;
 }
 .v-stopfen {

@@ -1,6 +1,6 @@
 // Safety signs of VersuchAnzeige as SVG paths: a component may not load image files. Taken unchanged from the
 // public-domain files of Wikimedia Commons (ISO 7010 M004, M009; GHS02, 03, 05, 07), retrieved 2026-12-23.
-// GHS04, 08, 09 added here from konzepte/daten/piktogramme (credits in nachweis.yaml there).
+// GHS04, 08, 09 added here from konzepte/daten/piktogramme (credits of all signs: nachweis.yaml in the root of the repository).
 // Another sign: add its paths here and its name to Zeichen.
 
 export type Zeichen =

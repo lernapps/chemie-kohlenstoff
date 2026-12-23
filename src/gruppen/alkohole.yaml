@@ -14,7 +14,7 @@ blocks:
         Spiritus mischt sich mit Wasser, Lampenöl nicht. **Danach kannst du** Alkohole an ihrer Gruppe erkennen und benennen.
         Aus dem Kapitel davor nimmst du die Alkane und ihre Namen mit.
       en:
-        Spirit mixes with water, lamp oil does not. **Afterwards you can** recognise alcohols by their group and name them.
+        Methylated spirit mixes with water, lamp oil does not. **Afterwards you can** recognise alcohols by their group and name them.
         From the chapter before you take the alkanes and their names.
   - type: section
     id: versuch
@@ -28,7 +28,7 @@ blocks:
             "Ethanol ist der Stoff im Spiritus. Nur zeigen lassen, ohne Flamme: Ethanol ist leicht entzündbar (H225) und reizt
             die Augen (H319)."
           en:
-            "Ethanol is the substance in spirit. Demonstration only, no flame: ethanol is highly flammable (H225) and irritates
+            "Ethanol is the main substance in methylated spirit. Demonstration only, no flame: ethanol is highly flammable (H225) and irritates
             the eyes (H319)."
       - type: vue-component
         component: VersuchAnzeige
@@ -63,8 +63,8 @@ blocks:
                 de: "GHS02: entzündbar"
                 en: "GHS02: flammable"
               ghs07:
-                de: "GHS07: Achtung"
-                en: "GHS07: warning"
+                de: "GHS07: reizend, gesundheitsschädlich"
+                en: "GHS07: irritant, harmful"
             unten:
               de: Wasser
               en: water
@@ -87,8 +87,8 @@ blocks:
                 farbe: wasser
               stand: {}
             - satz:
-                de: In ein zweites Glas mit Wasser kommt Paraffinöl. Es bleibt oben. Du siehst zwei Schichten.
-                en: Paraffin oil is added to a second tube of water. It stays on top. You see two layers.
+                de: In ein zweites Glas mit Wasser kommt dickflüssiges Paraffinöl. Es bleibt oben. Du siehst zwei Schichten.
+                en: Thick paraffin oil is added to a second tube of water. It stays on top. You see two layers.
               inhalt:
                 fluessig: 0.4
                 farbe: wasser
@@ -120,8 +120,7 @@ blocks:
           de:
             "**Das siehst du:** ein Molekül als Strukturformel mit Name und Summenformel. **Das bedienst du:** Tausche am
             rechten Kettenende zwischen „keine (Alkan)“ und „-OH (Alkohol)“ und ändere die Länge. Vergleiche, welche Atome dazukommen."
-          en:
-            "**What you see:** a molecule as a structural formula with name and molecular formula. **What you operate:** at
+          en: "**What you see:** a molecule as a structural formula with name and molecular formula. **What you do:** at
             the right end of the chain, switch between “none (alkane)” and “-OH (alcohol)” and change the length. Compare which
             atoms are added."
       - type: vue-component
@@ -342,6 +341,11 @@ blocks:
                 en: Nonan-1-ol
               - de: Decan-1-ol
                 en: Decan-1-ol
+        mistakes:
+          - value: a.falle
+            message:
+              de: "Ein C-Atom fehlt: Zähle auch das C in CH₃."
+              en: "One C atom is missing: count the C in CH₃ too."
         hint:
           de: Zähle alle C-Atome, auch das in CH₃.
           en: Count all C atoms, including the one in CH₃.
@@ -384,6 +388,11 @@ blocks:
                 en: Nonan-1-ol
               - de: Decan-1-ol
                 en: Decan-1-ol
+        mistakes:
+          - value: r.falle
+            message:
+              de: "Zähle noch einmal: Start-Molekül plus jede CH₂-Gruppe."
+              en: "Count again: the starting molecule plus every CH₂ group."
         hint:
           de: Jede CH₂-Gruppe bringt ein C-Atom mehr.
           en: Each CH₂ group adds one C atom.

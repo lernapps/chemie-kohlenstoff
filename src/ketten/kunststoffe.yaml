@@ -65,7 +65,11 @@ blocks:
               inhalt:
                 fluessig: 0.6
                 farbe: wasser
-                feststoff: weiss
+                teile:
+                  - form: kuegelchen
+                    name: { de: Kügelchen, en: pellets }
+                  - form: teil
+                    name: { de: hartes Teil, en: hard part }
               stand:
                 thermometer: 20
             - satz:
@@ -75,7 +79,11 @@ blocks:
               inhalt:
                 fluessig: 0.6
                 farbe: wasser
-                feststoff: weiss
+                teile:
+                  - form: klumpen
+                    name: { de: Klumpen, en: lump }
+                  - form: teil
+                    name: { de: hartes Teil, en: hard part }
               stand:
                 thermometer: 70
             - satz:
@@ -86,6 +94,11 @@ blocks:
               inhalt:
                 fluessig: 0.6
                 farbe: wasser
+                teile:
+                  - form: teil
+                    name: { de: hartes Teil, en: hard part }
+                  - form: neu
+                    name: { de: neue Form, en: new shape }
               stand:
                 thermometer: 70
           deutung:
@@ -113,14 +126,12 @@ blocks:
             Anders als Klammern verbinden sie sich durch echte Bindungen.
 
 
-            Ein Beispiel: **Ethen** C₂H₄ hat eine Doppelbindung zwischen den zwei C-Atomen. Ein Elektronenpaar davon
-            löst sich und bindet das nächste Molekül."
+            Ein Beispiel: **Ethen** C₂H₄ hat eine Doppelbindung zwischen den zwei C-Atomen. Eine der zwei Bindungen klappt auf. So kann jedes der beiden C-Atome ein Nachbarmolekül binden."
           en: "Just as many paper clips make a long chain, many small molecules make a very big one. Unlike clips they
             join by real bonds.
 
 
-            An example: **ethene** C₂H₄ has a double bond between its two C atoms. One electron pair of it opens and
-            bonds the next molecule."
+            An example: **ethene** C₂H₄ has a double bond between its two C atoms. One of the two bonds opens up. So each of the two C atoms can bond to a neighbouring molecule."
       - type: figure
         image:
           de: images/polyethen-de.svg
@@ -182,9 +193,8 @@ blocks:
               data: monomere
           n:
             int:
-              - 300
-              - 3000
-            step: 100
+              - 20
+              - 120
         task:
           text:
             de:
@@ -218,8 +228,8 @@ blocks:
               data: monomere
           N:
             int:
-              - 1200
-              - 9000
+              - 240
+              - 984
             step: 24
         where:
           - a.atom == "C"
@@ -272,29 +282,29 @@ blocks:
               en: Ethene, C₂H₄
             correct: false
             info:
-              de: Aus Ethen entsteht eine Kette ohne Seitengruppen.
-              en: Ethene gives a chain without side groups.
+              de: "Aus Ethen entsteht eine Kette ohne Seitengruppen."
+              en: "Ethene gives a chain without side groups."
           - text:
-              de: Butan, C₄H₁₀
-              en: Butane, C₄H₁₀
+              de: Buten, C₄H₈
+              en: Butene, C₄H₈
             correct: false
             info:
-              de: Butan hat keine Doppelbindung, die sich öffnen könnte.
-              en: Butane has no double bond that could open.
+              de: "Ein Buten-Glied hat vier C-Atome. Zähle die C-Atome eines Glieds im Bild."
+              en: "A butene unit has four C atoms. Count the C atoms of one unit in the picture."
           - text:
               de: Propen, C₃H₆
               en: Propene, C₃H₆
             correct: true
             info:
-              de: Je zwei C der Kette und ein CH₃ bilden ein Glied.
-              en: Two chain C and one CH₃ form one unit.
+              de: "Je zwei C der Kette und ein CH₃ bilden ein Glied."
+              en: "Two chain C and one CH₃ form one unit."
           - text:
-              de: Methan, CH₄
-              en: Methane, CH₄
+              de: Styrol, C₈H₈
+              en: Styrene, C₈H₈
             correct: false
             info:
-              de: Methan hat keine Doppelbindung und nur ein C-Atom.
-              en: Methane has no double bond and only one C atom.
+              de: "Styrol bringt an jedem zweiten C eine große Gruppe aus sechs C-Atomen mit."
+              en: "Styrene brings a large group of six C atoms to every second C."
         explanation:
           de: "Das Glied wiederholt sich: zwei C in der Kette, eines davon mit CH₃."
           en: "The unit repeats: two C in the chain, one of them with CH₃."
