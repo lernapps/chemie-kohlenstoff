@@ -45,7 +45,7 @@ Aus einem Gas wird eine Tüte. **Danach kannst du** erklären, wie ein Kunststof
 
 ### Versuch: Kunststoff im heißen Wasser
 
-Nur zeigen lassen: Heißes Wasser verbrüht. Die weiche Masse erst anfassen, wenn die Lehrkraft es erlaubt.
+Nur zeigen lassen: Heißes Wasser verbrüht. Nichts aus dem Wasser anfassen, bevor die Lehrkraft es erlaubt.
 
 Interaktiv: Bild: In 70 °C heißem Wasser wird Polycaprolacton weich und lässt sich neu formen, beim Abkühlen wird es hart. Ein anderes Kunststoffteil bleibt hart. So erklärst du es: Die langen Moleküle können beim Erwärmen aneinander vorbeigleiten.
 

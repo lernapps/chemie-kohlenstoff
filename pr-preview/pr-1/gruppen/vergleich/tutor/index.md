@@ -159,7 +159,7 @@ Nr. | Lösung | F1 | F2 | F3 | F4 | F5
 
 ### Aufgabe kapitel-zwei-oh
 
-- Aufgabe: Neuer Stoff: In Frostschutzmittel steckt CH₂OH–CH₂OH. Jedes Molekül hat zwei OH-Gruppen. Was sagst du im Vergleich zu Ethanol voraus?
+- Aufgabe: Neuer Stoff: In Frostschutzmittel steckt Glykol, CH₂OH–CH₂OH. Es ist giftig: Verschlucken ist gesundheitsschädlich (H302), und wiederholtes Verschlucken kann die Nieren schädigen (H373). Jedes Molekül hat zwei OH-Gruppen. Was sagst du im Vergleich zu Ethanol voraus?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er siedet höher. – Zwei OH-Gruppen erlauben mehr Wasserstoffbrücken.

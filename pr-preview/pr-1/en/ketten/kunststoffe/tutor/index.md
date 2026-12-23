@@ -45,7 +45,7 @@ A gas turns into a bag. **Afterwards you can** explain how a plastic forms from 
 
 ### Experiment: plastic in hot water
 
-Demonstration only: hot water scalds. Do not touch the soft mass until your teacher allows it.
+Demonstration only: hot water scalds. Do not touch anything from the water until your teacher allows it.
 
 Interactive: Picture: in water at 70 °C polycaprolactone turns soft and can be reshaped, it hardens on cooling. Another plastic part stays hard. How you explain it: on heating the long molecules can slide past each other.
 

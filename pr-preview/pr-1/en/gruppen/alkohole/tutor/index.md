@@ -41,7 +41,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Recognise and name alkanols by the OH group.
 
-Methylated spirit mixes with water, lamp oil does not. **Afterwards you can** recognise alcohols by their group and name them. From the chapter before you take the alkanes and their names.
+Methylated spirit and lamp oil both look like clear liquids. Still they are very different substances. **Afterwards you can** recognise alcohols by their group and name them. From the chapter before you take the alkanes and their names.
 
 ### Experiment: two liquids in water
 
@@ -60,6 +60,8 @@ Interactive: Building set: ethane (C₂H₆) becomes ethanol (C₂H₆O) when on
 - **Functional group**: A group of atoms that shapes the properties of a substance.
 
 - **Alkanol**: An alcohol whose molecule is an alkane chain with the hydroxy group -OH.
+
+**Methanol is toxic:** swallowing it, skin contact and breathing it in can poison you and damage organs (H301, H311, H331, H370).
 
 The name is the alkane name with the ending **-ol**: ethane becomes ethanol. From three C atoms on, a number says which C atom carries the group: in **propan-1-ol** it is the C atom at the end, in **propan-2-ol** the middle one. As with a branch, count from the end that gives the smaller number.
 

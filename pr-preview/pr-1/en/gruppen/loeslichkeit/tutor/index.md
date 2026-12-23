@@ -65,6 +65,8 @@ In short alkanols the OH group wins. In long ones the chain wins: it pushes in b
 
 Short acids with -COOH dissolve well too.
 
+**Methanol is toxic:** swallowing it, skin contact and breathing it in can poison you and damage organs (H301, H311, H331, H370).
+
 Like dissolves like: long chains dissolve well in oil and grease.
 
 ### Practice
@@ -83,35 +85,35 @@ Next: does the group also change the boiling temperature?
 
 ### Exercise loeslich-ordnen
 
-- Task: „Order by solubility in water, best first.“
+- Task: „Order by solubility in water, {r.frage}.“
 - Answer format: put the items in the right order (the app shows them shuffled)
 - The app's hint: „Read each substance off the ladder: good, moderate or poor?“
 - Typical mistakes and what the app says:
-  - F1: „Your order runs the wrong way: the best solubility comes first.“
-  - F2: „Compare your first two places: which has the shorter chain relative to its OH group?“
-  - F3: „Compare your last two places: does the substance have an OH group, and how long is its chain? The ladder helps.“
-  - F4: „Check your last place: how many C atoms does the chain there have next to its OH group?“
-  - F5: „Check your first place: does the substance have an OH group, and is its chain short enough?“
+  - F1: „Your order runs the wrong way: check in the task which substance comes first.“
+  - F2: „Compare your first two places: does each substance have an OH group, and how long is its chain?“
+  - F3: „Compare your last two places: does each substance have an OH group, and how long is its chain?“
+  - F4: „Check your last place: does the substance have an OH group, and how long is its chain?“
+  - F5: „Check your first place: does the substance have an OH group, and how long is its chain?“
 - Link to number n: `../?loeslich-ordnen=n&via=tutor#loeslich-ordnen`
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there.
 
 ```
-No. | Solution | F1 | F2 | F3 | F4 | F5
-1 | 1. Ethanol, 2. Heptan-1-ol, 3. Hexane | Hexane, Heptan-1-ol, Ethanol | Heptan-1-ol, Ethanol, Hexane | Ethanol, Hexane, Heptan-1-ol | Heptan-1-ol, Hexane, Ethanol | Hexane, Ethanol, Heptan-1-ol
-2 | 1. Propan-1-ol, 2. Pentan-1-ol, 3. Butane | Butane, Pentan-1-ol, Propan-1-ol | Pentan-1-ol, Propan-1-ol, Butane | Propan-1-ol, Butane, Pentan-1-ol | Pentan-1-ol, Butane, Propan-1-ol | Butane, Propan-1-ol, Pentan-1-ol
-3 | 1. Propan-1-ol, 2. Hexan-1-ol, 3. Butane | Butane, Hexan-1-ol, Propan-1-ol | Hexan-1-ol, Propan-1-ol, Butane | Propan-1-ol, Butane, Hexan-1-ol | Hexan-1-ol, Butane, Propan-1-ol | Butane, Propan-1-ol, Hexan-1-ol
-4 | 1. Ethanol, 2. Pentan-1-ol, 3. Butane | Butane, Pentan-1-ol, Ethanol | Pentan-1-ol, Ethanol, Butane | Ethanol, Butane, Pentan-1-ol | Pentan-1-ol, Butane, Ethanol | Butane, Ethanol, Pentan-1-ol
-5 | 1. Ethanol, 2. Hexan-1-ol, 3. Pentane | Pentane, Hexan-1-ol, Ethanol | Hexan-1-ol, Ethanol, Pentane | Ethanol, Pentane, Hexan-1-ol | Hexan-1-ol, Pentane, Ethanol | Pentane, Ethanol, Hexan-1-ol
-6 | 1. Ethanol, 2. Hexan-1-ol, 3. Octan-1-ol | Octan-1-ol, Hexan-1-ol, Ethanol | Hexan-1-ol, Ethanol, Octan-1-ol | Ethanol, Octan-1-ol, Hexan-1-ol | Hexan-1-ol, Octan-1-ol, Ethanol | Octan-1-ol, Ethanol, Hexan-1-ol
-7 | 1. Propan-1-ol, 2. Pentan-1-ol, 3. Nonan-1-ol | Nonan-1-ol, Pentan-1-ol, Propan-1-ol | Pentan-1-ol, Propan-1-ol, Nonan-1-ol | Propan-1-ol, Nonan-1-ol, Pentan-1-ol | Pentan-1-ol, Nonan-1-ol, Propan-1-ol | Nonan-1-ol, Propan-1-ol, Pentan-1-ol
-8 | 1. Ethanol, 2. Butan-1-ol, 3. Propane | Propane, Butan-1-ol, Ethanol | Butan-1-ol, Ethanol, Propane | Ethanol, Propane, Butan-1-ol | Butan-1-ol, Propane, Ethanol | Propane, Ethanol, Butan-1-ol
-9 | 1. Methanol, 2. Heptan-1-ol, 3. Hexane | Hexane, Heptan-1-ol, Methanol | Heptan-1-ol, Methanol, Hexane | Methanol, Hexane, Heptan-1-ol | Heptan-1-ol, Hexane, Methanol | Hexane, Methanol, Heptan-1-ol
-10 | 1. Methanol, 2. Butan-1-ol, 3. Propane | Propane, Butan-1-ol, Methanol | Butan-1-ol, Methanol, Propane | Methanol, Propane, Butan-1-ol | Butan-1-ol, Propane, Methanol | Propane, Methanol, Butan-1-ol
-11 | 1. Methanol, 2. Hexan-1-ol, 3. Pentane | Pentane, Hexan-1-ol, Methanol | Hexan-1-ol, Methanol, Pentane | Methanol, Pentane, Hexan-1-ol | Hexan-1-ol, Pentane, Methanol | Pentane, Methanol, Hexan-1-ol
-12 | 1. Methanol, 2. Pentan-1-ol, 3. Butane | Butane, Pentan-1-ol, Methanol | Pentan-1-ol, Methanol, Butane | Methanol, Butane, Pentan-1-ol | Pentan-1-ol, Butane, Methanol | Butane, Methanol, Pentan-1-ol
-13 | 1. Propan-1-ol, 2. Heptan-1-ol, 3. Hexane | Hexane, Heptan-1-ol, Propan-1-ol | Heptan-1-ol, Propan-1-ol, Hexane | Propan-1-ol, Hexane, Heptan-1-ol | Heptan-1-ol, Hexane, Propan-1-ol | Hexane, Propan-1-ol, Heptan-1-ol
-14 | 1. Propan-1-ol, 2. Heptan-1-ol, 3. Pentane | Pentane, Heptan-1-ol, Propan-1-ol | Heptan-1-ol, Propan-1-ol, Pentane | Propan-1-ol, Pentane, Heptan-1-ol | Heptan-1-ol, Pentane, Propan-1-ol | Pentane, Propan-1-ol, Heptan-1-ol
-15 | 1. Methanol, 2. Butan-1-ol, 3. Decan-1-ol | Decan-1-ol, Butan-1-ol, Methanol | Butan-1-ol, Methanol, Decan-1-ol | Methanol, Decan-1-ol, Butan-1-ol | Butan-1-ol, Decan-1-ol, Methanol | Decan-1-ol, Methanol, Butan-1-ol
+No. | r.frage | Solution | F1 | F2 | F3 | F4 | F5
+1 | worst first | 1. Hexane, 2. Heptan-1-ol, 3. Ethanol | Ethanol, Heptan-1-ol, Hexane | Heptan-1-ol, Hexane, Ethanol | Hexane, Ethanol, Heptan-1-ol | Heptan-1-ol, Ethanol, Hexane | Ethanol, Hexane, Heptan-1-ol
+2 | worst first | 1. Butane, 2. Pentan-1-ol, 3. Propan-1-ol | Propan-1-ol, Pentan-1-ol, Butane | Pentan-1-ol, Butane, Propan-1-ol | Butane, Propan-1-ol, Pentan-1-ol | Pentan-1-ol, Propan-1-ol, Butane | Propan-1-ol, Butane, Pentan-1-ol
+3 | worst first | 1. Butane, 2. Hexan-1-ol, 3. Propan-1-ol | Propan-1-ol, Hexan-1-ol, Butane | Hexan-1-ol, Butane, Propan-1-ol | Butane, Propan-1-ol, Hexan-1-ol | Hexan-1-ol, Propan-1-ol, Butane | Propan-1-ol, Butane, Hexan-1-ol
+4 | best first | 1. Ethanol, 2. Pentan-1-ol, 3. Butane | Butane, Pentan-1-ol, Ethanol | Pentan-1-ol, Ethanol, Butane | Ethanol, Butane, Pentan-1-ol | Pentan-1-ol, Butane, Ethanol | Butane, Ethanol, Pentan-1-ol
+5 | best first | 1. Ethanol, 2. Hexan-1-ol, 3. Pentane | Pentane, Hexan-1-ol, Ethanol | Hexan-1-ol, Ethanol, Pentane | Ethanol, Pentane, Hexan-1-ol | Hexan-1-ol, Pentane, Ethanol | Pentane, Ethanol, Hexan-1-ol
+6 | worst first | 1. Octan-1-ol, 2. Hexan-1-ol, 3. Ethanol | Ethanol, Hexan-1-ol, Octan-1-ol | Hexan-1-ol, Octan-1-ol, Ethanol | Octan-1-ol, Ethanol, Hexan-1-ol | Hexan-1-ol, Ethanol, Octan-1-ol | Ethanol, Octan-1-ol, Hexan-1-ol
+7 | best first | 1. Propan-1-ol, 2. Pentan-1-ol, 3. Nonan-1-ol | Nonan-1-ol, Pentan-1-ol, Propan-1-ol | Pentan-1-ol, Propan-1-ol, Nonan-1-ol | Propan-1-ol, Nonan-1-ol, Pentan-1-ol | Pentan-1-ol, Nonan-1-ol, Propan-1-ol | Nonan-1-ol, Propan-1-ol, Pentan-1-ol
+8 | best first | 1. Ethanol, 2. Butan-1-ol, 3. Propane | Propane, Butan-1-ol, Ethanol | Butan-1-ol, Ethanol, Propane | Ethanol, Propane, Butan-1-ol | Butan-1-ol, Propane, Ethanol | Propane, Ethanol, Butan-1-ol
+9 | worst first | 1. Hexane, 2. Heptan-1-ol, 3. Methanol | Methanol, Heptan-1-ol, Hexane | Heptan-1-ol, Hexane, Methanol | Hexane, Methanol, Heptan-1-ol | Heptan-1-ol, Methanol, Hexane | Methanol, Hexane, Heptan-1-ol
+10 | best first | 1. Methanol, 2. Butan-1-ol, 3. Propane | Propane, Butan-1-ol, Methanol | Butan-1-ol, Methanol, Propane | Methanol, Propane, Butan-1-ol | Butan-1-ol, Propane, Methanol | Propane, Methanol, Butan-1-ol
+11 | best first | 1. Methanol, 2. Hexan-1-ol, 3. Pentane | Pentane, Hexan-1-ol, Methanol | Hexan-1-ol, Methanol, Pentane | Methanol, Pentane, Hexan-1-ol | Hexan-1-ol, Pentane, Methanol | Pentane, Methanol, Hexan-1-ol
+12 | worst first | 1. Butane, 2. Pentan-1-ol, 3. Methanol | Methanol, Pentan-1-ol, Butane | Pentan-1-ol, Butane, Methanol | Butane, Methanol, Pentan-1-ol | Pentan-1-ol, Methanol, Butane | Methanol, Butane, Pentan-1-ol
+13 | worst first | 1. Hexane, 2. Heptan-1-ol, 3. Propan-1-ol | Propan-1-ol, Heptan-1-ol, Hexane | Heptan-1-ol, Hexane, Propan-1-ol | Hexane, Propan-1-ol, Heptan-1-ol | Heptan-1-ol, Propan-1-ol, Hexane | Propan-1-ol, Hexane, Heptan-1-ol
+14 | best first | 1. Propan-1-ol, 2. Heptan-1-ol, 3. Pentane | Pentane, Heptan-1-ol, Propan-1-ol | Heptan-1-ol, Propan-1-ol, Pentane | Propan-1-ol, Pentane, Heptan-1-ol | Heptan-1-ol, Pentane, Propan-1-ol | Pentane, Propan-1-ol, Heptan-1-ol
+15 | best first | 1. Methanol, 2. Butan-1-ol, 3. Decan-1-ol | Decan-1-ol, Butan-1-ol, Methanol | Butan-1-ol, Methanol, Decan-1-ol | Methanol, Decan-1-ol, Butan-1-ol | Butan-1-ol, Decan-1-ol, Methanol | Decan-1-ol, Methanol, Butan-1-ol
 ```
 
 ### Exercise mischbar-neu

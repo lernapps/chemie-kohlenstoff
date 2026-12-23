@@ -45,7 +45,7 @@ In der Küche steht Essig. Er enthält Essigsäure. **Danach kannst du** an eine
 
 ### Versuch: Essig auf Natron
 
-Das kannst du zu Hause selbst tun: ein Glas, ein wenig Natron und Haushaltsessig. Nimm **keine Essig-Essenz**: Sie ist ätzend. Lass nichts in die Augen spritzen.
+Das kannst du zu Hause selbst tun: ein Glas, ein wenig Natron und Haushaltsessig. Nimm **keine Essig-Essenz**: Sie ist ätzend. Halte den Essig von deinen Augen fern.
 
 Interaktiv: Bild: Essig auf Natron sprudelt. So erklärst du es: Essigsäure reagiert mit Natron, dabei entsteht Kohlenstoffdioxid.
 

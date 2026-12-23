@@ -100,6 +100,8 @@ Wie heißen die ersten zehn Alkane?:
 
 - Aufgabe `reihe` (unten)
 
+- Aufgabe `strukturformel-butan` (unten)
+
 - Aufgabe `geknickte-kette` (unten)
 
 - Aufgabe `h-atome` (unten)
@@ -179,6 +181,20 @@ Nr. | r.k | r.start | Zur Wahl | Lösung | F1
 20 | 4 | Hexan | Methan; Ethan; Propan; Butan; Pentan; Hexan; Heptan; Octan; Nonan; Decan | Decan | Nonan
 21 | 4 | Propan | Methan; Ethan; Propan; Butan; Pentan; Hexan; Heptan; Octan; Nonan; Decan | Heptan | Hexan
 ```
+
+### Aufgabe strukturformel-butan
+
+- Aufgabe: Welche Zeichnung ist eine richtige Strukturformel von Butan?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Zeichnung A – Zähle bei den mittleren C-Atomen die Striche: Wie viele Bindungen hat ein C-Atom?
+  - ✗ Zeichnung B – Schau auf jedes H-Atom in der Kette: Mit wie vielen Atomen darf es verbunden sein?
+  - ✓ Zeichnung C – Jedes C-Atom hat vier Striche, jedes H-Atom einen.
+  - ✗ Zeichnung D – Zähle an den beiden Enden der Kette die Striche am C-Atom.
+- Lösung: Zeichnung C
+- Erklärung: Prüfe eine Strukturformel Atom für Atom: Ein C-Atom hat vier Bindungen, ein H-Atom eine.
+- Tipp der App: Zähle die Striche an jedem einzelnen Atom.
+- Link: [../?via=tutor#strukturformel-butan](../?via=tutor#strukturformel-butan)
 
 ### Aufgabe geknickte-kette
 

@@ -159,7 +159,7 @@ No. | Solution | F1 | F2 | F3 | F4 | F5
 
 ### Exercise kapitel-zwei-oh
 
-- Task: A new substance: antifreeze contains CH₂OH–CH₂OH. Each molecule has two OH groups. What do you predict compared with ethanol?
+- Task: A new substance: antifreeze contains glycol, CH₂OH–CH₂OH. It is toxic: swallowing it is harmful (H302), and swallowing it repeatedly can damage the kidneys (H373). Each molecule has two OH groups. What do you predict compared with ethanol?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ It boils higher. – Two OH groups allow more hydrogen bonds.

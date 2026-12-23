@@ -45,7 +45,7 @@ There is vinegar in the kitchen. It contains acetic acid. **Afterwards you can**
 
 ### Experiment: vinegar on baking soda
 
-You can try this at home: a glass, a little baking soda and household vinegar. Do **not** use vinegar essence: it is corrosive. Do not let it splash into your eyes.
+You can try this at home: a glass, a little baking soda and household vinegar. Do **not** use vinegar essence: it is corrosive. Keep it away from your eyes.
 
 Interactive: Picture: vinegar on baking soda fizzes. How you explain it: acetic acid reacts with baking soda, carbon dioxide forms.
 

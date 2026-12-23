@@ -100,6 +100,8 @@ What are the first ten alkanes called?:
 
 - Exercise `reihe` (below)
 
+- Exercise `strukturformel-butan` (below)
+
 - Exercise `geknickte-kette` (below)
 
 - Exercise `h-atome` (below)
@@ -179,6 +181,20 @@ No. | r.k | r.start | Choices | Solution | F1
 20 | 4 | hexane | Methane; Ethane; Propane; Butane; Pentane; Hexane; Heptane; Octane; Nonane; Decane | Decane | Nonane
 21 | 4 | propane | Methane; Ethane; Propane; Butane; Pentane; Hexane; Heptane; Octane; Nonane; Decane | Heptane | Hexane
 ```
+
+### Exercise strukturformel-butan
+
+- Task: Which drawing is a correct structural formula of butane?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ Drawing A – Count the lines at the middle C atoms: how many bonds does a C atom have?
+  - ✗ Drawing B – Look at every H atom in the chain: to how many atoms may it be joined?
+  - ✓ Drawing C – Every C atom has four lines, every H atom one.
+  - ✗ Drawing D – Count the lines at the C atom at each end of the chain.
+- Solution: Drawing C
+- Explanation: Check a structural formula atom by atom: a C atom has four bonds, an H atom one.
+- The app's hint: Count the lines at every single atom.
+- Link: [../?via=tutor#strukturformel-butan](../?via=tutor#strukturformel-butan)
 
 ### Exercise geknickte-kette
 

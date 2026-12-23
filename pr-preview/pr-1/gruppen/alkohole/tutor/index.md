@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Alkanole an der OH-Gruppe erkennen und benennen.
 
-Spiritus mischt sich mit Wasser, Lampenöl nicht. **Danach kannst du** Alkohole an ihrer Gruppe erkennen und benennen. Aus dem Kapitel davor nimmst du die Alkane und ihre Namen mit.
+Spiritus und Lampenöl sehen beide wie klare Flüssigkeiten aus. Trotzdem sind es ganz verschiedene Stoffe. **Danach kannst du** Alkohole an ihrer Gruppe erkennen und benennen. Aus dem Kapitel davor nimmst du die Alkane und ihre Namen mit.
 
 ### Versuch: Zwei Flüssigkeiten in Wasser
 
@@ -60,6 +60,8 @@ Interaktiv: Baukasten: Ethan (C₂H₆) wird zu Ethanol (C₂H₆O), wenn am Ket
 - **Funktionelle Gruppe**: Eine Atomgruppe, die die Eigenschaften eines Stoffes prägt.
 
 - **Alkanol**: Ein Alkohol, dessen Molekül aus einer Alkan-Kette mit der Hydroxygruppe -OH besteht.
+
+**Methanol ist giftig:** Verschlucken, Hautkontakt und Einatmen können vergiften und Organe schädigen (H301, H311, H331, H370).
 
 Der Name ist der Alkanname mit der Endung **-ol**: Ethan wird Ethanol. Ab drei C-Atomen sagt eine Zahl, an welchem C-Atom die Gruppe sitzt: In **Propan-1-ol** ist es das C-Atom am Ende, in **Propan-2-ol** das mittlere. Wie beim Zweig zählst du von dem Ende, das die kleinere Zahl ergibt.
 
