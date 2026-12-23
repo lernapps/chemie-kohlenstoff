@@ -12,10 +12,20 @@ ahead:
 blocks:
   - type: text
     text:
-      de: Eine Gasflasche liefert im Winter manchmal kein Gas. **Danach kannst du** Siedetemperaturen von Alkanen
-        vergleichen und mit dem Bau der Moleküle erklären.
-      en: A gas cylinder sometimes gives no gas in winter. **Afterwards you can** compare boiling temperatures of
-        alkanes and explain them by the structure of the molecules.
+      de: >-
+        Im Labor untersuchst du Dinge aus dem Alltag. Heute ist es eine Gasflasche. Im Winter liefert sie manchmal
+        kein Gas. In ihr stecken Alkane. Das sind Stoffe aus Kohlenstoff und Wasserstoff. Woran liegt es, dass kein
+        Gas kommt?
+
+
+        **Danach kannst du** Siedetemperaturen von Alkanen vergleichen. Du erklärst sie mit dem Bau der Moleküle.
+      en: >-
+        In the lab you examine everyday things. Today it is a gas cylinder. In winter it sometimes gives no gas. It
+        holds alkanes. These are substances made of carbon and hydrogen. Why does no gas come out?
+
+
+        **Afterwards you can** compare boiling temperatures of alkanes. You explain them by the structure of the
+        molecules.
   - type: section
     id: versuch
     title:

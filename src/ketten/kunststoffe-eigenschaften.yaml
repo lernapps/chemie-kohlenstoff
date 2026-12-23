@@ -10,11 +10,20 @@ competencies:
 blocks:
   - type: text
     text:
-      de:
-        Im Sortierhof liegen Flaschen, Reifen und Griffe. **Danach kannst du** sagen, welcher Kunststoff sich einschmelzen
-        lässt und welchen Bau ein Gegenstand braucht.
-      en: At a recycling yard you find bottles, tyres and handles. **Afterwards you can** tell which plastic can be
-        melted down and what structure an object needs.
+      de: >-
+        Im Labor untersuchst du Dinge aus dem Alltag. Heute sind es Flaschen, Reifen und Griffe. Sie wurden
+        weggeworfen. In ihnen stecken Kunststoffe. Das sind Stoffe aus sehr großen Molekülen. Was davon kann man
+        einschmelzen?
+
+
+        **Danach kannst du** sagen, welcher Kunststoff sich einschmelzen lässt. Du weißt auch, welchen Bau ein
+        Gegenstand braucht.
+      en: >-
+        In the lab you examine everyday things. Today they are bottles, tyres and handles. They were thrown away.
+        They contain plastics. These are substances made of very large molecules. Which of them can be melted down?
+
+
+        **Afterwards you can** tell which plastic can be melted down. You also know what structure an object needs.
   - type: section
     id: versuch
     title:

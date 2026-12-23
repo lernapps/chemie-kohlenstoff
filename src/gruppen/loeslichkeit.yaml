@@ -10,12 +10,20 @@ competencies:
 blocks:
   - type: text
     text:
-      de:
-        Ein Reiniger soll Fett lösen und sich trotzdem mit Wasser mischen. **Danach kannst du** vorhersagen, wie gut sich
-        ein Stoff in Wasser löst, und es begründen. Du baust auf Alkanolen und Wasserstoffbrücken auf.
-      en:
-        A cleaner should dissolve grease and still mix with water. **Afterwards you can** predict how well a substance dissolves
-        in water and give the reason. You build on alkanols and hydrogen bonds.
+      de: >-
+        Im Labor untersuchst du Dinge aus dem Alltag. Heute geht es um einen Reiniger. Er soll Fett lösen und sich
+        mit Wasser mischen. Welche Stoffe lösen sich gut in Wasser?
+
+
+        **Danach kannst du** vorhersagen, wie gut sich ein Stoff in Wasser löst. Du kannst es auch begründen. Du
+        baust auf Wasserstoffbrücken und Alkanolen auf. Alkanole sind bestimmte Alkohole.
+      en: >-
+        In the lab you examine everyday things. Today it is about a cleaner. It should dissolve grease and mix with
+        water. Which substances dissolve well in water?
+
+
+        **Afterwards you can** predict how well a substance dissolves in water. You can also give the reason. You
+        build on hydrogen bonds and alkanols. Alkanols are certain alcohols.
   - type: section
     id: versuch
     title:

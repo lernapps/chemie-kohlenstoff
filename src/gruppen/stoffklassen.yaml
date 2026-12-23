@@ -10,12 +10,20 @@ competencies:
 blocks:
   - type: text
     text:
-      de:
-        In der Küche steht Essig. Er enthält Essigsäure. **Danach kannst du** an einer Formel ablesen, zu welcher Stoffklasse
-        ein Stoff gehört, und ihn benennen. Du kennst schon Alkane und Alkanole.
-      en:
-        There is vinegar in the kitchen. It contains acetic acid. **Afterwards you can** read from a formula which class
-        a substance belongs to and name it. You already know alkanes and alkanols.
+      de: >-
+        Im Labor untersuchst du Dinge aus dem Alltag. Heute ist es Essig aus der Küche. Er enthält Essigsäure.
+        Verwandte Stoffe fasst man zu Stoffklassen zusammen. Zu welcher Stoffklasse gehört Essigsäure?
+
+
+        **Danach kannst du** an einer Formel die Stoffklasse eines Stoffs ablesen. Du kannst den Stoff auch
+        benennen. Du kennst schon Alkane und Alkanole.
+      en: >-
+        In the lab you examine everyday things. Today it is vinegar from the kitchen. It contains acetic acid.
+        Related substances are grouped into classes. Which class does acetic acid belong to?
+
+
+        **Afterwards you can** read the class of a substance from its formula. You can also name the substance. You
+        already know alkanes and alkanols.
   - type: section
     id: versuch
     title:

@@ -10,12 +10,22 @@ competencies:
 blocks:
   - type: text
     text:
-      de:
-        Erdgas ist ein Gas, Alkohol und Essigsäure sind Flüssigkeiten, obwohl ihre Ketten kurz sind. **Danach kannst du**
-        das mit den Anziehungen zwischen den Molekülen erklären. Du kennst schon die drei Stoffklassen.
-      en:
-        Natural gas is a gas, alcohol and acetic acid are liquids, although their chains are short. **Afterwards you can**
-        explain this with the attractions between molecules. You already know the three classes.
+      de: >-
+        Im Labor untersuchst du Dinge aus dem Alltag. Heute vergleichst du Erdgas, Alkohol und die Säure im Essig.
+        Erdgas ist ein Gas. Die anderen zwei sind Flüssigkeiten. Dabei haben alle drei nur kurze Ketten aus
+        Kohlenstoff. Woher kommt der Unterschied?
+
+
+        **Danach kannst du** das mit den Anziehungen zwischen den Molekülen erklären. Du kennst schon Alkane,
+        Alkanole und Alkansäuren.
+      en: >-
+        In the lab you examine everyday things. Today you compare natural gas, alcohol and the acid in vinegar.
+        Natural gas is a gas. The other two are liquids. Yet all three have only short carbon chains. Why are they
+        different?
+
+
+        **Afterwards you can** explain this with the attractions between molecules. You already know alkanes,
+        alkanols and alkanoic acids.
   - type: section
     id: versuch
     title:

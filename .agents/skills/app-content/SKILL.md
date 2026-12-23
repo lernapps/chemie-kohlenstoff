@@ -19,6 +19,8 @@ Seiten, Dateien und Übungs-IDs: Tabelle in `.vibe/plans/01-chemie-kohlenstoff.m
 
 Seite: Ziel („danach kannst du …“) → Versuch (`VersuchAnzeige`; vor den Schritten eine Vermutung in der Prop `vermutung`, ohne Bewertung; „So erklärst du es“ steht in ihrer Prop `deutung` und erscheint erst nach dem letzten Schritt) → Modell (Baukasten: kleine Geschichte, „Das siehst du, das bedienst du“) → Merke → Abschnitt `uebung` → nächster Schritt. Abschnitts-IDs auf allen Seiten gleich: `versuch`, `modell`, `merke`, `uebung`. Wiederholungsseite (`recap`) je Kapitel, kurz, ohne Neues.
 
+Einstieg (erster Textblock jeder Lernseite; Regel: `git show origin/vorgaben:konzepte/epic/einstieg.md`, Regeln Nachtrag 4): erst abholen, dann Thema. Welt → Rolle → Ding → Frage, danach im zweiten Absatz das Lernziel. Welt und Rolle gelten in der ganzen App: Du arbeitest in einem Labor und untersuchst Dinge aus dem Alltag. „Stell dir vor“ steht nur auf `ketten/alkane`; jede weitere Lernseite beginnt mit „Im Labor untersuchst du Dinge aus dem Alltag.“, weil Lernende per Link einsteigen. Ein Gedanke je Satz, höchstens etwa 15 Wörter. Ein neues Wort bekommt einen eigenen Satz, keinen Einschub; höchstens zwei neue Wörter. Der Einstieg verrät kein Ergebnis einer Vermutung. Wiederholungsseiten (`recap`) bekommen keine Welt und keine Rolle. Gefahrenhinweise bleiben beim Versuch.
+
 ## Terminology
 
 Deutsch zuerst, Englisch vollständig; „du“/„you“. Regeln, Abschnitt 2 (`git show origin/vorgaben:konzepte/epic/regeln.md`): Siedetemperatur (nicht Siedepunkt), Schmelztemperatur, Ausgangsstoffe, „Wasser-Molekül“ für das Teilchen. Fachwörter je Seite kurz erklären, einmal als `definition`.

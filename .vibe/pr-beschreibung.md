@@ -70,6 +70,10 @@ Ungeprüft nach den Änderungen: kein neuer Lernenden-Durchlauf, Selbsteinschät
 
 `lernapps check`: ohne Fehler, zwei Hinweise `explainer-text-load` (`gruppen/vergleich` 354 Wörter, `ketten/alkane` 414 Wörter, Richtwert 350); nicht gekürzt.
 
+## Einstiege (Regeln, Nachtrag 4)
+
+Alle neun Lernseiten und der App-Vorspann beginnen neu (de und en), nach `konzepte/epic/einstieg.md` samt „Satzbau“: Die erste Seite führt ins Labor, jede weitere nennt Ort und Rolle im ersten Satz. Die Wiederholungsseiten bleiben. Übungen, IDs, Versuche und Gefahrenhinweise sind unverändert; die Regel steht in `app-content`. Seitenanfänge bei 360 px angesehen. Noch nicht von einem Neuling gegengelesen.
+
 ## Ungeprüft
 
 - Kein Versuch wurde real durchgeführt (Butan/Isobutan bei −5 °C, Pentan/Heptan bei 45 °C, Polycaprolacton bei 70 °C, Trübung und Schichten, Tropfenverlauf, Essig auf Natron).
