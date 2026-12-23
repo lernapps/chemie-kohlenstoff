@@ -3,6 +3,50 @@ title: { de: Platzhalter, en: Placeholder }
 competencies: [kohlenwasserstoffe-alkane]
 blocks:
   - type: section
+    id: modell
+    title: { de: "Baukasten", en: "Building set" }
+    blocks:
+      - type: vue-component
+        component: MolekuelBaukasten
+        props:
+          molekuele: { data: molekuele }
+          start: { kette: 1, gruppe: keine, zweige: [] }
+          regler: [kette, zweig, gruppe]
+          gruppen: [keine, oh, cho, cooh]
+          maxKette: 10
+          ansichten: [struktur, summenformel]
+          mitName: true
+          leiter: siede
+          texte:
+            kette: { de: "Kette", en: "Chain" }
+            kuerzer: { de: "− kürzer", en: "− shorter" }
+            laenger: { de: "länger +", en: "longer +" }
+            zweigDazu: { de: "Zweig dazu", en: "Add a branch" }
+            zweigWeg: { de: "Zweig weg", en: "Remove branch" }
+            zweigOrt: { de: "an C{n}", en: "at C{n}" }
+            gruppe: { de: "Gruppe am Kettenende", en: "Group at the chain end" }
+            gruppeKeine: { de: "keine (Alkan)", en: "none (alkane)" }
+            gruppeOh: { de: "-OH (Alkohol)", en: "-OH (alcohol)" }
+            gruppeCho: { de: "-CHO (Aldehyd)", en: "-CHO (aldehyde)" }
+            gruppeCooh: { de: "-COOH (Säure)", en: "-COOH (acid)" }
+            zurueck: { de: "Zurücksetzen", en: "Reset" }
+            marke: { de: "Teilchen", en: "Particle" }
+            markeFormel: { de: "Formel", en: "Formula" }
+            markeStoff: { de: "Stoff", en: "Substance" }
+            summenformel: { de: "Summenformel", en: "Molecular formula" }
+            leiterTitel: { de: "Siedetemperatur", en: "Boiling temperature" }
+            leiterAchse: { de: "Anzahl der C-Atome", en: "Number of C atoms" }
+            siedeEinheit: { de: "°C", en: "°C" }
+            wasserGut: { de: "gut", en: "well" }
+            wasserMaessig: { de: "mäßig", en: "moderately" }
+            wasserKaum: { de: "kaum", en: "hardly" }
+            status: { de: "{name}: {formel}", en: "{name}: {formel}" }
+        nojs:
+          {
+            de: "Baukasten für Kohlenstoffverbindungen: Ein C-Atom mit vier H-Atomen ist Methan, CH₄. Jedes C-Atom hat vier Bindungen. Mit jedem weiteren C-Atom wird die Kette länger, und die Siedetemperatur steigt: Methan −162 °C, Ethan −89 °C, Propan −42 °C.",
+            en: "Building set for carbon compounds: one C atom with four H atoms is methane, CH₄. Every C atom has four bonds. Each further C atom makes the chain longer, and the boiling temperature rises: methane −162 °C, ethane −89 °C, propane −42 °C.",
+          }
+  - type: section
     id: uebung
     title: { de: Aufgaben, en: Exercises }
     blocks:
