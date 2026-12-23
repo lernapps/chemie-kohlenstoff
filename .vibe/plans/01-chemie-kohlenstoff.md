@@ -29,7 +29,7 @@ Lernende bauen Kohlenstoffketten in einem Molekül-Steckbaukasten, benennen Alka
 - Keine Klassenstufe in Titel, Texten, Repo, README (Regeln).
 - LICENSE: „Copyright (c) 2026 Oliver Jägle“. Branch `work`, nie `main`; PR erst am Ende.
 - Vorrang: `konzepte/epic/regeln.md` > Komponentenbeschreibung > Issue > Skills von lernapps/tooling. Vorgaben lesen: `git show origin/vorgaben:konzepte/<datei>`.
-- Checkpoints: keine eigene Rückfrage, weil Issue #423 sagt „fertig entworfen und kann ohne Rückfrage umgesetzt werden“ und die Regeln „Offene Fragen entscheidest du selbst und begründest sie im PR“. Den Plan hat niemand zusätzlich bestätigt.
+- Checkpoints: Recherche und Plan samt Inhaltsmethode genehmigt der Orchestrator (Regeln, Nachtrag 1). Bis zu seiner Antwort sind sie offen.
 - Eigene Komponente nur `MolekuelBaukasten` (Regeln/Komponenten: Molekülbaukasten baut #423 selbst). `VersuchAnzeige` (C-02) wird aus `chemie-stoffe` kopiert, nie nachgebaut.
 - Kein `open-task`, kein `scope` (guess): Begründen üben `ordering`, `matching`, `single-choice`.
 - Selbsteinschätzung: ja, am Ende (Skill `lernapps-explainer-self-assessment`).
@@ -137,7 +137,7 @@ Drin: Alkane C1–C10, Methylzweige bis C6, Alkanole, Alkanale, Alkansäuren (Gr
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
       Creator: Issue lernapps/apps#423 (keine eigene Rückfrage): „Er ist fertig entworfen und kann ohne Rückfrage umgesetzt werden.“
@@ -190,7 +190,7 @@ Drin: Alkane C1–C10, Methylzweige bis C6, Alkanole, Alkanale, Alkansäuren (Gr
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
       Creator: Issue lernapps/apps#423 (keine eigene Rückfrage): „Er ist fertig entworfen und kann ohne Rückfrage umgesetzt werden.“
 
