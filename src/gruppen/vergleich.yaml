@@ -1,0 +1,371 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Alkan, Alkohol, Säure im Vergleich
+  en: Alkane, alcohol and acid compared
+description:
+  de: Siedetemperaturen mit den Anziehungen zwischen den Molekülen erklären.
+  en: Explain boiling temperatures by the attractions between molecules.
+competencies:
+  - eigenschaften-organischer-stoffe
+blocks:
+  - type: text
+    text:
+      de:
+        Erdgas ist ein Gas, Alkohol und Essigsäure sind Flüssigkeiten, obwohl ihre Ketten kurz sind. **Danach kannst du**
+        das mit den Anziehungen zwischen den Molekülen erklären. Du kennst schon die drei Stoffklassen.
+      en:
+        Natural gas is a gas, alcohol and acetic acid are liquids, although their chains are short. **Afterwards you can**
+        explain this with the attractions between molecules. You already know the three classes.
+  - type: section
+    id: versuch
+    title:
+      de: "Versuch: Zwei Tropfen"
+      en: "Experiment: two drops"
+    blocks:
+      - type: text
+        text:
+          de: "Nur zeigen lassen, ohne Flamme: Ethanol ist leicht entzündbar (H225) und reizt die Augen (H319)."
+          en: "Demonstration only, no flame: ethanol is highly flammable (H225) and irritates the eyes (H319)."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: keins
+          geraete: []
+          sicherheit:
+            - schutzbrille
+            - ghs02
+            - ghs07
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+              ghs02:
+                de: "GHS02: entzündbar"
+                en: "GHS02: flammable"
+              ghs07:
+                de: "GHS07: Achtung"
+                en: "GHS07: warning"
+            tropfenLinks:
+              de: Ethanol
+              en: ethanol
+            tropfenRechts:
+              de: Wasser
+              en: water
+          schritte:
+            - satz:
+                de: Auf einer Glasplatte liegen ein Tropfen Ethanol und ein gleich großer Tropfen Wasser.
+                en: A drop of ethanol and an equally big drop of water lie on a glass plate.
+              inhalt:
+                tropfen:
+                  - 1
+                  - 1
+              stand: {}
+            - satz:
+                de: Nach einer Weile ist der Ethanol-Tropfen viel kleiner als der Wasser-Tropfen.
+                en: After a while the ethanol drop is much smaller than the water drop.
+              inhalt:
+                tropfen:
+                  - 0.4
+                  - 0.85
+              stand: {}
+            - satz:
+                de: Der Ethanol-Tropfen ist weg, vom Wasser ist noch etwas da.
+                en: The ethanol drop is gone, some water is still there.
+              inhalt:
+                tropfen:
+                  - 0
+                  - 0.6
+              stand: {}
+          deutung:
+            de: "So erklärst du es: Ethanol verdunstet schneller, weil seine Moleküle sich weniger fest zusammenhalten als Wasser-Moleküle."
+            en:
+              "How you explain it: ethanol evaporates faster because its molecules hold together less strongly than water
+              molecules."
+        nojs:
+          de:
+            "Bild: Von zwei Tropfen auf Glas verschwindet Ethanol vor Wasser. So erklärst du es: Ethanol-Moleküle halten weniger
+            fest zusammen."
+          en:
+            "Picture: of two drops on glass, ethanol disappears before water. How you explain it: ethanol molecules hold together
+            less strongly."
+  - type: section
+    id: modell
+    title:
+      de: "Modell: zwei Moleküle nebeneinander"
+      en: "Model: two molecules side by side"
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Das siehst du:** oben das gewählte Molekül, darunter Propan, beide mit drei C-Atomen. Die Leiter zeigt die
+            Siedetemperaturen. **Das bedienst du:** Wechsle die Gruppe und vergleiche die Höhe."
+          en:
+            "**What you see:** the chosen molecule on top, propane below, both with three C atoms. The ladder shows the boiling
+            temperatures. **What you operate:** switch the group and compare the height."
+      - type: vue-component
+        component: MolekuelBaukasten
+        props:
+          molekuele:
+            data: molekuele
+          start:
+            kette: 3
+            gruppe: oh
+            zweige: []
+          regler:
+            - gruppe
+          gruppen:
+            - keine
+            - oh
+            - cooh
+          maxKette: 3
+          ansichten:
+            - struktur
+          mitName: true
+          leiter: siede
+          ebene: formel
+          texte:
+            kette:
+              de: Kette
+              en: Chain
+            kuerzer:
+              de: − kürzer
+              en: − shorter
+            laenger:
+              de: länger +
+              en: longer +
+            zweigDazu:
+              de: Zweig dazu
+              en: Add a branch
+            zweigWeg:
+              de: Zweig weg
+              en: Remove branch
+            zweigOrt:
+              de: an C{n}
+              en: at C{n}
+            gruppe:
+              de: Gruppe am Kettenende
+              en: Group at the chain end
+            gruppeKeine:
+              de: keine (Alkan)
+              en: none (alkane)
+            gruppeOh:
+              de: -OH (Alkohol)
+              en: -OH (alcohol)
+            gruppeCho:
+              de: -CHO (Aldehyd)
+              en: -CHO (aldehyde)
+            gruppeCooh:
+              de: -COOH (Säure)
+              en: -COOH (acid)
+            zurueck:
+              de: Zurücksetzen
+              en: Reset
+            marke:
+              de: Formel
+              en: Formula
+            markeFormel:
+              de: Formel
+              en: Formula
+            markeStoff:
+              de: Stoff
+              en: Substance
+            summenformel:
+              de: Summenformel
+              en: Molecular formula
+            leiterTitel:
+              de: Siedetemperatur
+              en: Boiling temperature
+            leiterAchse:
+              de: Anzahl der C-Atome
+              en: Number of C atoms
+            siedeEinheit:
+              de: °C
+              en: °C
+            wasserGut:
+              de: gut
+              en: well
+            wasserMaessig:
+              de: mäßig
+              en: moderately
+            wasserKaum:
+              de: kaum
+              en: hardly
+            status:
+              de: "{name}: {formel}"
+              en: "{name}: {formel}"
+          vergleich:
+            kette: 3
+            gruppe: keine
+            zweige: []
+        nojs:
+          de: "Siedetemperaturen mit drei C-Atomen: Propan −42 °C, Propan-1-ol 97 °C, Propansäure 141 °C."
+          en: "Boiling temperatures with three C atoms: propane −42 °C, propan-1-ol 97 °C, propanoic acid 141 °C."
+  - type: section
+    id: merke
+    title:
+      de: Merke
+      en: Remember
+    blocks:
+      - type: table
+        caption:
+          de: Wie unterscheiden sich drei Stoffe mit zwei C-Atomen?
+          en: How do three substances with two C atoms differ?
+        rowHeaders: true
+        header:
+          - de: Stoff
+            en: Substance
+          - de: siedet bei
+            en: boils at
+          - de: in Wasser
+            en: in water
+        rows:
+          - - de: Ethan
+              en: Ethane
+            - de: −89 °C
+              en: −89 °C
+            - de: kaum
+              en: hardly
+          - - de: Ethanol
+              en: Ethanol
+            - de: 78 °C
+              en: 78 °C
+            - de: gut
+              en: well
+          - - de: Ethansäure
+              en: Ethanoic acid
+            - de: 118 °C
+              en: 118 °C
+            - de: gut
+              en: well
+      - type: text
+        text:
+          de:
+            Zwischen Alkan-Molekülen wirken nur Van-der-Waals-Kräfte. Alkanol-Moleküle bilden zusätzlich Wasserstoffbrücken.
+            Zwei Säure-Moleküle können sich sogar über zwei Wasserstoffbrücken zu einem Paar verbinden. Je stärker die Anziehung,
+            desto höher die Siedetemperatur. Die Bindungen im Molekül bleiben ganz.
+          en:
+            Between alkane molecules only van der Waals forces act. Alkanol molecules also form hydrogen bonds. Two acid molecules
+            can even join into a pair by two hydrogen bonds. The stronger the attraction, the higher the boiling temperature.
+            The bonds inside the molecules stay intact.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: siede-vergleich
+        given:
+          r:
+            pick: 1
+            from:
+              data: vergleiche
+        task:
+          text:
+            de: Ordne nach der Siedetemperatur, die niedrigste zuerst.
+            en: Order by boiling temperature, lowest first.
+        answer:
+          value: r.folge
+          compare: order
+        hint:
+          de: Erst nach der Gruppe schauen, dann nach der Länge.
+          en: Look at the group first, then at the length.
+      - type: single-choice
+        id: warum-hoeher
+        text:
+          de: Butan-1-ol siedet viel höher als Pentan, obwohl beide Ketten ähnlich lang sind. Warum?
+          en: Butan-1-ol boils much higher than pentane although their chains are similarly long. Why?
+        options:
+          - text:
+              de: Die Bindungen im Butan-1-ol-Molekül sind fester.
+              en: The bonds in the butan-1-ol molecule are stronger.
+            correct: false
+            info:
+              de: Beim Sieden bricht keine Bindung im Molekül.
+              en: No bond inside the molecule breaks on boiling.
+          - text:
+              de: Butan-1-ol-Moleküle bilden untereinander Wasserstoffbrücken.
+              en: Butan-1-ol molecules form hydrogen bonds with each other.
+            correct: true
+            info:
+              de: Diese Anziehung muss zusätzlich überwunden werden.
+              en: This attraction has to be overcome as well.
+          - text:
+              de: Butan-1-ol-Moleküle sind größer geworden.
+              en: Butan-1-ol molecules have grown.
+            correct: false
+            info:
+              de: Teilchen wachsen nicht.
+              en: Particles do not grow.
+          - text:
+              de: Pentan enthält Luft zwischen den Molekülen.
+              en: Pentane has air between its molecules.
+            correct: false
+            info:
+              de: Zwischen den Teilchen ist keine Luft.
+              en: There is no air between particles.
+        explanation:
+          de: Beim Sieden trennen sich Moleküle voneinander.
+          en: On boiling, molecules separate from each other.
+      - type: matching
+        id: grund-zuordnen
+        text:
+          de: Welche Anziehung wirkt zwischen den Molekülen? Ordne zu.
+          en: Which attraction acts between the molecules? Match.
+        pairs:
+          - left:
+              de: Octan
+              en: Octane
+            right:
+              de: nur Van-der-Waals-Kräfte
+              en: only van der Waals forces
+          - left:
+              de: Hexan-1-ol
+              en: Hexan-1-ol
+            right:
+              de: dazu Wasserstoffbrücken über -OH
+              en: plus hydrogen bonds via -OH
+          - left:
+              de: Butansäure
+              en: Butanoic acid
+            right:
+              de: dazu Paare mit zwei Wasserstoffbrücken
+              en: plus pairs with two hydrogen bonds
+        explanation:
+          de: Die Gruppe entscheidet, was zu den Van-der-Waals-Kräften dazukommt.
+          en: The group decides what comes on top of the van der Waals forces.
+      - type: ordering
+        id: verdunsten-neu
+        text:
+          de: Auf der Haut liegen Tropfen. Welcher verdunstet am schnellsten? Ordne, den schnellsten zuerst.
+          en: Drops lie on your skin. Which evaporates fastest? Order them, fastest first.
+        items:
+          - de: Pentan
+            en: Pentane
+          - de: Ethanol
+            en: Ethanol
+          - de: Essigsäure
+            en: Acetic acid
+        explanation:
+          de: Wer tiefer siedet, verdunstet in der Regel auch schneller.
+          en: What boils lower usually evaporates faster too.
+      - type: text
+        text:
+          de: Damit erklärst du Erdgas, Alkohol, Essig und Tüte mit dem Bau ihrer Moleküle.
+          en: Now you can explain natural gas, alcohol, vinegar and plastic bags by the structure of their molecules.

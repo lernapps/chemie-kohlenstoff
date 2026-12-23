@@ -1,0 +1,29 @@
+# CH3(CH2)kOH mit k+1 C-Atomen.
+- k: 2
+  name:
+    de: Propan-1-ol
+    en: Propan-1-ol
+- k: 3
+  name:
+    de: Butan-1-ol
+    en: Butan-1-ol
+- k: 4
+  name:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
+- k: 5
+  name:
+    de: Hexan-1-ol
+    en: Hexan-1-ol
+- k: 6
+  name:
+    de: Heptan-1-ol
+    en: Heptan-1-ol
+- k: 7
+  name:
+    de: Octan-1-ol
+    en: Octan-1-ol
+- k: 8
+  name:
+    de: Nonan-1-ol
+    en: Nonan-1-ol

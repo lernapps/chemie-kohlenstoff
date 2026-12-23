@@ -46,6 +46,7 @@ const props = defineProps<{
       glut?: boolean;
       stopfen?: boolean;
       gummi?: number;
+      tropfen?: number[];
     };
     stand: {
       thermometer?: number;
@@ -97,6 +98,8 @@ const props = defineProps<{
     ballonPrall?: string;
     unten?: string;
     obenName?: string;
+    tropfenLinks?: string;
+    tropfenRechts?: string;
   };
   /** The explanation, shown only once the last step is reached. */
   deutung?: string;
@@ -348,6 +351,21 @@ const eiswuerfel = computed(() => {
         />
       </g>
 
+      <!-- drops on a glass plate: their width from 0 (gone) to 1 -->
+      <g v-if="inhalt.tropfen">
+        <path class="v-strich" d="M50 180H290" />
+        <g v-for="(d, i) in inhalt.tropfen" :key="i">
+          <path
+            v-if="d > 0"
+            class="v-tropfen"
+            :d="`M${110 + 120 * i - 34 * d} 178a${34 * d} ${28 * d} 0 0 1 ${68 * d} 0z`"
+          />
+          <text :x="110 + 120 * i" y="204" text-anchor="middle">
+            {{ i === 0 ? texte.tropfenLinks : texte.tropfenRechts }}
+          </text>
+        </g>
+      </g>
+
       <!-- balloon over the mouth -->
       <path v-if="ballon" :d="ballonPfad" class="v-ballon" />
 
@@ -568,6 +586,11 @@ const eiswuerfel = computed(() => {
   fill: none;
   stroke: #b45309;
   stroke-width: 5;
+}
+.v-tropfen {
+  fill: #93c5fd;
+  stroke: #1e40af;
+  stroke-width: 2;
 }
 .v-stopfen {
   fill: #78716c;

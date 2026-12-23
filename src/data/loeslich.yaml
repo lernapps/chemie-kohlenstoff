@@ -1,0 +1,29 @@
+# Alkanole, deren Löslichkeit in Wasser mit jedem C-Atom sinkt (Werte je Datensatz in molekuele.yaml, de.wikipedia).
+- name:
+    de: Butan-1-ol
+    en: Butan-1-ol
+  c: 4
+- name:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
+  c: 5
+- name:
+    de: Hexan-1-ol
+    en: Hexan-1-ol
+  c: 6
+- name:
+    de: Heptan-1-ol
+    en: Heptan-1-ol
+  c: 7
+- name:
+    de: Octan-1-ol
+    en: Octan-1-ol
+  c: 8
+- name:
+    de: Nonan-1-ol
+    en: Nonan-1-ol
+  c: 9
+- name:
+    de: Decan-1-ol
+    en: Decan-1-ol
+  c: 10

@@ -13,7 +13,7 @@ Keine Klassenstufe in Texten. Orientierung ist die Lernlandkarte Chemie (`map/ch
 
 Kapitel `ketten`: `kohlenwasserstoffe-alkane` (Ich kann Alkane mit Molekülformel und Strukturformel darstellen und ihre homologe Reihe benennen.), `kunststoffe` (Ich kann Eigenschaften und Verwendung von Kunststoffen mit ihrem Bau aus Makromolekülen begründen.), dazu `eigenschaften-organischer-stoffe` auf der Seite `siedetemperatur`.
 Kapitel `gruppen`: `funktionelle-gruppen-und-stoffklassen` (Ich kann organische Stoffe an ihrer funktionellen Gruppe einer Stoffklasse zuordnen, etwa Alkanole.), `eigenschaften-organischer-stoffe` (Ich kann Siedetemperatur und Löslichkeit organischer Stoffe mit ihrer Molekülstruktur und den Wechselwirkungen zwischen den Molekülen erklären.).
-Seiten, Dateien und Übungs-IDs: Tabelle in `.vibe/plans/01-chemie-kohlenstoff.md`; Gebaut: Kapitel `ketten` ganz (`das-brauchst-du`, Musterseite `alkane`, `verzweigungen`, `siedetemperatur`, `kunststoffe`, `kunststoffe-eigenschaften`). Vorlage für neue Seiten ist `ketten/alkane`.
+Seiten, Dateien und Übungs-IDs: Tabelle in `.vibe/plans/01-chemie-kohlenstoff.md`; Gebaut: Kapitel `ketten` ganz (`das-brauchst-du`, Musterseite `alkane`, `verzweigungen`, `siedetemperatur`, `kunststoffe`, `kunststoffe-eigenschaften`). Kapitel `gruppen` ganz (`das-brauchst-du`, `alkohole`, `stoffklassen`, `loeslichkeit`, `vergleich`). Vorlage für neue Seiten ist `ketten/alkane`.
 
 ## Content structure
 
@@ -29,7 +29,7 @@ Aufgabenregeln: Plan, „Content method“. Muster: Formel aus Kettenlänge, Nam
 
 ## Figures
 
-Komponente `MolekuelBaukasten` (Plan); eigene SVG in `src/images/`; `VersuchAnzeige` (C-02, Kopie mit zweiter Schicht `inhalt.oben`). Marke über jedem Bild: Stoff grün, Teilchen blau, Formel violett, immer mit Wort. Atomfarben aus `konzepte/daten/elementfarben.yaml`, immer mit Symbol. `alt` und `caption` verraten keine Antwort.
+Komponente `MolekuelBaukasten` (Plan); eigene SVG in `src/images/`; `VersuchAnzeige` (C-02, Kopie mit zweiter Schicht `inhalt.oben` und Tropfen `inhalt.tropfen`). Marke über jedem Bild: Stoff grün, Teilchen blau, Formel violett, immer mit Wort. Atomfarben aus `konzepte/daten/elementfarben.yaml`, immer mit Symbol. `alt` und `caption` verraten keine Antwort.
 
 ## Sources
 

@@ -1,0 +1,51 @@
+# Nach Siedetemperatur geordnet (Werte NIST, siehe molekuele.yaml).
+- n: 2
+  folge:
+    - de: Ethan
+      en: Ethane
+    - de: Propan
+      en: Propane
+    - de: Ethanol
+      en: Ethanol
+    - de: Ethansäure
+      en: Ethanoic acid
+- n: 3
+  folge:
+    - de: Propan
+      en: Propane
+    - de: Butan
+      en: Butane
+    - de: Propan-1-ol
+      en: Propan-1-ol
+    - de: Propansäure
+      en: Propanoic acid
+- n: 4
+  folge:
+    - de: Butan
+      en: Butane
+    - de: Pentan
+      en: Pentane
+    - de: Butan-1-ol
+      en: Butan-1-ol
+    - de: Butansäure
+      en: Butanoic acid
+- n: 5
+  folge:
+    - de: Pentan
+      en: Pentane
+    - de: Hexan
+      en: Hexane
+    - de: Pentan-1-ol
+      en: Pentan-1-ol
+    - de: Pentansäure
+      en: Pentanoic acid
+- n: 6
+  folge:
+    - de: Hexan
+      en: Hexane
+    - de: Heptan
+      en: Heptane
+    - de: Hexan-1-ol
+      en: Hexan-1-ol
+    - de: Hexansäure
+      en: Hexanoic acid

@@ -1,0 +1,430 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Ein Tausch am Kettenende: -OH"
+  en: "A swap at the chain end: -OH"
+description:
+  de: Alkanole an der OH-Gruppe erkennen und benennen.
+  en: Recognise and name alkanols by the OH group.
+competencies:
+  - funktionelle-gruppen-und-stoffklassen
+blocks:
+  - type: text
+    text:
+      de:
+        Spiritus mischt sich mit Wasser, Lampenöl nicht. **Danach kannst du** Alkohole an ihrer Gruppe erkennen und benennen.
+        Aus dem Kapitel davor nimmst du die Alkane und ihre Namen mit.
+      en:
+        Spirit mixes with water, lamp oil does not. **Afterwards you can** recognise alcohols by their group and name them.
+        From the chapter before you take the alkanes and their names.
+  - type: section
+    id: versuch
+    title:
+      de: "Versuch: Zwei Flüssigkeiten in Wasser"
+      en: "Experiment: two liquids in water"
+    blocks:
+      - type: text
+        text:
+          de:
+            "Ethanol ist der Stoff im Spiritus. Nur zeigen lassen, ohne Flamme: Ethanol ist leicht entzündbar (H225) und reizt
+            die Augen (H319)."
+          en:
+            "Ethanol is the substance in spirit. Demonstration only, no flame: ethanol is highly flammable (H225) and irritates
+            the eyes (H319)."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: reagenzglas
+          geraete: []
+          sicherheit:
+            - schutzbrille
+            - ghs02
+            - ghs07
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+              ghs02:
+                de: "GHS02: entzündbar"
+                en: "GHS02: flammable"
+              ghs07:
+                de: "GHS07: Achtung"
+                en: "GHS07: warning"
+            unten:
+              de: Wasser
+              en: water
+            obenName:
+              de: Öl
+              en: oil
+          schritte:
+            - satz:
+                de: Im ersten Reagenzglas ist Wasser.
+                en: There is water in the first test tube.
+              inhalt:
+                fluessig: 0.4
+                farbe: wasser
+              stand: {}
+            - satz:
+                de: Ethanol kommt dazu und das Glas wird geschwenkt. Du siehst eine einzige klare Flüssigkeit ohne Grenze.
+                en: Ethanol is added and the tube is swirled. You see one clear liquid without a boundary.
+              inhalt:
+                fluessig: 0.7
+                farbe: wasser
+              stand: {}
+            - satz:
+                de: In ein zweites Glas mit Wasser kommt Paraffinöl. Es bleibt oben. Du siehst zwei Schichten.
+                en: Paraffin oil is added to a second tube of water. It stays on top. You see two layers.
+              inhalt:
+                fluessig: 0.4
+                farbe: wasser
+                oben: 0.3
+                obenFarbe: farblos
+              stand: {}
+          deutung:
+            de:
+              "So erklärst du es: Ethanol mischt sich mit Wasser, Paraffinöl nicht. Am Ethanol-Molekül muss etwas sein, das
+              zum Wasser passt."
+            en:
+              "How you explain it: ethanol mixes with water, paraffin oil does not. Something on the ethanol molecule must
+              suit water."
+        nojs:
+          de:
+            "Bild: Ethanol und Wasser ergeben eine klare Flüssigkeit, Paraffinöl und Wasser zwei Schichten. So erklärst du
+            es: Am Ethanol-Molekül muss etwas sein, das zum Wasser passt."
+          en:
+            "Picture: ethanol and water give one clear liquid, paraffin oil and water two layers. How you explain it: something
+            on the ethanol molecule must suit water."
+  - type: section
+    id: modell
+    title:
+      de: "Modell: eine Gruppe tauschen"
+      en: "Model: swapping one group"
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Das siehst du:** ein Molekül als Strukturformel mit Name und Summenformel. **Das bedienst du:** Tausche am
+            rechten Kettenende zwischen „keine (Alkan)“ und „-OH (Alkohol)“ und ändere die Länge. Vergleiche, welche Atome dazukommen."
+          en:
+            "**What you see:** a molecule as a structural formula with name and molecular formula. **What you operate:** at
+            the right end of the chain, switch between “none (alkane)” and “-OH (alcohol)” and change the length. Compare which
+            atoms are added."
+      - type: vue-component
+        component: MolekuelBaukasten
+        props:
+          molekuele:
+            data: molekuele
+          start:
+            kette: 2
+            gruppe: keine
+            zweige: []
+          regler:
+            - kette
+            - gruppe
+          gruppen:
+            - keine
+            - oh
+          maxKette: 6
+          ansichten:
+            - struktur
+            - summenformel
+          mitName: true
+          leiter: keine
+          ebene: formel
+          texte:
+            kette:
+              de: Kette
+              en: Chain
+            kuerzer:
+              de: − kürzer
+              en: − shorter
+            laenger:
+              de: länger +
+              en: longer +
+            zweigDazu:
+              de: Zweig dazu
+              en: Add a branch
+            zweigWeg:
+              de: Zweig weg
+              en: Remove branch
+            zweigOrt:
+              de: an C{n}
+              en: at C{n}
+            gruppe:
+              de: Gruppe am Kettenende
+              en: Group at the chain end
+            gruppeKeine:
+              de: keine (Alkan)
+              en: none (alkane)
+            gruppeOh:
+              de: -OH (Alkohol)
+              en: -OH (alcohol)
+            gruppeCho:
+              de: -CHO (Aldehyd)
+              en: -CHO (aldehyde)
+            gruppeCooh:
+              de: -COOH (Säure)
+              en: -COOH (acid)
+            zurueck:
+              de: Zurücksetzen
+              en: Reset
+            marke:
+              de: Formel
+              en: Formula
+            markeFormel:
+              de: Formel
+              en: Formula
+            markeStoff:
+              de: Stoff
+              en: Substance
+            summenformel:
+              de: Summenformel
+              en: Molecular formula
+            leiterTitel:
+              de: Siedetemperatur
+              en: Boiling temperature
+            leiterAchse:
+              de: Anzahl der C-Atome
+              en: Number of C atoms
+            siedeEinheit:
+              de: °C
+              en: °C
+            wasserGut:
+              de: gut
+              en: well
+            wasserMaessig:
+              de: mäßig
+              en: moderately
+            wasserKaum:
+              de: kaum
+              en: hardly
+            status:
+              de: "{name}: {formel}"
+              en: "{name}: {formel}"
+        nojs:
+          de: "Baukasten: Ethan (C₂H₆) wird zu Ethanol (C₂H₆O), wenn am Kettenende ein H-Atom durch die Gruppe -OH ersetzt wird."
+          en:
+            "Building set: ethane (C₂H₆) becomes ethanol (C₂H₆O) when one H atom at the chain end is replaced by the group
+            -OH."
+  - type: section
+    id: merke
+    title:
+      de: Merke
+      en: Remember
+    blocks:
+      - type: definition
+        term:
+          de: Funktionelle Gruppe
+          en: Functional group
+        explanation:
+          de: Eine Atomgruppe, die die Eigenschaften eines Stoffes prägt.
+          en: A group of atoms that shapes the properties of a substance.
+      - type: definition
+        term:
+          de: Alkanol
+          en: Alkanol
+        explanation:
+          de: Ein Alkohol, dessen Molekül aus einer Alkan-Kette mit der Hydroxygruppe -OH besteht.
+          en: An alcohol whose molecule is an alkane chain with the hydroxy group -OH.
+      - type: text
+        text:
+          de:
+            "Der Name ist der Alkanname mit der Endung **-ol**: Ethan wird Ethanol. Ab drei C-Atomen sagt eine Zahl, an welchem
+            C-Atom die Gruppe sitzt: In **Propan-1-ol** ist es das C-Atom am Ende.
+
+
+            Die OH-Gruppe ist **kein Hydroxid-Ion**. Sie ist fest an ein C-Atom gebunden und löst sich in Wasser nicht ab. Deshalb
+            ist eine Ethanol-Lösung nicht alkalisch."
+          en:
+            "The name is the alkane name with the ending **-ol**: ethane becomes ethanol. From three C atoms on, a number
+            says which C atom carries the group: in **propan-1-ol** it is the C atom at the end.
+
+
+            The OH group is **not a hydroxide ion**. It is firmly bonded to a C atom and does not come off in water. So an ethanol
+            solution is not alkaline."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: alkanol-erkennen
+        text:
+          de: Welche Formeln gehören zu einem Alkanol?
+          en: Which formulas belong to an alkanol?
+        options:
+          - text:
+              de: NaOH
+              en: NaOH
+            correct: false
+            info:
+              de: Hier gibt es kein C-Atom. NaOH besteht aus Ionen.
+              en: There is no C atom. NaOH consists of ions.
+          - text:
+              de: CH₃CH₂CH₂CH₂OH
+              en: CH₃CH₂CH₂CH₂OH
+            correct: true
+            info:
+              de: Alkan-Kette mit -OH am Ende.
+              en: An alkane chain with -OH at the end.
+          - text:
+              de: CH₃CH₂CHO
+              en: CH₃CH₂CHO
+            correct: false
+            info:
+              de: "Hier sitzt am Ende eine andere Gruppe: CHO."
+              en: "Here a different group sits at the end: CHO."
+          - text:
+              de: CH₃(CH₂)₆OH
+              en: CH₃(CH₂)₆OH
+            correct: true
+            info:
+              de: Auch eine lange Kette mit -OH zählt.
+              en: A long chain with -OH counts too.
+          - text:
+              de: CH₃CH₂CH₃
+              en: CH₃CH₂CH₃
+            correct: false
+            info:
+              de: Ohne O-Atom ist es ein Alkan.
+              en: Without an O atom it is an alkane.
+        explanation:
+          de: Ein Alkanol ist eine Kette aus C-Atomen, an der eine OH-Gruppe hängt.
+          en: An alkanol is a chain of C atoms carrying an OH group.
+      - type: generated
+        id: alkanol-name
+        given:
+          a:
+            pick: 1
+            from:
+              data: alkanole
+        task:
+          text:
+            de: Wie heißt dieses Alkanol? $\text{CH}_3(\text{CH}_2)_{{{a.k}}}\text{OH}$
+            en: What is this alkanol called? $\text{CH}_3(\text{CH}_2)_{{{a.k}}}\text{OH}$
+        answer:
+          value: a.name
+          compare:
+            choice:
+              - de: Methanol
+                en: Methanol
+              - de: Ethanol
+                en: Ethanol
+              - de: Propan-1-ol
+                en: Propan-1-ol
+              - de: Butan-1-ol
+                en: Butan-1-ol
+              - de: Pentan-1-ol
+                en: Pentan-1-ol
+              - de: Hexan-1-ol
+                en: Hexan-1-ol
+              - de: Heptan-1-ol
+                en: Heptan-1-ol
+              - de: Octan-1-ol
+                en: Octan-1-ol
+              - de: Nonan-1-ol
+                en: Nonan-1-ol
+              - de: Decan-1-ol
+                en: Decan-1-ol
+        hint:
+          de: Zähle alle C-Atome, auch das in CH₃.
+          en: Count all C atoms, including the one in CH₃.
+      - type: generated
+        id: alkanol-reihe
+        given:
+          r:
+            pick: 1
+            from:
+              data: alkanolreihe
+        task:
+          text:
+            de:
+              Ein Molekül hat {{r.k}} CH₂-Gruppen mehr als ein {{r.start}}-Molekül und dieselbe Gruppe am Ende. Wie heißt
+              der Stoff?
+            en:
+              A molecule has {{r.k}} more CH₂ groups than a molecule of {{r.start}} and the same group at the end. What is
+              it called?
+        answer:
+          value: r.ziel
+          compare:
+            choice:
+              - de: Methanol
+                en: Methanol
+              - de: Ethanol
+                en: Ethanol
+              - de: Propan-1-ol
+                en: Propan-1-ol
+              - de: Butan-1-ol
+                en: Butan-1-ol
+              - de: Pentan-1-ol
+                en: Pentan-1-ol
+              - de: Hexan-1-ol
+                en: Hexan-1-ol
+              - de: Heptan-1-ol
+                en: Heptan-1-ol
+              - de: Octan-1-ol
+                en: Octan-1-ol
+              - de: Nonan-1-ol
+                en: Nonan-1-ol
+              - de: Decan-1-ol
+                en: Decan-1-ol
+        hint:
+          de: Jede CH₂-Gruppe bringt ein C-Atom mehr.
+          en: Each CH₂ group adds one C atom.
+      - type: single-choice
+        id: hydroxid-fehler
+        text:
+          de: "Kim sagt: „Ethanol hat OH, also ist es eine Base wie Natronlauge.“ Was stimmt?"
+          en: "Kim says: “Ethanol has OH, so it is a base like sodium hydroxide solution.” What is right?"
+        options:
+          - text:
+              de: Stimmt, beide geben Hydroxid-Ionen ab.
+              en: Right, both release hydroxide ions.
+            correct: false
+            info:
+              de: Beim Ethanol bleibt die Gruppe am C-Atom.
+              en: In ethanol the group stays on the C atom.
+          - text:
+              de: Die OH-Gruppe im Ethanol ist an ein C-Atom gebunden und kein Ion.
+              en: The OH group in ethanol is bonded to a C atom and is not an ion.
+            correct: true
+            info:
+              de: Deshalb entstehen keine Hydroxid-Ionen.
+              en: So no hydroxide ions form.
+          - text:
+              de: Ethanol ist eine Säure, weil es O enthält.
+              en: Ethanol is an acid because it contains O.
+            correct: false
+            info:
+              de: Ein O-Atom allein macht keinen Stoff zur Säure.
+              en: An O atom alone does not make a substance an acid.
+          - text:
+              de: Ethanol enthält gar keine OH-Gruppe.
+              en: Ethanol has no OH group at all.
+            correct: false
+            info:
+              de: "Schau im Baukasten: -OH ist da."
+              en: "Look at the building set: -OH is there."
+        explanation:
+          de: Gleiche Buchstaben heißen nicht gleiche Teilchen.
+          en: The same letters do not mean the same particles.
+      - type: text
+        text:
+          de: "Als Nächstes: Welche anderen Gruppen kann eine Kette tragen?"
+          en: "Next: which other groups can a chain carry?"

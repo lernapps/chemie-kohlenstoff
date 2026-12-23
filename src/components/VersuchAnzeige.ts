@@ -1,5 +1,6 @@
 // Kopie aus lernapps/chemie-stoffe (Commit 9bc18a6), Vorlage konzepte/komponenten/C-02 (Branch vorgaben).
-// Erweitert hier: eine zweite Flüssigkeitsschicht (inhalt.oben, inhalt.obenFarbe).
+// Erweitert hier: eine zweite Flüssigkeitsschicht (inhalt.oben, inhalt.obenFarbe), Tropfen auf
+// einer Glasplatte (inhalt.tropfen).
 // The types and the pure logic of VersuchAnzeige (C-02): what the step shows, what a screen reader reads of the devices
 // and the scale of the thermometer. A new device: a name in Geraet, its field in Stand, its texts in Texte, a line in
 // ablesungen and a layer in the .vue file.
@@ -26,6 +27,8 @@ export interface Inhalt {
   trueb?: boolean;
   /** The solid glows, e.g. burning steel wool. */
   glut?: boolean;
+  /** Drops on a glass plate (vessel "keins"), left and right: width from 0 (gone) to 1. */
+  tropfen?: number[];
 }
 
 export interface Stand {
@@ -73,6 +76,8 @@ export interface Texte {
   /** Names of the lower and upper layer, written beside them. */
   unten?: string;
   obenName?: string;
+  tropfenLinks?: string;
+  tropfenRechts?: string;
   /** With {t}. */
   thermometer?: string;
   brennerAn?: string;

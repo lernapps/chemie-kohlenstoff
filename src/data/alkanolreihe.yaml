@@ -1,0 +1,99 @@
+# Schritte in der homologen Reihe der Alkanole (unverzweigt, Gruppe am Ende).
+- k: 2
+  start:
+    de: Methanol
+    en: Methanol
+  ziel:
+    de: Propan-1-ol
+    en: Propan-1-ol
+- k: 4
+  start:
+    de: Methanol
+    en: Methanol
+  ziel:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
+- k: 7
+  start:
+    de: Methanol
+    en: Methanol
+  ziel:
+    de: Octan-1-ol
+    en: Octan-1-ol
+- k: 1
+  start:
+    de: Ethanol
+    en: Ethanol
+  ziel:
+    de: Propan-1-ol
+    en: Propan-1-ol
+- k: 3
+  start:
+    de: Ethanol
+    en: Ethanol
+  ziel:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
+- k: 5
+  start:
+    de: Ethanol
+    en: Ethanol
+  ziel:
+    de: Heptan-1-ol
+    en: Heptan-1-ol
+- k: 2
+  start:
+    de: Propan-1-ol
+    en: Propan-1-ol
+  ziel:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
+- k: 5
+  start:
+    de: Propan-1-ol
+    en: Propan-1-ol
+  ziel:
+    de: Octan-1-ol
+    en: Octan-1-ol
+- k: 1
+  start:
+    de: Butan-1-ol
+    en: Butan-1-ol
+  ziel:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
+- k: 4
+  start:
+    de: Butan-1-ol
+    en: Butan-1-ol
+  ziel:
+    de: Octan-1-ol
+    en: Octan-1-ol
+- k: 6
+  start:
+    de: Butan-1-ol
+    en: Butan-1-ol
+  ziel:
+    de: Decan-1-ol
+    en: Decan-1-ol
+- k: 3
+  start:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
+  ziel:
+    de: Octan-1-ol
+    en: Octan-1-ol
+- k: 6
+  start:
+    de: Propan-1-ol
+    en: Propan-1-ol
+  ziel:
+    de: Nonan-1-ol
+    en: Nonan-1-ol
+- k: 8
+  start:
+    de: Ethanol
+    en: Ethanol
+  ziel:
+    de: Decan-1-ol
+    en: Decan-1-ol

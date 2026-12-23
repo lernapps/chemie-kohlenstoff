@@ -122,6 +122,11 @@ Offene Stellen (Subagenten tragen ein):
 - Naive Löser aller `generated`: `test/naiv.ts`, geprüft von `test/generatoren.test.ts`.
 - GESTIS-Datenblätter nicht geöffnet (Schnittstelle antwortet 401, Seite nur mit JavaScript): Gefahrenangaben vom Fachprüfer im Browser abgleichen, sonst belegen mit anderer Quelle oder streichen.
 
+- Kapitel 2 (`gruppen`) gebaut (Wiederholung, alkohole, stoffklassen, loeslichkeit, vergleich, de und en); Versuche auf allen vier Seiten. Die Aufgabenzeile bleibt offen, weil `plan done` erst die Prüfaufgabe davor erreicht. Der Hinweis `prerequisites-in-order` ist weg (`lernapps check`: keine Funde).
+- C-02 erneut erweitert: `inhalt.tropfen` mit `texte.tropfenLinks`/`tropfenRechts` (Tropfen auf Glasplatte, `gefaess: keins`); im PR nennen, zurück an #418.
+- Gefahren Kapitel 2 aus geöffneten Sicherheitsdatenblättern: Ethanol (TU Braunschweig zl1108, 04.07.2017: H225, H319), Butan-1-ol (TU Braunschweig zl2114, 20.12.2016, alt: H226, H302, H315, H318, H335, H336), Octan-1-ol (chemos A0000757, 27.04.2023: H319, H412). Alkohole in Wasser etwa neutral, Dichten 0,81 und 0,83: de.wikipedia Alkohole, 1-Butanol, 1-Octanol. Wasserstoffbrücken-Paare der Säuren: en.wikipedia Carboxylic acid.
+- Ungeprüft in Kapitel 2 (nicht selbst durchgeführt): alle vier Versuche, besonders Zahl der Schichten bei Butan-1-ol und Verlauf der Tropfen; Essig auf Natron und „harmlos zu Hause“ ohne Sicherheitsdatenblatt (Beleg nur de.wikipedia Natriumhydrogencarbonat); „verdunstet schneller, was tiefer siedet“ als Faustregel.
+
 `eigenschaften-organischer-stoffe` schon in Kapitel 1 (`siedetemperatur`): Issue #423 verlangt dort „Eigenschaften aus der Kettenlänge erklären“ und die wachsende Leiter der Siedetemperaturen. Alkane brauchen dafür noch keine funktionelle Gruppe (laut Karte Voraussetzung, deshalb `ahead`); Kapitel 2 führt den Baustein weiter.
 
 ### Wie man zu den Bausteinen kommt (mit Fehlvorstellung für die Rückmeldung)

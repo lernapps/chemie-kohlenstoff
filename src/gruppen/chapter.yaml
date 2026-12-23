@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Funktionelle Gruppen
+  en: Functional groups
+pages:
+  - das-brauchst-du
+  - alkohole
+  - stoffklassen
+  - loeslichkeit
+  - vergleich
