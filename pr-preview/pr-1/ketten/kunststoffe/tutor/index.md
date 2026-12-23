@@ -41,9 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wie aus vielen kleinen Molekülen sehr lange Ketten werden.
 
-Im Labor untersuchst du Dinge aus dem Alltag. Heute ist es eine Plastiktüte. Ihr Material heißt Kunststoff. Hergestellt wird er aus einem Gas. Wie wird aus etwas, das man nicht sehen kann, eine feste Tüte?
+Eine Plastiktüte hattest du bestimmt schon in der Hand. Ihr Material heißt Kunststoff. Hergestellt wird er aus einem Gas. Wie wird aus etwas, das man nicht sehen kann, eine feste Tüte?
 
-**Danach kannst du** erklären, wie Kunststoff aus kleinen Molekülen entsteht. Du brauchst die Ketten aus den letzten Seiten.
+**Danach kannst du** erklären, wie Kunststoff aus kleinen Molekülen entsteht.
 
 ### Versuch: Kunststoff im heißen Wasser
 

@@ -41,9 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Gleiche Summenformel, anderer Stoff: Verzweigungen bauen und benennen.
 
-Im Labor untersuchst du Dinge aus dem Alltag. Heute sind es Feuerzeuge. Darin steckt das Gas Butan oder das Gas Isobutan. Beide sind Alkane. So heißen bestimmte Stoffe aus Kohlenstoff und Wasserstoff. Was hat es mit den zwei Namen auf sich?
+In einem Feuerzeug steckt oft das Gas Butan. Manchmal ist es stattdessen Isobutan. Beide sind Alkane. So heißen bestimmte Stoffe aus Kohlenstoff und Wasserstoff. Was hat es mit den zwei Namen auf sich?
 
-**Danach kannst du** verzweigte Alkane benennen und Isomere erkennen. Du baust auf den geraden Ketten der letzten Seite auf.
+**Danach kannst du** verzweigte Alkane erkennen und benennen.
 
 ### Versuch: Zwei Feuerzeuggase
 

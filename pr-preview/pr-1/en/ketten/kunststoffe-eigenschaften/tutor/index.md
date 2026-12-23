@@ -41,9 +41,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Tell thermoplastics, thermosets and elastomers apart by their chains.
 
-In the lab you examine everyday things. Today they are bottles, tyres and handles. They were thrown away. They contain plastics. These are substances made of very large molecules. Which of them can be melted down?
+Bottles, tyres and handles end up as waste sooner or later. They all contain plastics. These are substances made of very large molecules. Which of them can be melted down?
 
-**Afterwards you can** tell which plastic can be melted down. You also know what structure an object needs.
+**Afterwards you can** tell which plastic can be melted down. You also know how the molecules in an object must be built.
 
 ### Experiment: stretching a rubber band
 

@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wie Kettenlänge und Verzweigung die Siedetemperatur der Alkane bestimmen.
 
-Im Labor untersuchst du Dinge aus dem Alltag. Heute ist es eine Gasflasche. Im Winter liefert sie manchmal kein Gas. In ihr stecken Alkane. Das sind Stoffe aus Kohlenstoff und Wasserstoff. Woran liegt es, dass kein Gas kommt?
+Beim Camping kocht man oft mit Gas aus der Flasche. Dieses Gas besteht aus Alkanen. Das sind Stoffe aus Kohlenstoff und Wasserstoff. Im Winter kommt manchmal kein Gas heraus. Woran liegt das?
 
 **Danach kannst du** Siedetemperaturen von Alkanen vergleichen. Du erklärst sie mit dem Bau der Moleküle.
 

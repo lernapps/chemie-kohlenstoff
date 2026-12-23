@@ -41,9 +41,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Build alkanes, find their formulas and name the homologous series.
 
-Imagine you work in a chemistry lab. There you examine everyday things. Today they are natural gas, lighter gas and petrol. They contain substances made of carbon and hydrogen. How are their molecules built?
+Imagine you examine everyday things in a chemistry lab. Today they are natural gas, lighter gas and petrol. They contain alkanes. These are substances made of carbon and hydrogen. How are their molecules built?
 
-**Afterwards you can** build and name such molecules. You can also give their formulas. C stands for carbon, H for hydrogen. All you need: a C atom has four bonds, an H atom has one.
+**Afterwards you can** build and name such molecules and give their formulas. C stands for carbon, H for hydrogen. A C atom has four bonds, an H atom has one.
 
 ### Experiment: oil and water
 

@@ -41,9 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Alkane im Baukasten bauen, ihre Formeln finden und die homologe Reihe benennen.
 
-Stell dir vor, du arbeitest in einem Chemielabor. Dort untersuchst du Dinge aus dem Alltag. Heute sind es Erdgas, Feuerzeuggas und Benzin. Darin stecken Stoffe aus Kohlenstoff und Wasserstoff. Wie sind ihre Moleküle gebaut?
+Stell dir vor, du untersuchst im Chemielabor Dinge aus dem Alltag. Heute sind es Erdgas, Feuerzeuggas und Benzin. Darin stecken Alkane. Das sind Stoffe aus Kohlenstoff und Wasserstoff. Wie sind ihre Moleküle gebaut?
 
-**Danach kannst du** solche Moleküle bauen und benennen. Du kannst auch ihre Formeln angeben. C steht für Kohlenstoff, H für Wasserstoff. Du brauchst nur: Ein C-Atom hat vier Bindungen, ein H-Atom eine.
+**Danach kannst du** solche Moleküle bauen, benennen und ihre Formeln angeben. C steht für Kohlenstoff, H für Wasserstoff. Ein C-Atom hat vier Bindungen, ein H-Atom eine.
 
 ### Versuch: Öl und Wasser
 

@@ -41,9 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Siedetemperaturen mit den Anziehungen zwischen den Molekülen erklären.
 
-Im Labor untersuchst du Dinge aus dem Alltag. Heute vergleichst du Erdgas, Alkohol und die Säure im Essig. Erdgas ist ein Gas. Die anderen zwei sind Flüssigkeiten. Dabei haben alle drei nur kurze Ketten aus Kohlenstoff. Woher kommt der Unterschied?
+Am Gasherd strömt Erdgas als Gas aus der Düse. Alkohol und Essigsäure sind dagegen Flüssigkeiten. Dabei haben alle drei nur kurze Ketten aus Kohlenstoff. Woher kommt der Unterschied?
 
-**Danach kannst du** das mit den Anziehungen zwischen den Molekülen erklären. Du kennst schon Alkane, Alkanole und Alkansäuren.
+**Danach kannst du** das mit den Anziehungen zwischen den Molekülen erklären.
 
 ### Versuch: Zwei Tropfen
 

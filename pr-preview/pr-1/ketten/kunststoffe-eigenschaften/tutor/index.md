@@ -41,9 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Thermoplast, Duroplast und Elastomer am Bau der Ketten erkennen.
 
-Im Labor untersuchst du Dinge aus dem Alltag. Heute sind es Flaschen, Reifen und Griffe. Sie wurden weggeworfen. In ihnen stecken Kunststoffe. Das sind Stoffe aus sehr großen Molekülen. Was davon kann man einschmelzen?
+Flaschen, Reifen und Griffe landen irgendwann im Müll. In allen stecken Kunststoffe. Das sind Stoffe aus sehr großen Molekülen. Was davon kann man einschmelzen?
 
-**Danach kannst du** sagen, welcher Kunststoff sich einschmelzen lässt. Du weißt auch, welchen Bau ein Gegenstand braucht.
+**Danach kannst du** sagen, welcher Kunststoff sich einschmelzen lässt. Du weißt auch, wie die Moleküle in einem Gegenstand gebaut sein müssen.
 
 ### Versuch: Ein Gummi dehnen
 

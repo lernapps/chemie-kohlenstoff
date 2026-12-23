@@ -41,9 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Alkanole an der OH-Gruppe erkennen und benennen.
 
-Im Labor untersuchst du Dinge aus dem Alltag. Heute stehen dort Spiritus und Lampenöl. Beide sehen wie klare Flüssigkeiten aus. Trotzdem sind es ganz verschiedene Stoffe. Worin unterscheiden sie sich?
+Spiritus und Lampenöl kann man leicht verwechseln. Beide sind klare Flüssigkeiten. Trotzdem sind es ganz verschiedene Stoffe. Worin unterscheiden sie sich?
 
-**Danach kannst du** Alkohole an ihrer Gruppe erkennen und benennen. Aus dem Kapitel davor brauchst du die Alkane und ihre Namen. Alkane sind Stoffe aus Kohlenstoff und Wasserstoff.
+**Danach kannst du** Alkohole erkennen und benennen. Aus dem Kapitel davor brauchst du die Alkane und ihre Namen. Alkane sind Stoffe aus Kohlenstoff und Wasserstoff.
 
 ### Versuch: Zwei Flüssigkeiten in Wasser
 

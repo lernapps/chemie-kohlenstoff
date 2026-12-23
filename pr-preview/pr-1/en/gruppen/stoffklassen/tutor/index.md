@@ -41,9 +41,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Tell alkanols, alkanals and alkanoic acids apart by their group.
 
-In the lab you examine everyday things. Today it is vinegar from the kitchen. It contains acetic acid. Related substances are grouped into classes. Which class does acetic acid belong to?
+Almost every kitchen has vinegar. It contains acetic acid. Related substances are grouped into classes. Which class does acetic acid belong to?
 
-**Afterwards you can** read the class of a substance from its formula. You can also name the substance. You already know alkanes and alkanols.
+**Afterwards you can** read the class of a substance from its formula. You can also name the substance.
 
 ### Experiment: vinegar on baking soda
 

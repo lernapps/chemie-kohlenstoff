@@ -41,9 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Alkanole, Alkanale und Alkansäuren an ihrer Gruppe unterscheiden.
 
-Im Labor untersuchst du Dinge aus dem Alltag. Heute ist es Essig aus der Küche. Er enthält Essigsäure. Verwandte Stoffe fasst man zu Stoffklassen zusammen. Zu welcher Stoffklasse gehört Essigsäure?
+Essig steht in fast jeder Küche. Er enthält Essigsäure. Verwandte Stoffe fasst man zu Stoffklassen zusammen. Zu welcher Stoffklasse gehört Essigsäure?
 
-**Danach kannst du** an einer Formel die Stoffklasse eines Stoffs ablesen. Du kannst den Stoff auch benennen. Du kennst schon Alkane und Alkanole.
+**Danach kannst du** an einer Formel die Stoffklasse eines Stoffs ablesen. Du kannst den Stoff auch benennen.
 
 ### Versuch: Essig auf Natron
 

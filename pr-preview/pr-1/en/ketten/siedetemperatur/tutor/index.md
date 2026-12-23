@@ -41,7 +41,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 How chain length and branching set the boiling temperature of alkanes.
 
-In the lab you examine everyday things. Today it is a gas cylinder. In winter it sometimes gives no gas. It holds alkanes. These are substances made of carbon and hydrogen. Why does no gas come out?
+When camping, people often cook with gas from a cylinder. This gas consists of alkanes. These are substances made of carbon and hydrogen. In winter, sometimes no gas comes out. Why is that?
 
 **Afterwards you can** compare boiling temperatures of alkanes. You explain them by the structure of the molecules.
 
