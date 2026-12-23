@@ -225,3 +225,64 @@ Vorschlag: ein Satz beim Versuch: „Beobachtung ist, was du siehst, hörst oder
 - Breite 1280 px, Tastaturbedienung, Vorlesen und die Fassung ohne JavaScript.
 - Bilder nur an vier Stellen angesehen (Versuch `alkane`, `siedetemperatur`, `kunststoffe`, Formel `geknickte-kette`);
   das Bild „drei Netze“ und das Polymer-Bild kenne ich nur aus Text und Übung.
+
+## Nachprüfung
+
+Stand `77e05b5`. Geprüft nur die behobenen Stellen: Muss 1 bis 10 und Kann 12 bis 15, 17, 19 bis 22. Eigener
+Dev-Server, Chromium 360 px. Deutsch: alle neun Lernseiten neu gelesen, Vermutung und Versuch auf `alkane`
+durchgeklickt, alle zehn Ordnungs- und Zuordnungsaufgaben und 13 neu geschriebene Auswahlaufgaben falsch beantwortet.
+Englisch: alle neun Seiten an den geänderten Stellen gelesen, sechs Ordnungs- und Zuordnungsaufgaben und vier
+Auswahlaufgaben falsch beantwortet. Alle Rückmeldungen der geänderten Übungen zusätzlich in den Quelldateien gelesen.
+
+### Noch offene Muss-Punkte
+
+Keine. Alle zehn sind behoben.
+
+### Ergebnis je Fund
+
+| Fund | Ergebnis | Beleg |
+|---|---|---|
+| 1 `loeslich-ordnen` | behoben | drei Stoffe, je einer aus „gut“, „mäßig“, „kaum“ (z. B. Ethanol, Pentan-1-ol, Butan); an der Leiter entscheidbar; jede falsche Folge hat einen eigenen Satz |
+| 2 `mischbar-neu` | behoben | Modell: „Auch die Gruppe -COOH bildet solche Brücken.“ Merke: „Auch kurze Säuren mit -COOH lösen sich gut.“ |
+| 3 verratene Ergebnisse | behoben | alle fünf Stellen nennen nur noch Fehler und Weg, z. B. `winterflasche`: „Schüttle die Kartusche in Gedanken: Was hörst du?“ |
+| 4 allgemeine Rückmeldung | behoben | alle neun Übungen zeigen jetzt einen Hinweis zum Fehler, de und en; `monomere-zaehlen` erkennt „durch zu große Zahl geteilt“ |
+| 5 triviale Übungen | behoben | `reihenfolge-neu` ordnet vier Kurzformeln mit Zweigen; `atome-zaehlen` ist gestrichen |
+| 6 Sprung auf `verzweigungen` | behoben | Reihenfolge `isomer-gerade`, `isomere-hexan`, `zweig-name`, `nummer-falsch`; Beispiel 2-Methylhexan im Merke; `fehler-formel` steht hinter `h-atome` |
+| 7 Seiten ohne Anstieg | behoben | `alkohole` endet mit `alkanol-formel` und `stellung-name`; `kunststoffe` mit `welches-monomer`; `stoffklassen` mit `gruppen-name`; Kapitel 1 mit `kapitel-neues-alkan` |
+| 8 Abschreibaufgaben | behoben | alle vier fragen an einem neuen Fall (Gemisch Pentan und Decan, Pfannengriff, Molekül mit zwei Gruppen, Toms Satz zur O–H-Bindung) |
+| 9 Vorhersage | behoben | jede der neun Seiten fragt „Vermute zuerst“ mit drei Möglichkeiten; nach der Wahl: „Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.“ |
+| 10 Beobachtung | behoben | beim ersten Versuch: „Beobachtung ist, was du siehst, hörst oder riechst. Die Deutung erklärt es.“ |
+| 12 Löslichkeit begründen | behoben | neue Übung `lang-kette-grund` mit der Fehlvorstellung „OH-Gruppe wird schwächer“ |
+| 13 Englisch „well“ | behoben | „good“, „moderate“, „poor“ in Leiter und Text |
+| 14 Minuszeichen, „Es hat“ | behoben | „Es sind 20 °C“; Werte in `kalt.yaml` mit U+2212 |
+| 15 „Base wie Natronlauge“ | behoben | „Also ist seine Lösung alkalisch wie Natronlauge.“ |
+| 17 unerklärte Wörter | behoben | Dichte, Doppelbindung und „vernetzt“ sind je in einem Satz erklärt; „Analyse“ heißt jetzt „Untersuchung im Labor“ |
+| 19 `kapitel-unbekannt` | behoben | Ablenker Butan-1-ol und Propansäure: jetzt braucht man zwei Befunde |
+| 20 `einschmelzen` | behoben | Option „ein alter Lichtschalter, der auch bei Hitze seine Form behielt“ verlangt einen Schluss |
+| 21 CHO vor der Einführung | behoben | Option ist jetzt CH₃CH₂CH₂Cl |
+| 22 Hinweis `siede-vergleich` | behoben | „Bei ähnlicher Kettenlänge entscheidet die Gruppe, bei gleicher Gruppe die Länge.“ |
+
+### Verraten die neuen Texte etwas?
+
+Nein. Keine der neu geschriebenen Rückmeldungen nennt das Ergebnis, auch nicht die Sätze nach der Vermutung. Der
+knappste Fall ist `alkanol-formel`, Option C₉H₁₉O: „Die Gruppe -OH bringt selbst ein H-Atom mit.“ Das nennt den
+Fehler, die Formel muss man noch selbst bilden.
+
+### Neu aufgefallen, kann später
+
+- `loeslich-ordnen`: Das Alkan steht in jeder Lösung an letzter Stelle. Nach zwei Aufgaben kennt man das Muster.
+  Vorschlag: einige Reihen mit einem langen Alkohol statt des Alkans („kaum, obwohl OH“).
+- Vermutung auf `loeslichkeit`: „Manche, je nach Kette und Menge“ fällt als einzige abwägende Möglichkeit auf.
+- Die Vermutung lässt sich überspringen: „Nächster Schritt“ geht auch ohne Wahl. Am Ende zeigt die Seite die eigene
+  Vermutung nicht noch einmal neben dem Ergebnis.
+- `duroplast-grund`: Die richtige Möglichkeit ist die einzige mit Doppelpunkt und Folgerung.
+- `mischbar-neu`: Wer nur Methanol wählt, liest weiter den allgemeinen Satz der Laufzeit. Die Erklärung steht jetzt
+  aber auf der Seite.
+
+### In der Nachprüfung nicht geprüft
+
+- Selbsteinschätzung und Tutor-Seiten, auch nicht mit der umgebauten `reihenfolge-neu`.
+- Der Umbruch der Kurzformeln in `reihenfolge-neu` bei 360 px (nur Text gelesen, kein Bild angesehen).
+- Englische Rückmeldungen nur an zehn Übungen, die übrigen nicht.
+- `npm test`, `lernapps check`, Stoffwerte, Breite 1280 px.
+- Die nicht behobenen Funde 11, 16, 18, 23, 24: Gründe in `.vibe/pr-beschreibung.md` gelesen, nicht bewertet.
