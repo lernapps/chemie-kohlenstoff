@@ -5,7 +5,7 @@
 // ablesungen and a layer in the .vue file.
 import type { Zeichen } from "./VersuchZeichen.ts";
 
-export type Gefaess = "becherglas" | "reagenzglas" | "erlenmeyerkolben";
+export type Gefaess = "becherglas" | "reagenzglas" | "erlenmeyerkolben" | "keins";
 export type Geraet = "brenner" | "thermometer" | "leitfaehigkeit" | "glimmspan" | "kalkwasser" | "knallgas" | "waage";
 export type Sicherheit = Zeichen | "abzug";
 export type Farbe = "farblos" | "wasser" | "blau" | "gelb" | "rot" | "violett" | "gruen";
@@ -66,7 +66,13 @@ export interface Texte {
     ghs03?: string;
     ghs05?: string;
     ghs07?: string;
+    ghs04?: string;
+    ghs08?: string;
+    ghs09?: string;
   };
+  /** Names of the lower and upper layer, written beside them. */
+  unten?: string;
+  obenName?: string;
   /** With {t}. */
   thermometer?: string;
   brennerAn?: string;

@@ -32,3 +32,7 @@ kein Querscrollen der Seite, keine Konsolenfehler außer favicon-404.
 12. Das brauchst du: Linktexte sind IDs („chemie/lewis-formeln“); „Kannst du das schon?“ und „Kannst du das?“ doppelt;
     Wasserstoffbrücken werden weder gefragt noch auf der Alkanseite gebraucht.
 13. Desktop: Strukturformel-Bild der Namensfrage sehr groß (570×542), Frage und Optionen passen nicht auf einen Schirm.
+
+## Bearbeitung (nach der Prüfung)
+
+1 neuer Fall (Speiseöl/Essig), Sätze stehen nicht auf der Seite. 2 Zuordnung durch `name-kette` und `reihe` ersetzt, Sam-Aufgabe mit C16 und glaubhaften Ablenkern. 3 `name-kette`, `reihe`. 4 Erklärung erscheint erst nach dem letzten Schritt (`deutung`). 5 Stopfen, Schichtnamen, Trübungspunkte verteilt. 6 Marken erklärt, zweite „Formel“-Marke weg. 7 Frage gestrichen, „Alkan“ vor dem Baukasten, Steckplätze-Bild ersetzt. 8 Positionen wechseln. 9 begründet: die Meldung bei unerwartetem Wert kommt von der Laufzeit; `hint` und Lösungsschritte stehen bereit, weitere `mistakes` wären erfunden. 10 entfällt mit der Zuordnung. 11 Mehrzahl. 12 `recapTitles`, Doppelung weg, Wasserstoffbrücken nicht mehr abgefragt. 13 SVG mit fester Größe.

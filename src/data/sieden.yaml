@@ -1,0 +1,51 @@
+# Siedetemperaturen in Grad Celsius, gleiche Werte wie molekuele.yaml (Quelle NIST, dort je Datensatz).
+- name:
+    de: Methan
+    en: Methane
+  n: 1
+  siede: -162
+- name:
+    de: Ethan
+    en: Ethane
+  n: 2
+  siede: -89
+- name:
+    de: Propan
+    en: Propane
+  n: 3
+  siede: -42
+- name:
+    de: Butan
+    en: Butane
+  n: 4
+  siede: -1
+- name:
+    de: Pentan
+    en: Pentane
+  n: 5
+  siede: 36
+- name:
+    de: Hexan
+    en: Hexane
+  n: 6
+  siede: 69
+- name:
+    de: Heptan
+    en: Heptane
+  n: 7
+  siede: 98
+- name:
+    de: Octan
+    en: Octane
+  n: 8
+  siede: 126
+- name:
+    de: Nonan
+    en: Nonane
+  n: 9
+  siede: 151
+- name:
+    de: Decan
+    en: Decane
+  n: 10
+  siede: 174

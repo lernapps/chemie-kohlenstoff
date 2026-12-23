@@ -1,0 +1,53 @@
+# Halbstrukturformeln verzweigter Alkane; Klammern = Seitenkette.
+- formel: CH₃–CH(CH₃)–CH₃
+  name:
+    de: 2-Methylpropan
+    en: 2-Methylpropane
+- formel: CH₃–CH(CH₃)–CH₂–CH₃
+  name:
+    de: 2-Methylbutan
+    en: 2-Methylbutane
+- formel: CH₃–CH₂–CH(CH₃)–CH₃
+  name:
+    de: 2-Methylbutan
+    en: 2-Methylbutane
+- formel: CH₃–CH(CH₂–CH₃)–CH₃
+  name:
+    de: 2-Methylbutan
+    en: 2-Methylbutane
+- formel: CH₃–C(CH₃)₂–CH₃
+  name:
+    de: 2,2-Dimethylpropan
+    en: 2,2-Dimethylpropane
+- formel: CH₃–CH₂–CH(CH₃)–CH₂–CH₃
+  name:
+    de: 3-Methylpentan
+    en: 3-Methylpentane
+- formel: CH₃–CH₂–CH(CH₂–CH₃)–CH₃
+  name:
+    de: 3-Methylpentan
+    en: 3-Methylpentane
+- formel: CH₃–CH₂–CH₂–CH(CH₃)–CH₃
+  name:
+    de: 2-Methylpentan
+    en: 2-Methylpentane
+- formel: CH₃–CH(CH₃)–CH(CH₃)–CH₃
+  name:
+    de: 2,3-Dimethylbutan
+    en: 2,3-Dimethylbutane
+- formel: CH₃–CH₂–C(CH₃)₂–CH₃
+  name:
+    de: 2,2-Dimethylbutan
+    en: 2,2-Dimethylbutane
+- formel: CH₃–CH(CH₃)–CH₂–CH(CH₃)–CH₃
+  name:
+    de: 2,4-Dimethylpentan
+    en: 2,4-Dimethylpentane
+- formel: CH₃–CH₂–CH(CH₃)–CH₂–CH₂–CH₃
+  name:
+    de: 3-Methylhexan
+    en: 3-Methylhexane
+- formel: CH₃–CH₂–C(CH₃)₂–CH₂–CH₃
+  name:
+    de: 3,3-Dimethylpentan
+    en: 3,3-Dimethylpentane

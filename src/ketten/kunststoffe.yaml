@@ -1,0 +1,374 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Von der Kette zum Kunststoff
+  en: From chain to plastic
+description:
+  de: Wie aus vielen kleinen Molekülen sehr lange Ketten werden.
+  en: How many small molecules become very long chains.
+competencies:
+  - kunststoffe
+blocks:
+  - type: text
+    text:
+      de:
+        Aus einem Gas wird eine Tüte. **Danach kannst du** erklären, wie ein Kunststoff aus kleinen Molekülen entsteht.
+        Du brauchst die Ketten aus den letzten Seiten.
+      en: A gas turns into a bag. **Afterwards you can** explain how a plastic forms from small molecules. You need
+        the chains from the last pages.
+  - type: section
+    id: versuch
+    title:
+      de: "Versuch: Kunststoff im heißen Wasser"
+      en: "Experiment: plastic in hot water"
+    blocks:
+      - type: text
+        text:
+          de: "Nur zeigen lassen: Heißes Wasser verbrüht. Die weiche Masse erst anfassen, wenn die Lehrkraft es erlaubt."
+          en: "Demonstration only: hot water scalds. Do not touch the soft mass until your teacher allows it."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete:
+            - thermometer
+          sicherheit:
+            - schutzbrille
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+            thermometer:
+              de: "Thermometer: {t} °C"
+              en: "Thermometer: {t} °C"
+          schritte:
+            - satz:
+                de: Weiße Kügelchen aus dem Kunststoff Polycaprolacton und ein hartes Teil aus einem anderen Kunststoff
+                  liegen in kaltem Wasser. Alles ist hart.
+                en: White pellets of the plastic polycaprolactone and a hard part of another plastic lie in cold water.
+                  Everything is hard.
+              inhalt:
+                fluessig: 0.6
+                farbe: wasser
+                feststoff: weiss
+              stand:
+                thermometer: 20
+            - satz:
+                de: Das Wasser wird auf 70 °C erhitzt. Die Kügelchen werden weich und kleben zusammen. Das andere Teil
+                  bleibt hart.
+                en: The water is heated to 70 °C. The pellets turn soft and stick together. The other part stays hard.
+              inhalt:
+                fluessig: 0.6
+                farbe: wasser
+                feststoff: weiss
+              stand:
+                thermometer: 70
+            - satz:
+                de:
+                  Mit einer Zange kommt die weiche Masse heraus und wird in eine neue Form gedrückt. Beim Abkühlen wird
+                  sie wieder hart.
+                en: The soft mass is taken out with tongs and pressed into a new shape. It turns hard again as it cools.
+              inhalt:
+                fluessig: 0.6
+                farbe: wasser
+              stand:
+                thermometer: 70
+          deutung:
+            de: "So erklärst du es: In den Kügelchen liegen sehr lange Moleküle nebeneinander. Warm bewegen sie sich
+              stärker und gleiten aneinander vorbei. Die Ketten selbst bleiben ganz."
+            en: "How you explain it: the pellets contain very long molecules side by side. When warm they move more
+              and slide past each other. The chains themselves stay whole."
+        nojs:
+          de: "Bild: In 70 °C heißem Wasser wird Polycaprolacton weich und lässt sich neu formen, beim Abkühlen wird
+            es hart. Ein anderes Kunststoffteil bleibt hart. So erklärst du es: Die langen Moleküle können beim Erwärmen
+            aneinander vorbeigleiten."
+          en:
+            "Picture: in water at 70 °C polycaprolactone turns soft and can be reshaped, it hardens on cooling. Another
+            plastic part stays hard. How you explain it: on heating the long molecules can slide past each other."
+  - type: section
+    id: modell
+    title:
+      de: "Modell: Kette aus Gliedern"
+      en: "Model: a chain of links"
+    blocks:
+      - type: text
+        text:
+          de:
+            "Wie viele Büroklammern zu einer langen Kette werden, so werden viele kleine Moleküle zu einem sehr großen.
+            Anders als Klammern verbinden sie sich durch echte Bindungen.
+
+
+            Ein Beispiel: **Ethen** C₂H₄ hat eine Doppelbindung zwischen den zwei C-Atomen. Ein Elektronenpaar davon
+            löst sich und bindet das nächste Molekül."
+          en: "Just as many paper clips make a long chain, many small molecules make a very big one. Unlike clips they
+            join by real bonds.
+
+
+            An example: **ethene** C₂H₄ has a double bond between its two C atoms. One electron pair of it opens and
+            bonds the next molecule."
+      - type: figure
+        image:
+          de: images/polyethen-de.svg
+          en: images/polyethen-en.svg
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+        alt:
+          de:
+            Oben drei Moleküle CH₂=CH₂ mit Doppelbindung, darunter eine lange Kette aus sechs CH₂-Gruppen mit Einfachbindungen,
+            an beiden Enden geht sie weiter.
+          en:
+            Above, three molecules CH₂=CH₂ with a double bond; below, a long chain of six CH₂ groups with single bonds,
+            continuing at both ends.
+        caption:
+          de: "**Teilchen:** Aus den Doppelbindungen werden Bindungen zum Nachbarn."
+          en: "**Particles:** the double bonds turn into bonds to the neighbours."
+  - type: section
+    id: merke
+    title:
+      de: Merke
+      en: Remember
+    blocks:
+      - type: definition
+        term:
+          de: Monomer
+          en: Monomer
+        explanation:
+          de: Ein kleines Molekül, von dem sich sehr viele zu einer Kette verbinden.
+          en: A small molecule of which very many join into a chain.
+      - type: definition
+        term:
+          de: Makromolekül
+          en: Macromolecule
+        explanation:
+          de: Ein sehr großes Molekül aus tausenden Atomen. Ein Stoff aus solchen Molekülen, die sich wiederholende
+            Glieder haben, heißt **Polymer**.
+          en: A very large molecule of thousands of atoms. A substance made of such molecules with repeating units is
+            called a **polymer**.
+      - type: text
+        text:
+          de: Bei der **Polymerisation** verbinden sich Monomere zum Makromolekül. Aus Ethen wird Polyethen (Folien,
+            Rohre), aus Propen wird Polypropen (Verpackungen). Alle Atome der Monomere sind danach im Polymer.
+          en: In **polymerisation** monomers join into a macromolecule. Ethene gives polyethene (films, pipes), propene
+            gives polypropene (packaging). All atoms of the monomers are in the polymer afterwards.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: atome-zaehlen
+        given:
+          a:
+            pick: 1
+            from:
+              data: monomere
+          n:
+            int:
+              - 300
+              - 3000
+            step: 100
+        task:
+          text:
+            de:
+              "{{n}} Moleküle {{a.monomer}} verbinden sich zu einem Makromolekül {{a.kunststoff}}. Wie viele {{a.atom}}-Atome
+              enthält es? (Die Kettenenden zählst du nicht extra.)"
+            en: "{{n}} molecules of {{a.monomer}} join into one macromolecule of {{a.kunststoff}}. How many {{a.atom}}
+              atoms does it contain? (Ignore the chain ends.)"
+        answer:
+          value: n * a.pro
+          compare:
+            number:
+              format: integer
+        mistakes:
+          - value: n
+            message:
+              de: Das ist die Zahl der Moleküle. Jedes bringt mehrere Atome mit.
+              en: That is the number of molecules. Each brings several atoms.
+          - value: n + a.pro
+            message:
+              de: "Addiert statt vervielfacht: Jedes Monomer bringt seine Atome mit."
+              en: "Added instead of multiplied: every monomer brings its atoms."
+        hint:
+          de: Wie viele Atome dieser Sorte hat ein Monomer?
+          en: How many atoms of this kind does one monomer have?
+      - type: generated
+        id: monomere-zaehlen
+        given:
+          a:
+            pick: 1
+            from:
+              data: monomere
+          N:
+            int:
+              - 1200
+              - 9000
+            step: 24
+        where:
+          - a.atom == "C"
+        task:
+          text:
+            de: In einem Makromolekül {{a.kunststoff}} stecken {{N}} C-Atome. Aus wie vielen Molekülen {{a.monomer}}
+              ist es entstanden?
+            en: One macromolecule of {{a.kunststoff}} contains {{N}} C atoms. From how many molecules of {{a.monomer}}
+              did it form?
+        answer:
+          value: N / a.pro
+          compare:
+            number:
+              format: integer
+        mistakes:
+          - value: N
+            message:
+              de: Jedes Monomer bringt mehr als ein C-Atom mit.
+              en: Each monomer brings more than one C atom.
+          - value: N * a.pro
+            message:
+              de: Rückwärts heißt teilen, nicht malnehmen.
+              en: Going backwards means dividing, not multiplying.
+        hint:
+          de: Wie viele C-Atome bringt ein Monomer mit?
+          en: How many C atoms does one monomer bring?
+      - type: single-choice
+        id: welches-monomer
+        text:
+          de: Aus welchem Monomer ist dieses Makromolekül entstanden?
+          en: Which monomer did this macromolecule form from?
+        material:
+          - type: figure
+            image:
+              de: images/polymer-zweig-de.svg
+              en: images/polymer-zweig-en.svg
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC0-1.0
+            alt:
+              de: "Ein Kettenstück: abwechselnd CH₂ und CH, an jedem CH hängt eine CH₃-Gruppe."
+              en: "A piece of chain: CH₂ and CH alternate, each CH carries a CH₃ group."
+            caption:
+              de: "**Teilchen:** ein Ausschnitt einer sehr langen Kette."
+              en: "**Particles:** a section of a very long chain."
+        options:
+          - text:
+              de: Ethen, C₂H₄
+              en: Ethene, C₂H₄
+            correct: false
+            info:
+              de: Aus Ethen entsteht eine Kette ohne Seitengruppen.
+              en: Ethene gives a chain without side groups.
+          - text:
+              de: Butan, C₄H₁₀
+              en: Butane, C₄H₁₀
+            correct: false
+            info:
+              de: Butan hat keine Doppelbindung, die sich öffnen könnte.
+              en: Butane has no double bond that could open.
+          - text:
+              de: Propen, C₃H₆
+              en: Propene, C₃H₆
+            correct: true
+            info:
+              de: Je zwei C der Kette und ein CH₃ bilden ein Glied.
+              en: Two chain C and one CH₃ form one unit.
+          - text:
+              de: Methan, CH₄
+              en: Methane, CH₄
+            correct: false
+            info:
+              de: Methan hat keine Doppelbindung und nur ein C-Atom.
+              en: Methane has no double bond and only one C atom.
+        explanation:
+          de: "Das Glied wiederholt sich: zwei C in der Kette, eines davon mit CH₃."
+          en: "The unit repeats: two C in the chain, one of them with CH₃."
+      - type: matching
+        id: begriffe
+        text:
+          de: Was ist was beim Herstellen von Folie?
+          en: What is what when film is made?
+        pairs:
+          - left:
+              de: Ethen im Gastank
+              en: ethene in the gas tank
+            right:
+              de: Monomer
+              en: monomer
+          - left:
+              de: das Material der Folie
+              en: the material of the film
+            right:
+              de: Polymer
+              en: polymer
+          - left:
+              de: eine einzelne lange Kette
+              en: one single long chain
+            right:
+              de: Makromolekül
+              en: macromolecule
+          - left:
+              de: das Verbinden der kleinen Moleküle
+              en: the joining of the small molecules
+            right:
+              de: Polymerisation
+              en: polymerisation
+        explanation:
+          de: Monomer und Makromolekül sind Teilchen, das Polymer ist der Stoff.
+          en: Monomer and macromolecule are particles, the polymer is the substance.
+      - type: single-choice
+        id: weich-werden
+        text:
+          de: Was passiert mit den Teilchen, wenn Polyethen beim Erwärmen weich wird?
+          en: What happens to the particles when polyethene softens on heating?
+        options:
+          - text:
+              de: Die langen Ketten zerreißen in Monomere.
+              en: The long chains tear into monomers.
+            correct: false
+            info:
+              de: Dann entstünde wieder Ethen. Beim Abkühlen ist es aber noch Polyethen.
+              en: Then ethene would form again. After cooling it is still polyethene.
+          - text:
+              de: Die Ketten gleiten leichter aneinander vorbei.
+              en: The chains slide past each other more easily.
+            correct: true
+            info:
+              de: Die Anziehung zwischen den Ketten hält dann weniger fest.
+              en: The attraction between the chains then holds less firmly.
+          - text:
+              de: Jedes Atom in der Kette wird weicher.
+              en: Every atom in the chain gets softer.
+            correct: false
+            info:
+              de: „Weich“ ist eine Eigenschaft des Stoffs, nicht der Atome.
+              en: “Soft” is a property of the substance, not of atoms.
+          - text:
+              de: Zwischen die Ketten tritt Luft.
+              en: Air gets in between the chains.
+            correct: false
+            info:
+              de: Weich wird es durch die Bewegung der Ketten, nicht durch Luft.
+              en: It softens because the chains move, not because of air.
+        explanation:
+          de: Nur die schwache Anziehung zwischen den Ketten wird überwunden.
+          en: Only the weak attraction between the chains is overcome.
+      - type: text
+        text:
+          de: "Als Nächstes: Warum bleibt manches Plastik beim Erhitzen hart?"
+          en: "Next: why does some plastic stay hard when heated?"

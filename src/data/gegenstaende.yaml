@@ -1,0 +1,49 @@
+# Anforderung an einen Gegenstand und der passende Bau der Moleküle.
+- satz:
+    de: Ein Pfannengriff darf beim Braten nicht weich werden.
+    en: A pan handle must not turn soft while frying.
+  art:
+    de: engmaschig vernetzt (Duroplast)
+    en: closely cross-linked (thermoset)
+- satz:
+    de: Ein Lichtschalter soll auch bei Hitze seine Form behalten.
+    en: A light switch has to keep its shape when hot.
+  art:
+    de: engmaschig vernetzt (Duroplast)
+    en: closely cross-linked (thermoset)
+- satz:
+    de: Ein Dichtungsring wird zusammengedrückt und muss zurückfedern.
+    en: A sealing ring is squeezed and has to spring back.
+  art:
+    de: weitmaschig vernetzt (Elastomer)
+    en: loosely cross-linked (elastomer)
+- satz:
+    de: Ein Haargummi wird lang gezogen und zieht sich wieder zusammen.
+    en: A hair tie is stretched and contracts again.
+  art:
+    de: weitmaschig vernetzt (Elastomer)
+    en: loosely cross-linked (elastomer)
+- satz:
+    de: Aus alten Flaschenkästen sollen durch Einschmelzen neue Teile werden.
+    en: Old crates are to be melted down into new parts.
+  art:
+    de: lange Ketten ohne Brücken (Thermoplast)
+    en: long chains without bridges (thermoplastic)
+- satz:
+    de: Ein Rohr soll man warm biegen können, kalt bleibt es fest.
+    en: A pipe should bend when warm and stay firm when cold.
+  art:
+    de: lange Ketten ohne Brücken (Thermoplast)
+    en: long chains without bridges (thermoplastic)
+- satz:
+    de: Ein Überzug soll schon in lauwarmem Wasser dünnflüssig abfließen.
+    en: A coating should run off as a thin liquid even in lukewarm water.
+  art:
+    de: kurze Moleküle (Wachs)
+    en: short molecules (wax)
+- satz:
+    de: Eine Masse soll schon in der Hand zerfließen und wie Öl tropfen.
+    en: A mass should melt in your hand and drip like oil.
+  art:
+    de: kurze Moleküle (Wachs)
+    en: short molecules (wax)

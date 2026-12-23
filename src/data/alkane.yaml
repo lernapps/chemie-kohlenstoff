@@ -1,0 +1,41 @@
+# Unverzweigte Alkane ab drei C-Atomen; k = CH2-Gruppen zwischen den beiden CH3.
+- n: 3
+  k: 1
+  name:
+    de: Propan
+    en: Propane
+- n: 4
+  k: 2
+  name:
+    de: Butan
+    en: Butane
+- n: 5
+  k: 3
+  name:
+    de: Pentan
+    en: Pentane
+- n: 6
+  k: 4
+  name:
+    de: Hexan
+    en: Hexane
+- n: 7
+  k: 5
+  name:
+    de: Heptan
+    en: Heptane
+- n: 8
+  k: 6
+  name:
+    de: Octan
+    en: Octane
+- n: 9
+  k: 7
+  name:
+    de: Nonan
+    en: Nonane
+- n: 10
+  k: 8
+  name:
+    de: Decan
+    en: Decane

@@ -269,7 +269,7 @@ const aktuell = (e: Eintrag): boolean => gleich(e, molekuel.value);
           <strong>{{ karte.name }}</strong> <span class="mb-klasse">{{ karte.klasse }}</span>
         </p>
         <p v-if="ansichten.includes('summenformel')" class="mb-summe">
-          <span class="mb-marke mb-formel">{{ texte.markeFormel }}</span>
+          <span v-if="ebene !== 'formel' || !bilder.length" class="mb-marke mb-formel">{{ texte.markeFormel }}</span>
           <span
             >{{ texte.summenformel }}: <strong>{{ karte.formel }}</strong></span
           >

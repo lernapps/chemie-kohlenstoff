@@ -1,0 +1,66 @@
+# Verzweigtes Alkan und das unverzweigte Alkan mit gleicher Summenformel.
+- name:
+    de: 2-Methylpropan
+    en: 2-Methylpropane
+  ziel:
+    de: Butan
+    en: Butane
+  c: 4
+- name:
+    de: 2-Methylbutan
+    en: 2-Methylbutane
+  ziel: &id001
+    de: Pentan
+    en: Pentane
+  c: 5
+- name:
+    de: 2,2-Dimethylpropan
+    en: 2,2-Dimethylpropane
+  ziel: *id001
+  c: 5
+- name:
+    de: 2-Methylpentan
+    en: 2-Methylpentane
+  ziel: &id002
+    de: Hexan
+    en: Hexane
+  c: 6
+- name:
+    de: 2,3-Dimethylbutan
+    en: 2,3-Dimethylbutane
+  ziel: *id002
+  c: 6
+- name:
+    de: 3-Methylpentan
+    en: 3-Methylpentane
+  ziel: *id002
+  c: 6
+- name:
+    de: 3-Methylhexan
+    en: 3-Methylhexane
+  ziel: &id003
+    de: Heptan
+    en: Heptane
+  c: 7
+- name:
+    de: 2,4-Dimethylpentan
+    en: 2,4-Dimethylpentane
+  ziel: *id003
+  c: 7
+- name:
+    de: 2,5-Dimethylhexan
+    en: 2,5-Dimethylhexane
+  ziel: &id004
+    de: Octan
+    en: Octane
+  c: 8
+- name:
+    de: 3,3-Dimethylhexan
+    en: 3,3-Dimethylhexane
+  ziel: *id004
+  c: 8
+- name:
+    de: 2,3-Dimethylhexan
+    en: 2,3-Dimethylhexane
+  ziel: *id004
+  c: 8

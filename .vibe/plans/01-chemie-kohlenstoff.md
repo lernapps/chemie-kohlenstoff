@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { plan-file: 3 }
+failedChecks: { checks-pass: 4, plan-file: 3 }
 ---
 
 # Plan: chemie-kohlenstoff, first version
@@ -113,9 +113,13 @@ Offene Stellen (Subagenten tragen ein):
 - Gerüst: `src/thema/` ist ein Platzhalter von `create`; die Musterseite ersetzt ihn (samt `chapters` in `src/app.yaml`).
 - `VersuchAnzeige`: kopiert (Vorlage `konzepte/komponenten/C-02`), auf `alkane` eingesetzt; die übrigen Versuche fehlen noch.
 - C-02 hier erweitert um zwei Schichten (`inhalt.oben`, `obenFarbe`): im PR nennen, gehört zurück nach #418. In der Kopie liegen die Trübungspunkte im Reagenzglas in einer Linie.
+- Kapitel 1 gebaut. Gefahren belegt aus geöffneten Sicherheitsdatenblättern: Pentan (TU Braunschweig zl1118, 04.04.2018: H225, H304, H336, H411), n-Butan (PROGAS: H220, H280, `https://progas.de/media/556/download/PROGAS-n-Butan-Sicherheitsdatenblatt-deutsch.pdf?v=2`), Isobutan (Vitol V004, 2023: H220, H280). Kunststoffe: de.wikipedia Polycaprolacton, Duroplaste, Elastomer, Thermoplaste, Polyethylen, Polypropylen.
+- Ungeprüft (nicht selbst durchgeführt oder nicht belegt): Butan/Isobutan bei −5 °C, Pentan/Hexan bei 45 °C, Polycaprolacton bei 70 °C, Gefahren von Polycaprolacton, Formeln von Buten und Styrol, „bei zu großer Hitze zersetzen sich Kunststoffe“, Latexhinweis.
+- C-02 erweitert (im PR nennen, zurück an #418): `deutung`, `stopfen`, `gummi` mit `gefaess: keins`, Schichtnamen, GHS04/08/09.
+- Offen für Kapitel 2: Hinweis `prerequisites-in-order` (siedetemperatur, `ahead`) verschwindet, sobald `funktionelle-gruppen-und-stoffklassen` geübt wird.
 - Nachtrag 2 der Regeln: `gestis-api.dguv.de` und fremde Token sind tabu; „GESTIS“ heißt jetzt Sicherheitsdatenblatt, ECHA oder RiSU. Nichts davon wurde genutzt.
 - Musterseite `alkane`: Paraffinöl ist dickflüssig (subliquidum, CAS 8042-47-5): nicht eingestuft laut Sicherheitsdatenblatt CVH, Stand 25.06.2012 (alt), `https://www.tu-braunschweig.de/fileadmin/Redaktionsgruppen/Stabsstellen/ZLCHEM/zl3116-sdb.pdf`. Dünnflüssiges wäre H304 (Roth 9190), deshalb nicht verwenden. Zwei Schichten: Wikipedia Paraffinöl (unlöslich, 0,81–0,89 g/cm³). Ungeprüft: Trübung beim Schütteln und Trennung beim Stehen (nicht selbst durchgeführt).
-- Naiver Löser der zwei `generated`: kein Test; die Antworten 2n+2 (n 11–30) und (h−2)/2 (h 24–62) gleichen nie der gezeigten Zahl oder ihrem Doppelten.
+- Naive Löser aller `generated`: `test/naiv.ts`, geprüft von `test/generatoren.test.ts`.
 - GESTIS-Datenblätter nicht geöffnet (Schnittstelle antwortet 401, Seite nur mit JavaScript): Gefahrenangaben vom Fachprüfer im Browser abgleichen, sonst belegen mit anderer Quelle oder streichen.
 
 `eigenschaften-organischer-stoffe` schon in Kapitel 1 (`siedetemperatur`): Issue #423 verlangt dort „Eigenschaften aus der Kettenlänge erklären“ und die wachsende Leiter der Siedetemperaturen. Alkane brauchen dafür noch keine funktionelle Gruppe (laut Karte Voraussetzung, deshalb `ahead`); Kapitel 2 führt den Baustein weiter.
@@ -344,7 +348,7 @@ page, which a link. -->
 - [x] Komponente MolekuelBaukasten mit Logik, Test und src/data/molekuele.yaml bauen (Content method); Commit; Orchestrator melden (Repo, Pfad, Commit)
 - [x] Musterseite src/ketten/alkane.yaml mit src/app.yaml und src/ketten/chapter.yaml bauen; zeigt Baukasten und Aufgabenregeln; Commit
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.

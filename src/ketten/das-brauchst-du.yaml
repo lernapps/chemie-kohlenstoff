@@ -1,44 +1,77 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: { de: Das brauchst du hier, en: What you need here }
-recap: [chemie/lewis-formeln, chemie/wechselwirkungen-zwischen-teilchen]
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap:
+  - chemie/lewis-formeln
+  - chemie/wechselwirkungen-zwischen-teilchen
+recapTitles:
+  chemie/lewis-formeln:
+    de: Lewis-Formeln
+    en: Lewis structures
+  chemie/wechselwirkungen-zwischen-teilchen:
+    de: Zwischenmolekulare Wechselwirkungen
+    en: Intermolecular forces
 blocks:
   - type: text
     text:
-      de: |
-        Kannst du das schon?
+      de: "- **Lewis-Formeln:** Ein Strich zwischen zwei Atomen ist ein gemeinsames Elektronenpaar, also eine Bindung.
 
-        - **Lewis-Formeln:** Ich kann Lewis-Formeln einfacher Moleküle zeichnen und lesen. Ein Strich zwischen zwei Atomen ist ein gemeinsames Elektronenpaar, also eine Bindung.
-        - **Zwischenmolekulare Wechselwirkungen:** Ich kann Wechselwirkungen zwischen Teilchen wie Wasserstoffbrücken nennen und mit ihnen Stoffeigenschaften erklären. Moleküle ziehen sich gegenseitig an.
-      en: |
-        Can you do this already?
+        - **Zwischenmolekulare Wechselwirkungen:** Moleküle ziehen sich gegenseitig an. Diese Anziehung ist viel schwächer
+        als eine Bindung im Molekül."
+      en: "- **Lewis structures:** a line between two atoms is a shared pair of electrons, so it is a bond.
 
-        - **Lewis structures:** I can draw and read Lewis structures of simple molecules. A line between two atoms is a shared pair of electrons, so it is a bond.
-        - **Intermolecular forces:** I can name interactions between particles, such as hydrogen bonds, and use them to explain properties of substances. Molecules attract each other.
+        - **Intermolecular forces:** molecules attract each other. This attraction is much weaker than a bond inside
+        a molecule."
   - type: self-test
     question:
-      {
-        de: Wie viele Bindungen geht ein Kohlenstoffatom in einem Molekül ein?,
-        en: How many bonds does a carbon atom form in a molecule?,
-      }
+      de: Wie viele Bindungen geht ein C-Atom in einem Molekül ein?
+      en: How many bonds does a C atom form in a molecule?
     options:
-      - text: { de: Vier, en: Four }
+      - text:
+          de: Zwei
+          en: Two
+        correct: false
+        info:
+          de: Zwei Bindungen hat zum Beispiel das O-Atom.
+          en: An O atom has two bonds, for example.
+      - text:
+          de: Eine
+          en: One
+        correct: false
+        info:
+          de: Eine Bindung hat das H-Atom.
+          en: An H atom has one bond.
+      - text:
+          de: Vier
+          en: Four
         correct: true
         info:
-          {
-            de: "Ein C-Atom hat vier Außenelektronen. Jedes bildet ein Paar mit einem Elektron eines anderen Atoms.",
-            en: "A C atom has four outer electrons. Each forms a pair with an electron of another atom.",
-          }
-      - text: { de: Zwei, en: Two }
+          de: Vier Außenelektronen bilden vier Elektronenpaare.
+          en: Four outer electrons form four electron pairs.
+  - type: self-test
+    question:
+      de: Wasser verdampft. Was wird dabei überwunden?
+      en: Water evaporates. What is overcome?
+    options:
+      - text:
+          de: Die Bindungen zwischen O und H
+          en: The bonds between O and H
         correct: false
         info:
-          {
-            de: "Zwei Bindungen hat zum Beispiel das O-Atom. Zähle die Außenelektronen von Kohlenstoff.",
-            en: "An O atom has two bonds, for example. Count the outer electrons of carbon.",
-          }
-      - text: { de: Eine, en: One }
+          de: Dann entstünden andere Stoffe. Im Dampf sind aber noch Wasser-Moleküle.
+          en: Then other substances would form. The vapour still consists of water molecules.
+      - text:
+          de: Die Anziehung zwischen den Molekülen
+          en: The attraction between the molecules
+        correct: true
+        info:
+          de: Die Moleküle bleiben ganz und entfernen sich voneinander.
+          en: The molecules stay whole and move away from each other.
+      - text:
+          de: Die Anziehung zwischen Kern und Elektronen
+          en: The attraction between nucleus and electrons
         correct: false
         info:
-          {
-            de: "Eine Bindung hat das H-Atom. Kohlenstoff hat mehr Außenelektronen.",
-            en: "An H atom has one bond. Carbon has more outer electrons.",
-          }
+          de: Die Atome bleiben unverändert.
+          en: The atoms stay unchanged.

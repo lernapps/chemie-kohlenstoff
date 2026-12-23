@@ -13,11 +13,11 @@ Keine Klassenstufe in Texten. Orientierung ist die Lernlandkarte Chemie (`map/ch
 
 Kapitel `ketten`: `kohlenwasserstoffe-alkane` (Ich kann Alkane mit Molekülformel und Strukturformel darstellen und ihre homologe Reihe benennen.), `kunststoffe` (Ich kann Eigenschaften und Verwendung von Kunststoffen mit ihrem Bau aus Makromolekülen begründen.), dazu `eigenschaften-organischer-stoffe` auf der Seite `siedetemperatur`.
 Kapitel `gruppen`: `funktionelle-gruppen-und-stoffklassen` (Ich kann organische Stoffe an ihrer funktionellen Gruppe einer Stoffklasse zuordnen, etwa Alkanole.), `eigenschaften-organischer-stoffe` (Ich kann Siedetemperatur und Löslichkeit organischer Stoffe mit ihrer Molekülstruktur und den Wechselwirkungen zwischen den Molekülen erklären.).
-Seiten, Dateien und Übungs-IDs: Tabelle in `.vibe/plans/01-chemie-kohlenstoff.md`; Gebaut: `ketten/das-brauchst-du` (self-test) und die Musterseite `ketten/alkane` mit den Übungen `beobachtung-oel`, `fehler-butan`, `name-formel`, `geknickte-kette`, `h-atome`, `c-atome`.
+Seiten, Dateien und Übungs-IDs: Tabelle in `.vibe/plans/01-chemie-kohlenstoff.md`; Gebaut: Kapitel `ketten` ganz (`das-brauchst-du`, Musterseite `alkane`, `verzweigungen`, `siedetemperatur`, `kunststoffe`, `kunststoffe-eigenschaften`). Vorlage für neue Seiten ist `ketten/alkane`.
 
 ## Content structure
 
-Seite: Ziel („danach kannst du …“) → Versuch („Das siehst du“, dann „So erklärst du es“) → Modell (Baukasten: kleine Geschichte, „Das siehst du, das bedienst du“) → Merke → Abschnitt `uebung` → nächster Schritt. Abschnitts-IDs auf allen Seiten gleich: `versuch`, `modell`, `merke`, `uebung`. Wiederholungsseite (`recap`) je Kapitel, kurz, ohne Neues.
+Seite: Ziel („danach kannst du …“) → Versuch (`VersuchAnzeige`; „So erklärst du es“ steht in ihrer Prop `deutung` und erscheint erst nach dem letzten Schritt) → Modell (Baukasten: kleine Geschichte, „Das siehst du, das bedienst du“) → Merke → Abschnitt `uebung` → nächster Schritt. Abschnitts-IDs auf allen Seiten gleich: `versuch`, `modell`, `merke`, `uebung`. Wiederholungsseite (`recap`) je Kapitel, kurz, ohne Neues.
 
 ## Terminology
 
@@ -25,7 +25,7 @@ Deutsch zuerst, Englisch vollständig; „du“/„you“. Regeln, Abschnitt 2 (
 
 ## Exercise patterns
 
-Aufgabenregeln: Plan, „Content method“. Muster: Formel aus Kettenlänge (`generated` aus `src/data/molekuele.yaml`), Name ↔ Formel (`matching`), Siedetemperaturen ordnen (`ordering`, Optionen ohne Zahlen), Fehler finden (`single-choice`), Beobachtung von Deutung trennen (`multiple-choice`).
+Aufgabenregeln: Plan, „Content method“. Muster: Formel aus Kettenlänge, Name aus Halbstrukturformel, Schritte in der homologen Reihe (`generated`, Daten in `src/data/`), Zuordnen (`matching`), Siedetemperaturen ordnen (`ordering`, Optionen ohne Zahlen), Fehler finden (`single-choice`), Beobachtung von Deutung trennen (`multiple-choice`).
 
 ## Figures
 
@@ -41,4 +41,11 @@ Lernlandkarte; Stoffwerte aus `konzepte/daten/stoffe.yaml` (vor Nutzung an der Q
 
 ## Rules learned from mistakes
 
-None yet.
+- Keine Aufgabe durch Ablesen oder Abschreiben: was in Versuchssatz, Tabelle oder Merke wörtlich steht, wird nicht gefragt. Frag an neuem Fall (andere Stoffe, längere Kette, Halbstrukturformel, Fehler einer Person).
+- Jeder Teil des Ziels wird geübt (benennen **und** homologe Reihe), nicht nur das Rechnen.
+- Versuch vor Erklärung: nichts Erklärendes sichtbar, bevor die Schritte durch sind.
+- Die richtige Option steht je Frage an anderer Stelle (die Seite mischt nicht).
+- Jede `generated`-Übung hat einen naiven Löser in `test/naiv.ts`; `test/generatoren.test.ts` prüft 67 Seeds (≥ 70 % falsch, keine Antwort > 30 %). Antworten gleichmäßig verteilen.
+- `ordering`-Optionen ohne Ziffern (auch keine Namen wie „2-Methylbutan“).
+- Fachwort erklären, bevor Bild oder Bedienung es nutzt; die Marken Stoff/Teilchen/Formel erklärt `alkane`.
+- Eigene SVG: `width`/`height` setzen (sonst riesig), unten 34 px frei für den Lizenzhinweis, Marke im Bild.
