@@ -16,14 +16,13 @@ blocks:
 
 
         **Danach kannst du** an einer Formel die Stoffklasse eines Stoffs ablesen. Du kannst den Stoff auch
-        benennen. Du kennst schon Alkane und Alkanole.
+        benennen.
       en: >-
         In the lab you examine everyday things. Today it is vinegar from the kitchen. It contains acetic acid.
         Related substances are grouped into classes. Which class does acetic acid belong to?
 
 
-        **Afterwards you can** read the class of a substance from its formula. You can also name the substance. You
-        already know alkanes and alkanols.
+        **Afterwards you can** read the class of a substance from its formula. You can also name the substance.
   - type: section
     id: versuch
     title:

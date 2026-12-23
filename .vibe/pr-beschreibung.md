@@ -72,7 +72,7 @@ Ungeprüft nach den Änderungen: kein neuer Lernenden-Durchlauf, Selbsteinschät
 
 ## Einstiege (Regeln, Nachtrag 4)
 
-Alle neun Lernseiten und der App-Vorspann beginnen neu (de und en), nach `konzepte/epic/einstieg.md` samt „Satzbau“: Die erste Seite führt ins Labor, jede weitere nennt Ort und Rolle im ersten Satz. Die Wiederholungsseiten bleiben. Übungen, IDs, Versuche und Gefahrenhinweise sind unverändert; die Regel steht in `app-content`. Seitenanfänge bei 360 px angesehen. Noch nicht von einem Neuling gegengelesen.
+Alle neun Lernseiten und der App-Vorspann beginnen neu (de und en), nach `konzepte/epic/einstieg.md` samt „Satzbau“: Die erste Seite führt ins Labor, jede weitere nennt Ort und Rolle im ersten Satz. Die Wiederholungsseiten bleiben. Übungen, IDs, Versuche und Gefahrenhinweise sind unverändert; die Regel steht in `app-content`. Seitenanfänge bei 360 px angesehen. Ein Neuling hat gegengelesen; die unerklärten Wörter und unklaren Verweise sind behoben, die zwei Kann-Punkte auch. Nach diesen Korrekturen nicht erneut gelesen.
 
 ## Ungeprüft
 

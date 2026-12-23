@@ -16,14 +16,15 @@ blocks:
         einschmelzen?
 
 
-        **Danach kannst du** sagen, welcher Kunststoff sich einschmelzen lässt. Du weißt auch, welchen Bau ein
-        Gegenstand braucht.
+        **Danach kannst du** sagen, welcher Kunststoff sich einschmelzen lässt. Du weißt auch, wie die Moleküle in
+        einem Gegenstand gebaut sein müssen.
       en: >-
         In the lab you examine everyday things. Today they are bottles, tyres and handles. They were thrown away.
         They contain plastics. These are substances made of very large molecules. Which of them can be melted down?
 
 
-        **Afterwards you can** tell which plastic can be melted down. You also know what structure an object needs.
+        **Afterwards you can** tell which plastic can be melted down. You also know how the molecules in an object
+        must be built.
   - type: section
     id: versuch
     title:

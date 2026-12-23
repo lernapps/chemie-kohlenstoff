@@ -3,7 +3,7 @@ format: 2
 strand: chemie/stoffe-und-teilchen
 title: { de: Kohlenstoffverbindungen, en: Carbon compounds }
 intro:
-  de: In Gas, Benzin und Plastik steckt Kohlenstoff. Seine Atome bilden Ketten. Ihr Bau bestimmt, wie ein Stoff ist.
-  en: Gas, petrol and plastics contain carbon. Its atoms form chains. Their structure decides what a substance is like.
+  de: Gas, Benzin und Plastik enthalten Kohlenstoff.
+  en: Gas, petrol and plastics contain carbon.
 languages: [de, en]
 chapters: [ketten, gruppen]

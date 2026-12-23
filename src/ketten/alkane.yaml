@@ -11,20 +11,20 @@ blocks:
   - type: text
     text:
       de: >-
-        Stell dir vor, du arbeitest in einem Chemielabor. Dort untersuchst du Dinge aus dem Alltag. Heute sind es
-        Erdgas, Feuerzeuggas und Benzin. Darin stecken Stoffe aus Kohlenstoff und Wasserstoff. Wie sind ihre
-        Moleküle gebaut?
+        Stell dir vor, du untersuchst im Chemielabor Dinge aus dem Alltag. Heute sind es Erdgas, Feuerzeuggas und
+        Benzin. Darin stecken Alkane. Das sind Stoffe aus Kohlenstoff und Wasserstoff. Wie sind ihre Moleküle
+        gebaut?
 
 
-        **Danach kannst du** solche Moleküle bauen und benennen. Du kannst auch ihre Formeln angeben. C steht für
-        Kohlenstoff, H für Wasserstoff. Du brauchst nur: Ein C-Atom hat vier Bindungen, ein H-Atom eine.
+        **Danach kannst du** solche Moleküle bauen, benennen und ihre Formeln angeben. C steht für Kohlenstoff, H
+        für Wasserstoff. Ein C-Atom hat vier Bindungen, ein H-Atom eine.
       en: >-
-        Imagine you work in a chemistry lab. There you examine everyday things. Today they are natural gas, lighter
-        gas and petrol. They contain substances made of carbon and hydrogen. How are their molecules built?
+        Imagine you examine everyday things in a chemistry lab. Today they are natural gas, lighter gas and petrol.
+        They contain alkanes. These are substances made of carbon and hydrogen. How are their molecules built?
 
 
-        **Afterwards you can** build and name such molecules. You can also give their formulas. C stands for carbon,
-        H for hydrogen. All you need: a C atom has four bonds, an H atom has one.
+        **Afterwards you can** build and name such molecules and give their formulas. C stands for carbon, H for
+        hydrogen. A C atom has four bonds, an H atom has one.
   - type: section
     id: versuch
     title:
