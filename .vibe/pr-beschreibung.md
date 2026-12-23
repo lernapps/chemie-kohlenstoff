@@ -44,9 +44,19 @@ Die Lernbarkeitsprüfung (Nachtrag 3) steht noch aus.
 - Kein `open-task`: Begründen üben Zuordnen, Ordnen und Auswahl.
 - `eigenschaften-organischer-stoffe` schon in Kapitel 1 (`ahead`), weil das Issue die Leiter dort verlangt.
 
-## C-02: Erweiterungen (zurück an #418)
+## C-02: eigene Änderungen (zurück an #418)
 
-`inhalt.oben`/`obenFarbe` (zweite Schicht) mit Schichtnamen, `deutung`, `stopfen`, `gummi`, `tropfen`, `glaeser` (zwei Reagenzgläser im Becherglas, auch angehoben), `teile` (Gegenstände im und neben dem Gefäß), Zeichen GHS04/08/09. Der Kern ist unverändert.
+Basis ist der nachgebesserte Stand aus `vorgaben` (d63e769: Gefahrzeichen schrumpfen nicht, GHS08 neu, `stand.stopfen`). Darauf:
+
+- Prop `deutung`: Erklärung erst nach dem letzten Schritt.
+- `gefaess: keins`: ohne Gefäß, für Gummi und Tropfen.
+- `inhalt.oben`/`obenFarbe` mit `texte.unten`/`obenName`: zweite Flüssigkeitsschicht mit Namen.
+- `inhalt.gummi`: gedehntes Gummiband.
+- `inhalt.tropfen` mit `texte.tropfenLinks`/`tropfenRechts`: Tropfen auf Glasplatte.
+- `inhalt.glaeser`: zwei Reagenzgläser im Becherglas, auch angehoben oder siedend; Thermometer weicht aus.
+- `inhalt.teile`: Kügelchen, Klumpen, hartes Teil, neue Form neben dem Gefäß.
+- Zeichen GHS04 und GHS09, dafür `Pfad.stroke`/`width`.
+- Entfallen: unser `inhalt.stopfen`; jetzt `stand.stopfen` aus der Vorlage.
 
 ## Funde an Vorlage, Werkzeug, Lernlandkarte
 

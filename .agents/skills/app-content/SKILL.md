@@ -31,7 +31,7 @@ Jedes Kapitel beginnt mit einfachen, nicht trivialen Übungen und endet mit schw
 
 ## Figures
 
-Komponente `MolekuelBaukasten` (Plan); eigene SVG in `src/images/`; `VersuchAnzeige` (C-02, Kopie, erweitert um `inhalt.oben`, `tropfen`, `glaeser` (zwei Reagenzgläser im Becherglas), `teile` (Gegenstände)). Nachweis der Sicherheitszeichen: `nachweis.yaml` im Wurzelordner (der Build lässt in `src/` keine zu). Marke über jedem Bild: Stoff grün, Teilchen blau, Formel violett, immer mit Wort. Atomfarben aus `konzepte/daten/elementfarben.yaml`, immer mit Symbol. `alt` und `caption` verraten keine Antwort.
+Komponente `MolekuelBaukasten` (Plan); eigene SVG in `src/images/`; `VersuchAnzeige` (C-02, Kopie von `konzepte/komponenten/C-02`; eigene Änderungen im Kopf von `VersuchAnzeige.ts`, bei neuem Stand der Vorlage wieder einpflegen). Nachweis der Sicherheitszeichen: `nachweis.yaml` im Wurzelordner (der Build lässt in `src/` keine zu). Marke über jedem Bild: Stoff grün, Teilchen blau, Formel violett, immer mit Wort. Atomfarben aus `konzepte/daten/elementfarben.yaml`, immer mit Symbol. `alt` und `caption` verraten keine Antwort.
 
 ## Sources
 

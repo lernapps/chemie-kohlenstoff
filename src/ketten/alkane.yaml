@@ -61,6 +61,9 @@ blocks:
               schutzbrille:
                 de: Schutzbrille tragen
                 en: Wear safety goggles
+            stopfen:
+              de: Mit Stopfen verschlossen
+              en: Closed with a stopper
             unten:
               de: Wasser
               en: water
@@ -91,8 +94,8 @@ blocks:
                 fluessig: 0.7
                 farbe: wasser
                 trueb: true
+              stand:
                 stopfen: true
-              stand: {}
             - satz:
                 de: Das Glas steht eine Weile still. Wieder siehst du zwei Schichten.
                 en: The tube stands still for a while. Again you see two layers.
@@ -101,8 +104,8 @@ blocks:
                 farbe: wasser
                 oben: 0.3
                 obenFarbe: farblos
+              stand:
                 stopfen: true
-              stand: {}
           deutung:
             de: "So erklärst du es: Öl und Wasser mischen sich nicht. Das Öl hat die kleinere Dichte, deshalb liegt
               es oben."
