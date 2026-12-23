@@ -1,4 +1,4 @@
-// Kopie von konzepte/komponenten/C-02 (Branch vorgaben, Stand d63e769).
+// Kopie von konzepte/komponenten/C-02 (Branch vorgaben, Stand 14f8988).
 // Eigene Änderungen: inhalt.oben/obenFarbe mit texte.unten/obenName (zweite Flüssigkeitsschicht), inhalt.gummi,
 // inhalt.tropfen mit texte.tropfenLinks/tropfenRechts, inhalt.glaeser (zwei Reagenzgläser im Becherglas),
 // inhalt.teile (Gegenstände), gefaess "keins", Prop deutung, Prop vermutung (Vermutung vor dem Versuch, ohne Bewertung), Zeichen GHS04 und GHS09 (dafür Pfad.stroke und Pfad.width).
@@ -173,6 +173,17 @@ export function skalenstriche(skala: Skala = STANDARD_SKALA): { wert: number; za
     striche.push(wert % grob === 0 ? { wert, zahl: zahl(wert) } : { wert });
   }
   return striche;
+}
+
+/** The lower edge of the feet of tripod, clamp, burner and balance (with their stroke). */
+export const FUSS_UNTEN = 248;
+
+/**
+ * The height of the drawing and the baseline of the label of the sample. With a label the drawing is taller, so that the
+ * 13 px text stands below the feet; in every step the same, so that nothing jumps.
+ */
+export function bildMasse(schritte: readonly Schritt[]): { hoehe: number; nameY: number } {
+  return schritte.some((s) => s.inhalt.name) ? { hoehe: 272, nameY: 266 } : { hoehe: 260, nameY: 257 };
 }
 
 /** The index within 0 … anzahl - 1. */

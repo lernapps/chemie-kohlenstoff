@@ -5,6 +5,7 @@ import { computed, ref } from "vue";
 import {
   ablesungen,
   begrenzt,
+  bildMasse,
   masse,
   lampenText,
   schrittText,
@@ -129,6 +130,7 @@ const lampenKlasse = computed(() => ({
 }));
 const gelesen = computed(() => ablesungen(props.geraete, schritt.value, props.texte, props.gefaess));
 const skala = computed(() => props.skala ?? STANDARD_SKALA);
+const bild = computed(() => bildMasse(props.schritte));
 
 // buttons stay focusable at the ends (aria-disabled), else the keyboard focus would be lost
 function gehe(d: number): void {
@@ -268,7 +270,7 @@ const eiswuerfel = computed(() => {
       <p role="status">{{ vermutet === undefined ? "" : vermutung.hinweis }}</p>
     </div>
 
-    <svg class="versuch-bild" viewBox="0 0 340 260" role="img" :aria-label="texte.bild">
+    <svg class="versuch-bild" :viewBox="`0 0 340 ${bild.hoehe}`" role="img" :aria-label="texte.bild">
       <!-- stand: a balance, else a tripod (beaker, flask) or a clamp (test tube) -->
       <g v-if="hat('waage')">
         <path class="v-strich" d="M104 184H216M160 185V196" />
@@ -508,7 +510,7 @@ const eiswuerfel = computed(() => {
       </g>
 
       <!-- label of the sample, below the stand: long names fit here -->
-      <text v-if="inhalt.name" x="160" y="257" text-anchor="middle">{{ inhalt.name }}</text>
+      <text v-if="inhalt.name" x="160" :y="bild.nameY" text-anchor="middle">{{ inhalt.name }}</text>
 
       <!-- glowing splint -->
       <g

@@ -56,7 +56,7 @@ Außerdem: `test/generatoren.test.ts` schlug schon vor diesen Änderungen bei `a
 
 Ungeprüft nach den Änderungen: kein neuer Lernenden-Durchlauf, Selbsteinschätzung nicht durchgespielt; im Browser (360 px) nur je eine falsche Antwort pro Übung auf Deutsch, Englisch nur Vermutung und Seitenbreite. Die Kurzschreibweisen in `reihenfolge-neu` brechen bei 360 px um.
 
-**C-02 in `vorgaben` geändert** (nach d63e769, Stand 14f8988): die Beschriftung der Probe steht jetzt unter den Füßen (`bildMasse`, `FUSS_UNTEN`), sonst Formatierung. Noch nicht übernommen.
+**C-02:** Stand 14f8988 aus `vorgaben` übernommen (Probenname unter den Füßen, `bildMasse`/`FUSS_UNTEN`), unsere Erweiterungen wieder eingepflegt.
 
 ## Ungeprüft
 
@@ -75,7 +75,7 @@ Ungeprüft nach den Änderungen: kein neuer Lernenden-Durchlauf, Selbsteinschät
 
 ## C-02: eigene Änderungen (zurück an #418)
 
-Basis ist der nachgebesserte Stand aus `vorgaben` (d63e769: Gefahrzeichen schrumpfen nicht, GHS08 neu, `stand.stopfen`). Darauf:
+Basis ist der nachgebesserte Stand aus `vorgaben` (14f8988: Probenname unter den Füßen; davor Gefahrzeichen schrumpfen nicht, GHS08 neu, `stand.stopfen`). Darauf:
 
 - Prop `deutung`: Erklärung erst nach dem letzten Schritt.
 - Prop `vermutung`: Frage mit Vermutungen vor dem Versuch, ohne Bewertung.

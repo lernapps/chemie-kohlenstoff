@@ -2,6 +2,8 @@ import { expect, test } from "vite-plus/test";
 import {
   ablesungen,
   begrenzt,
+  bildMasse,
+  FUSS_UNTEN,
   masse,
   lampenText,
   schrittText,
@@ -139,4 +141,12 @@ test("a weak glow has its own word, and counts as on without one", () => {
 
 test("a screen reader reads the label of the sample first", () => {
   expect(ablesungen(["leitfaehigkeit"], schritt({}, { name: "Kochsalz" }), texte)).toEqual(["Kochsalz", "Lampe aus"]);
+});
+
+test("the label of the sample stands below the feet, in a drawing of the same height in every step", () => {
+  const mit = bildMasse([schritt({}), schritt({ brenner: true }, { name: "Salz" })]);
+  // 13 px text: at most 12.5 above and 4 below the baseline
+  expect(mit.nameY - 12.5).toBeGreaterThan(FUSS_UNTEN);
+  expect(mit.nameY + 4).toBeLessThanOrEqual(mit.hoehe);
+  expect(bildMasse([schritt({})])).toEqual({ hoehe: 260, nameY: 257 });
 });
