@@ -28,6 +28,20 @@ blocks:
       - type: vue-component
         component: VersuchAnzeige
         props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Was passiert mit den zwei Kunststoffen in heißem Wasser?"
+              en: "Guess first: what happens to the two plastics in hot water?"
+            optionen:
+              - de: Nur einer wird weich
+                en: Only one turns soft
+              - de: Beide werden weich
+                en: Both turn soft
+              - de: Beide bleiben hart
+                en: Both stay hard
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
           gefaess: becherglas
           geraete:
             - thermometer
@@ -126,12 +140,12 @@ blocks:
             Anders als Klammern verbinden sie sich durch echte Bindungen.
 
 
-            Ein Beispiel: **Ethen** C₂H₄ hat eine Doppelbindung zwischen den zwei C-Atomen. Eine der zwei Bindungen klappt auf. So kann jedes der beiden C-Atome ein Nachbarmolekül binden."
+            Ein Beispiel: **Ethen** C₂H₄ hat eine Doppelbindung (zwei Bindungen nebeneinander) zwischen den zwei C-Atomen. Eine der zwei Bindungen klappt auf. So kann jedes der beiden C-Atome ein Nachbarmolekül binden."
           en: "Just as many paper clips make a long chain, many small molecules make a very big one. Unlike clips they
             join by real bonds.
 
 
-            An example: **ethene** C₂H₄ has a double bond between its two C atoms. One of the two bonds opens up. So each of the two C atoms can bond to a neighbouring molecule."
+            An example: **ethene** C₂H₄ has a double bond (two bonds side by side) between its two C atoms. One of the two bonds opens up. So each of the two C atoms can bond to a neighbouring molecule."
       - type: figure
         image:
           de: images/polyethen-de.svg
@@ -185,41 +199,6 @@ blocks:
       en: Practice
     blocks:
       - type: generated
-        id: atome-zaehlen
-        given:
-          a:
-            pick: 1
-            from:
-              data: monomere
-          n:
-            int:
-              - 20
-              - 120
-        task:
-          text:
-            de:
-              "{{n}} Moleküle {{a.monomer}} verbinden sich zu einem Makromolekül {{a.kunststoff}}. Wie viele {{a.atom}}-Atome
-              enthält es? (Die Kettenenden zählst du nicht extra.)"
-            en: "{{n}} molecules of {{a.monomer}} join into one macromolecule of {{a.kunststoff}}. How many {{a.atom}}
-              atoms does it contain? (Ignore the chain ends.)"
-        answer:
-          value: n * a.pro
-          compare:
-            number:
-              format: integer
-        mistakes:
-          - value: n
-            message:
-              de: Das ist die Zahl der Moleküle. Jedes bringt mehrere Atome mit.
-              en: That is the number of molecules. Each brings several atoms.
-          - value: n + a.pro
-            message:
-              de: "Addiert statt vervielfacht: Jedes Monomer bringt seine Atome mit."
-              en: "Added instead of multiplied: every monomer brings its atoms."
-        hint:
-          de: Wie viele Atome dieser Sorte hat ein Monomer?
-          en: How many atoms of this kind does one monomer have?
-      - type: generated
         id: monomere-zaehlen
         given:
           a:
@@ -253,9 +232,91 @@ blocks:
             message:
               de: Rückwärts heißt teilen, nicht malnehmen.
               en: Going backwards means dividing, not multiplying.
+          - value: N / (2 * a.pro)
+            message:
+              de:
+                Du hast durch eine zu große Zahl geteilt. Lies an der Formel des Monomers nur ab, wie viele C-Atome es hat,
+                nicht die H-Atome.
+              en: You divided by too large a number. From the monomer formula read only the number of C atoms, not the H atoms.
         hint:
           de: Wie viele C-Atome bringt ein Monomer mit?
           en: How many C atoms does one monomer bring?
+      - type: matching
+        id: begriffe
+        text:
+          de: Was ist was beim Herstellen von Folie?
+          en: What is what when film is made?
+        pairs:
+          - left:
+              de: Ethen im Gastank
+              en: ethene in the gas tank
+            right:
+              de: Monomer
+              en: monomer
+          - left:
+              de: das Material der Folie
+              en: the material of the film
+            right:
+              de: Polymer
+              en: polymer
+          - left:
+              de: eine einzelne lange Kette
+              en: one single long chain
+            right:
+              de: Makromolekül
+              en: macromolecule
+          - left:
+              de: das Verbinden der kleinen Moleküle
+              en: the joining of the small molecules
+            right:
+              de: Polymerisation
+              en: polymerisation
+        explanation:
+          de: Monomer und Makromolekül sind Teilchen, das Polymer ist der Stoff.
+          en: Monomer and macromolecule are particles, the polymer is the substance.
+        hint:
+          de:
+            "Frage bei jedem Ausdruck: Ist es ein Teilchen, ein Stoff oder ein Vorgang? Und ist das Teilchen klein oder
+            sehr groß?"
+          en: "Ask for each phrase: is it a particle, a substance or a process? And is the particle small or very large?"
+      - type: single-choice
+        id: weich-werden
+        text:
+          de: Jo biegt ein Rohr aus Polypropen über heißer Luft. Abgekühlt bleibt es gebogen und fest. Was ist mit den
+            Ketten passiert?
+          en: Jo bends a polypropene pipe over hot air. After cooling it stays bent and firm. What happened to the chains?
+        options:
+          - text:
+              de: Sie sind zu Monomeren zerrissen und haben sich in der Biegung neu verbunden.
+              en: They tore into monomers and joined again in the bend.
+            correct: false
+            info:
+              de: Dazu müssten Bindungen brechen. Beim Erweichen bleibt der Stoff Polypropen.
+              en: Bonds would have to break for that. On softening the substance stays polypropene.
+          - text:
+              de: Sie sind warm aneinander vorbeigerutscht und halten sich kalt in neuer Lage fest.
+              en: Warm, they slid past each other; cold, they hold each other in the new position.
+            correct: true
+            info:
+              de: Die Anziehung zwischen den Ketten wird warm überwunden und wirkt beim Abkühlen wieder.
+              en: The attraction between the chains is overcome when warm and acts again on cooling.
+          - text:
+              de: Ihre Atome sind warm weich geworden und kalt in der neuen Form erstarrt.
+              en: Their atoms became soft when warm and set in the new shape when cold.
+            correct: false
+            info:
+              de: „Weich“ ist eine Eigenschaft des Stoffs, nicht der Atome.
+              en: “Soft” is a property of the substance, not of atoms.
+          - text:
+              de: Zwischen sie ist heiße Luft gelangt, die das Rohr nun in der Biegung hält.
+              en: Hot air got between them and now holds the pipe in the bend.
+            correct: false
+            info:
+              de: Zwischen die Teilchen dringt keine Luft, die etwas formt. Überlege, was die Wärme mit den Ketten macht.
+              en: No air gets between particles to shape anything. Think about what heat does to the chains.
+        explanation:
+          de: Polypropen ist formbar, weil keine Bindungen zwischen den Ketten sie an ihrem Platz halten.
+          en: Polypropene can be reshaped because no bonds between the chains keep them in place.
       - type: single-choice
         id: welches-monomer
         text:
@@ -308,76 +369,6 @@ blocks:
         explanation:
           de: "Das Glied wiederholt sich: zwei C in der Kette, eines davon mit CH₃."
           en: "The unit repeats: two C in the chain, one of them with CH₃."
-      - type: matching
-        id: begriffe
-        text:
-          de: Was ist was beim Herstellen von Folie?
-          en: What is what when film is made?
-        pairs:
-          - left:
-              de: Ethen im Gastank
-              en: ethene in the gas tank
-            right:
-              de: Monomer
-              en: monomer
-          - left:
-              de: das Material der Folie
-              en: the material of the film
-            right:
-              de: Polymer
-              en: polymer
-          - left:
-              de: eine einzelne lange Kette
-              en: one single long chain
-            right:
-              de: Makromolekül
-              en: macromolecule
-          - left:
-              de: das Verbinden der kleinen Moleküle
-              en: the joining of the small molecules
-            right:
-              de: Polymerisation
-              en: polymerisation
-        explanation:
-          de: Monomer und Makromolekül sind Teilchen, das Polymer ist der Stoff.
-          en: Monomer and macromolecule are particles, the polymer is the substance.
-      - type: single-choice
-        id: weich-werden
-        text:
-          de: Was passiert mit den Teilchen, wenn Polyethen beim Erwärmen weich wird?
-          en: What happens to the particles when polyethene softens on heating?
-        options:
-          - text:
-              de: Die langen Ketten zerreißen in Monomere.
-              en: The long chains tear into monomers.
-            correct: false
-            info:
-              de: Dann entstünde wieder Ethen. Beim Abkühlen ist es aber noch Polyethen.
-              en: Then ethene would form again. After cooling it is still polyethene.
-          - text:
-              de: Die Ketten gleiten leichter aneinander vorbei.
-              en: The chains slide past each other more easily.
-            correct: true
-            info:
-              de: Die Anziehung zwischen den Ketten hält dann weniger fest.
-              en: The attraction between the chains then holds less firmly.
-          - text:
-              de: Jedes Atom in der Kette wird weicher.
-              en: Every atom in the chain gets softer.
-            correct: false
-            info:
-              de: „Weich“ ist eine Eigenschaft des Stoffs, nicht der Atome.
-              en: “Soft” is a property of the substance, not of atoms.
-          - text:
-              de: Zwischen die Ketten tritt Luft.
-              en: Air gets in between the chains.
-            correct: false
-            info:
-              de: Weich wird es durch die Bewegung der Ketten, nicht durch Luft.
-              en: It softens because the chains move, not because of air.
-        explanation:
-          de: Nur die schwache Anziehung zwischen den Ketten wird überwunden.
-          en: Only the weak attraction between the chains is overcome.
       - type: text
         text:
           de: "Als Nächstes: Warum bleibt manches Plastik beim Erhitzen hart?"

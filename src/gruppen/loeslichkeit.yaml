@@ -35,6 +35,20 @@ blocks:
       - type: vue-component
         component: VersuchAnzeige
         props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Welche der drei Alkohole bilden in Wasser eine eigene Schicht?"
+              en: "Guess first: which of the three alcohols form their own layer in water?"
+            optionen:
+              - de: Keiner
+                en: None
+              - de: Manche, je nach Kette und Menge
+                en: Some, depending on chain and amount
+              - de: Alle drei
+                en: All three
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
           gefaess: reagenzglas
           geraete: []
           sicherheit:
@@ -133,18 +147,18 @@ blocks:
       - type: text
         text:
           de:
-            "Die OH-Gruppe ist **hydrophil**: Sie bildet Wasserstoffbrücken mit Wasser-Molekülen. Die Kohlenstoffkette ist
-            **hydrophob**: Sie kann das nicht.
+            "Die OH-Gruppe ist **hydrophil**: Sie bildet Wasserstoffbrücken mit Wasser-Molekülen. Auch die Gruppe -COOH bildet solche Brücken. Die
+            Kohlenstoffkette ist **hydrophob**: Sie kann das nicht.
 
 
             **Das siehst du:** eine Leiter mit „gut“, „mäßig“ oder „kaum“ je Kettenlänge. **Das bedienst du:** Verlängere die
             Kette und nimm die OH-Gruppe weg."
           en:
-            "The OH group is **hydrophilic**: it forms hydrogen bonds with water molecules. The carbon chain is **hydrophobic**:
+            "The OH group is **hydrophilic**: it forms hydrogen bonds with water molecules. The group -COOH forms such bonds too. The carbon chain is **hydrophobic**:
             it cannot.
 
 
-            **What you see:** a ladder with “well”, “moderately” or “hardly” for each chain length. **What you do:** lengthen
+            **What you see:** a ladder with “good”, “moderate” or “poor” for each chain length. **What you do:** lengthen
             the chain and remove the OH group."
       - type: vue-component
         component: MolekuelBaukasten
@@ -227,13 +241,13 @@ blocks:
               en: °C
             wasserGut:
               de: gut
-              en: well
+              en: good
             wasserMaessig:
               de: mäßig
-              en: moderately
+              en: moderate
             wasserKaum:
               de: kaum
-              en: hardly
+              en: poor
             status:
               de: "{name}: {formel}"
               en: "{name}: {formel}"
@@ -264,10 +278,16 @@ blocks:
             und trennt deren Wasserstoffbrücken, ohne neue zu bilden.
 
 
+            Auch kurze Säuren mit -COOH lösen sich gut.
+
+
             Ähnliches löst sich in Ähnlichem: Lange Ketten lösen sich gut in Öl und Fett."
           en:
             "In short alkanols the OH group wins. In long ones the chain wins: it pushes in between water molecules and breaks
             their hydrogen bonds without forming new ones.
+
+
+            Short acids with -COOH dissolve well too.
 
 
             Like dissolves like: long chains dissolve well in oil and grease."
@@ -280,9 +300,8 @@ blocks:
       - type: generated
         id: loeslich-ordnen
         given:
-          a:
-            pick: 4
-            distinct: true
+          r:
+            pick: 1
             from:
               data: loeslich
         task:
@@ -290,16 +309,36 @@ blocks:
             de: Ordne nach der Löslichkeit in Wasser, die beste zuerst.
             en: Order by solubility in water, best first.
         answer:
-          value: map(sortBy(a, rang), name)
+          value: r.folge
           compare: order
         mistakes:
-          - value: reverse(map(sortBy(a, rang), name))
+          - value: reverse(r.folge)
             message:
               de: "Deine Reihenfolge läuft verkehrt herum: Gesucht ist die beste Löslichkeit zuerst."
               en: "Your order runs the wrong way: the best solubility comes first."
+          - value: "[r.folge[1], r.folge[0], r.folge[2]]"
+            message:
+              de: "Vergleiche die ersten zwei auf deinen Plätzen: Welcher hat im Verhältnis zur OH-Gruppe die kürzere Kette?"
+              en: "Compare your first two places: which has the shorter chain relative to its OH group?"
+          - value: "[r.folge[0], r.folge[2], r.folge[1]]"
+            message:
+              de:
+                "Vergleiche deine letzten zwei Plätze: Hat der Stoff eine OH-Gruppe, und wie lang ist seine Kette? Die Leiter
+                hilft."
+              en:
+                "Compare your last two places: does the substance have an OH group, and how long is its chain? The ladder
+                helps."
+          - value: "[r.folge[1], r.folge[2], r.folge[0]]"
+            message:
+              de: "Prüfe deinen letzten Platz: Wie viele C-Atome hat die Kette dort neben ihrer OH-Gruppe?"
+              en: "Check your last place: how many C atoms does the chain there have next to its OH group?"
+          - value: "[r.folge[2], r.folge[0], r.folge[1]]"
+            message:
+              de: "Prüfe deinen ersten Platz: Hat der Stoff eine OH-Gruppe, und ist seine Kette kurz genug?"
+              en: "Check your first place: does the substance have an OH group, and is its chain short enough?"
         hint:
-          de: Hat der Stoff eine OH-Gruppe? Wie lang ist seine Kette?
-          en: Does the substance have an OH group? How long is its chain?
+          de: "Lies jeden Stoff auf der Leiter ab: gut, mäßig oder kaum?"
+          en: "Read each substance off the ladder: good, moderate or poor?"
       - type: multiple-choice
         id: mischbar-neu
         text:
@@ -407,6 +446,46 @@ blocks:
         explanation:
           de: Die OH-Gruppe zieht zum Wasser, die Kette hält dagegen. Es zählt, was überwiegt.
           en: The OH group pulls towards water, the chain works against it. What counts is which one wins.
+        hint:
+          de: "Prüfe bei jedem Stoff zwei Dinge: Gibt es eine OH-Gruppe? Wie lang ist die Kette dagegen?"
+          en: "Check two things for each substance: is there an OH group? How long is the chain against it?"
+      - type: single-choice
+        id: lang-kette-grund
+        text:
+          de: Nonan-1-ol löst sich viel schlechter in Wasser als Ethanol. Beide haben eine OH-Gruppe. Warum?
+          en: Nonan-1-ol dissolves much worse in water than ethanol. Both have one OH group. Why?
+        options:
+          - text:
+              de: Die OH-Gruppe wird durch die lange Kette schwächer und hält Wasser kaum.
+              en: The long chain makes the OH group weaker, so it hardly holds water.
+            correct: false
+            info:
+              de: Die OH-Gruppe bildet weiter Wasserstoffbrücken. Denke an den Rest des Moleküls.
+              en: The OH group still forms hydrogen bonds. Think about the rest of the molecule.
+          - text:
+              de: Die lange Kette trennt viele Wasser-Moleküle und bildet keine neuen Brücken.
+              en: The long chain separates many water molecules and forms no new bonds.
+            correct: true
+            info:
+              de: Die eine OH-Gruppe wiegt das nicht auf.
+              en: The single OH group does not make up for it.
+          - text:
+              de: Die Wasser-Moleküle sind zu klein, um ein so großes Molekül zu umgeben.
+              en: The water molecules are too small to surround such a big molecule.
+            correct: false
+            info:
+              de: Auch große Moleküle können sich lösen, wenn sie genug passende Gruppen haben.
+              en: Big molecules can dissolve too if they have enough suitable groups.
+          - text:
+              de: Die lange Kette ist schwerer als Wasser und sinkt deshalb nach unten ab.
+              en: The long chain is heavier than water and therefore sinks to the bottom.
+            correct: false
+            info:
+              de: Ob sich etwas löst, hängt nicht vom Sinken ab. Im Versuch schwamm der lange Alkohol oben.
+              en: Whether something dissolves does not depend on sinking. In the experiment the long alcohol floated.
+        explanation:
+          de: "Es zählt, was überwiegt: die OH-Gruppe oder die Kette."
+          en: "What counts is which one wins: the OH group or the chain."
       - type: text
         text:
           de: "Als Nächstes: Ändert die Gruppe auch die Siedetemperatur?"

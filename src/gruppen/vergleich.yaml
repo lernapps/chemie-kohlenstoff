@@ -29,6 +29,20 @@ blocks:
       - type: vue-component
         component: VersuchAnzeige
         props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Welcher Tropfen ist zuerst verdunstet?"
+              en: "Guess first: which drop evaporates first?"
+            optionen:
+              - de: Wasser
+                en: Water
+              - de: Beide gleichzeitig
+                en: Both at the same time
+              - de: Ethanol
+                en: Ethanol
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
           gefaess: keins
           geraete: []
           sicherheit:
@@ -197,13 +211,13 @@ blocks:
               en: °C
             wasserGut:
               de: gut
-              en: well
+              en: good
             wasserMaessig:
               de: mäßig
-              en: moderately
+              en: moderate
             wasserKaum:
               de: kaum
-              en: hardly
+              en: poor
             status:
               de: "{name}: {formel}"
               en: "{name}: {formel}"
@@ -238,19 +252,19 @@ blocks:
             - de: −89 °C
               en: −89 °C
             - de: kaum
-              en: hardly
+              en: poor
           - - de: Ethanol
               en: Ethanol
             - de: 78 °C
               en: 78 °C
             - de: gut
-              en: well
+              en: good
           - - de: Ethansäure
               en: Ethanoic acid
             - de: 118 °C
               en: 118 °C
             - de: gut
-              en: well
+              en: good
       - type: text
         text:
           de:
@@ -286,46 +300,64 @@ blocks:
             message:
               de: "Deine Reihenfolge läuft verkehrt herum: Gesucht ist die niedrigste Siedetemperatur zuerst."
               en: "Your order runs the wrong way: the lowest boiling temperature comes first."
+          - value: "[r.folge[1], r.folge[0], r.folge[2]]"
+            message:
+              de: "Vergleiche deine ersten zwei Plätze: Welche Gruppe trägt jeder, und wie lang ist seine Kette?"
+              en: "Compare your first two places: which group does each carry, and how long is its chain?"
+          - value: "[r.folge[0], r.folge[2], r.folge[1]]"
+            message:
+              de: "Vergleiche deine letzten zwei Plätze: Welche Moleküle ziehen sich untereinander stärker an?"
+              en: "Compare your last two places: which molecules attract each other more strongly?"
+          - value: "[r.folge[1], r.folge[2], r.folge[0]]"
+            message:
+              de: "Prüfe deinen letzten Platz: Bildet dieser Stoff Wasserstoffbrücken, und wie lang ist seine Kette?"
+              en: "Check your last place: does this substance form hydrogen bonds, and how long is its chain?"
+          - value: "[r.folge[2], r.folge[0], r.folge[1]]"
+            message:
+              de: "Prüfe deinen ersten Platz: Ziehen sich diese Moleküle wirklich am schwächsten an?"
+              en: "Check your first place: do these molecules really attract each other the least?"
         hint:
-          de: Erst nach der Gruppe schauen, dann nach der Länge.
-          en: Look at the group first, then at the length.
+          de: Bei ähnlicher Kettenlänge entscheidet die Gruppe, bei gleicher Gruppe die Länge.
+          en: For similar chain length the group decides, for the same group the length.
       - type: single-choice
         id: warum-hoeher
         text:
-          de: Butan-1-ol siedet viel höher als Pentan, obwohl beide Ketten ähnlich lang sind. Warum?
-          en: Butan-1-ol boils much higher than pentane although their chains are similarly long. Why?
+          de: "Ethanol (78 °C) siedet viel höher als Propan (−42 °C), obwohl die Moleküle ähnlich groß sind. Tom sagt:
+            „Die O–H-Bindung bricht beim Sieden so schwer.“ Was stimmt?"
+          en: "Ethanol (78 °C) boils much higher than propane (−42 °C) although the molecules are similar in size. Tom
+            says: “The O–H bond is so hard to break on boiling.” What is right?"
         options:
           - text:
-              de: Die Bindungen im Butan-1-ol-Molekül sind fester.
-              en: The bonds in the butan-1-ol molecule are stronger.
+              de: Tom hat recht, denn die O–H-Bindung ist fester als jede C–H-Bindung.
+              en: Tom is right, because the O–H bond is stronger than any C–H bond.
             correct: false
             info:
-              de: Beim Sieden bricht keine Bindung im Molekül.
-              en: No bond inside the molecule breaks on boiling.
+              de: Überlege, ob beim Sieden überhaupt eine Bindung im Molekül bricht.
+              en: Consider whether any bond inside the molecule breaks on boiling at all.
           - text:
-              de: Butan-1-ol-Moleküle bilden untereinander Wasserstoffbrücken.
-              en: Butan-1-ol molecules form hydrogen bonds with each other.
+              de: Beim Sieden bleibt O–H ganz. Getrennt werden Brücken zwischen Molekülen.
+              en: On boiling O–H stays intact. What separates are bonds between molecules.
             correct: true
             info:
-              de: Diese Anziehung muss zusätzlich überwunden werden.
-              en: This attraction has to be overcome as well.
+              de: Ethanol-Moleküle halten sich zusätzlich über Wasserstoffbrücken fest.
+              en: Ethanol molecules also hold each other by hydrogen bonds.
           - text:
-              de: Butan-1-ol-Moleküle sind größer geworden.
-              en: Butan-1-ol molecules have grown.
+              de: Die O–H-Bindung bricht zwar, aber das O-Atom ist zum Wegfliegen zu schwer.
+              en: The O–H bond does break, but the O atom is too heavy to fly off.
             correct: false
             info:
-              de: Teilchen wachsen nicht.
-              en: Particles do not grow.
+              de: Im Dampf sind ganze Ethanol-Moleküle, keine einzelnen Atome.
+              en: The vapour holds whole ethanol molecules, not single atoms.
           - text:
-              de: Pentan enthält Luft zwischen den Molekülen.
-              en: Pentane has air between its molecules.
+              de: Ethanol hat die viel längere Kette, deshalb berühren sich die Moleküle stärker.
+              en: Ethanol has the much longer chain, so the molecules touch much more.
             correct: false
             info:
-              de: Zwischen den Teilchen ist keine Luft.
-              en: There is no air between particles.
+              de: "Zähle die C-Atome: Ethanol hat zwei, Propan drei."
+              en: "Count the C atoms: ethanol has two, propane three."
         explanation:
-          de: Beim Sieden trennen sich Moleküle voneinander.
-          en: On boiling, molecules separate from each other.
+          de: Beim Sieden trennen sich Moleküle voneinander. Wer Wasserstoffbrücken bildet, braucht dafür mehr Energie.
+          en: On boiling, molecules separate from each other. Molecules with hydrogen bonds need more energy for that.
       - type: matching
         id: grund-zuordnen
         text:
@@ -353,6 +385,9 @@ blocks:
         explanation:
           de: Die Gruppe entscheidet, was zu den Van-der-Waals-Kräften dazukommt.
           en: The group decides what comes on top of the van der Waals forces.
+        hint:
+          de: "Schau bei jedem Stoff auf die Gruppe: keine, -OH oder -COOH?"
+          en: "For each substance look at the group: none, -OH or -COOH?"
       - type: ordering
         id: verdunsten-neu
         text:
@@ -368,6 +403,9 @@ blocks:
         explanation:
           de: Wer tiefer siedet, verdunstet in der Regel auch schneller.
           en: What boils lower usually evaporates faster too.
+        hint:
+          de: Welche Moleküle halten sich am schwächsten fest? Schau, wer Wasserstoffbrücken bildet und wie.
+          en: Which molecules hold each other least? Check who forms hydrogen bonds, and how.
       - type: single-choice
         id: kapitel-unbekannt
         text:
@@ -382,12 +420,12 @@ blocks:
               de: "Eine Säure-Gruppe fehlt, und Aldehyd-Moleküle bilden untereinander keine Wasserstoffbrücken."
               en: "The acid group is missing, and aldehyde molecules form no hydrogen bonds with each other."
           - text:
-              de: "Butan, CH₃CH₂CH₂CH₃"
-              en: "butane, CH₃CH₂CH₂CH₃"
+              de: "Butan-1-ol, CH₃CH₂CH₂CH₂OH"
+              en: "butan-1-ol, CH₃CH₂CH₂CH₂OH"
             correct: false
             info:
-              de: "Ohne O-Atom mischt sich der Stoff kaum mit Wasser."
-              en: "Without an O atom the substance hardly mixes with water."
+              de: "Ein Alkohol lässt Natron nicht sprudeln und siedet nicht höher als er selbst."
+              en: "An alcohol does not make baking soda fizz and does not boil higher than itself."
           - text:
               de: "Butansäure, CH₃CH₂CH₂COOH"
               en: "butanoic acid, CH₃CH₂CH₂COOH"
@@ -396,8 +434,8 @@ blocks:
               de: "Säure-Gruppe, kurze Kette und Paare aus zwei Molekülen passen zu allen drei Befunden."
               en: "Acid group, short chain and pairs of two molecules fit all three findings."
           - text:
-              de: "Decansäure, eine Säure mit langer Kette"
-              en: "decanoic acid, an acid with a long chain"
+              de: "Propansäure, CH₃CH₂COOH"
+              en: "propanoic acid, CH₃CH₂COOH"
             correct: false
             info:
               de: "Vergleiche die Zahl der C-Atome mit der Angabe."

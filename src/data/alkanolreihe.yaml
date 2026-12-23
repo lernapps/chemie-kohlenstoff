@@ -139,3 +139,23 @@
   falle:
     de: Nonan-1-ol
     en: Nonan-1-ol
+- k: 1
+  start:
+    de: Methanol
+    en: methanol
+  ziel:
+    de: Ethanol
+    en: Ethanol
+  falle:
+    de: Methanol
+    en: Methanol
+- k: 3
+  start:
+    de: Methanol
+    en: methanol
+  ziel:
+    de: Butan-1-ol
+    en: Butan-1-ol
+  falle:
+    de: Propan-1-ol
+    en: Propan-1-ol

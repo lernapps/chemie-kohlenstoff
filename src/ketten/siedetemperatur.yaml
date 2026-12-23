@@ -33,6 +33,20 @@ blocks:
       - type: vue-component
         component: VersuchAnzeige
         props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Welche Flüssigkeit siedet im Wasser mit 45 °C?"
+              en: "Guess first: which liquid boils in water at 45 °C?"
+            optionen:
+              - de: Pentan und Heptan
+                en: Pentane and heptane
+              - de: Nur Heptan (längere Kette)
+                en: Only heptane (longer chain)
+              - de: Nur Pentan (kürzere Kette)
+                en: Only pentane (shorter chain)
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
           gefaess: becherglas
           geraete:
             - thermometer
@@ -226,13 +240,13 @@ blocks:
               en: °C
             wasserGut:
               de: gut
-              en: well
+              en: good
             wasserMaessig:
               de: mäßig
-              en: moderately
+              en: moderate
             wasserKaum:
               de: kaum
-              en: hardly
+              en: poor
             status:
               de: "{name}: {formel}"
               en: "{name}: {formel}"
@@ -311,7 +325,7 @@ blocks:
               data: kalt
         task:
           text:
-            de: Es hat {{k.t}} °C. Welches ist das kürzeste unverzweigte Alkan, das noch nicht siedet? Nutze die Leiter.
+            de: Es sind {{k.t}} °C. Welches ist das kürzeste unverzweigte Alkan, das noch nicht siedet? Nutze die Leiter.
             en: It is {{k.t}} °C. Which is the shortest unbranched alkane that does not yet boil? Use the ladder.
         answer:
           value: k.name
@@ -345,66 +359,65 @@ blocks:
         hint:
           de: Suche den ersten Punkt, dessen Wert über der Temperatur liegt.
           en: Find the first dot whose value is above the temperature.
-      - type: generated
+      - type: ordering
         id: reihenfolge-neu
-        given:
-          a:
-            pick: 4
-            distinct: true
-            from:
-              data: sieden
-        task:
-          text:
-            de: Ordne diese vier Alkane nach der Siedetemperatur, die niedrigste zuerst.
-            en: Order these four alkanes by boiling temperature, lowest first.
-        answer:
-          value: map(sortBy(a, siede), name)
-          compare: order
-        mistakes:
-          - value: reverse(map(sortBy(a, siede), name))
-            message:
-              de: "Deine Reihenfolge läuft verkehrt herum: Gesucht ist die niedrigste Siedetemperatur zuerst."
-              en: "Your order runs the wrong way: the lowest boiling temperature comes first."
+        text:
+          de: Vier Alkane in Kurzschreibweise. Ordne nach der Siedetemperatur, die niedrigste zuerst.
+          en: Four alkanes in short notation. Order by boiling temperature, lowest first.
+        items:
+          - de: CH₃–C(CH₃)₂–CH₂–CH₃
+            en: CH₃–C(CH₃)₂–CH₂–CH₃
+          - de: CH₃–CH(CH₃)–CH₂–CH₂–CH₃
+            en: CH₃–CH(CH₃)–CH₂–CH₂–CH₃
+          - de: CH₃–(CH₂)₄–CH₃
+            en: CH₃–(CH₂)₄–CH₃
+          - de: CH₃–(CH₂)₆–CH₃
+            en: CH₃–(CH₂)₆–CH₃
+        explanation:
+          de: "Die ersten drei haben je sechs C-Atome: Je mehr Zweige, desto tiefer. Die vierte Kette hat acht C-Atome
+            und siedet am höchsten."
+          en: "The first three have six C atoms each: the more branches, the lower. The fourth chain has eight C atoms
+            and boils highest."
         hint:
-          de: Der Name verrät die Kettenlänge.
-          en: The name tells the chain length.
+          de: Zähle zuerst alle C-Atome jeder Formel. Vergleiche bei gleicher Zahl, wie verzweigt die Moleküle sind.
+          en: First count all C atoms of each formula. For equal numbers compare how branched the molecules are.
       - type: single-choice
         id: sieden-bindung
         text:
-          de: Octan siedet. Was passiert mit den Teilchen?
-          en: Octane boils. What happens to the particles?
+          de: Ein Gemisch aus Pentan und Decan wird sanft erwärmt. Zuerst verdampft vor allem Pentan. Warum?
+          en: A mixture of pentane and decane is gently heated. Mainly pentane evaporates first. Why?
         options:
           - text:
-              de: Die Ketten zerbrechen in kürzere Stücke.
-              en: The chains break into shorter pieces.
+              de: Im Decan sind die C–C-Bindungen fester und brechen erst später.
+              en: In decane the C–C bonds are stronger and only break later.
             correct: false
             info:
-              de: Dann entstünden andere Stoffe. Beim Sieden bleibt es Octan.
-              en: Then other substances would form. After boiling it is still octane.
+              de: Zum Verdampfen muss keine Bindung im Molekül brechen.
+              en: No bond inside the molecule has to break for evaporation.
           - text:
-              de: Die Moleküle werden größer und leichter.
-              en: The molecules get bigger and lighter.
+              de: Pentan-Moleküle zerfallen beim Erwärmen leichter in kleine Gasteilchen.
+              en: Pentane molecules break up into small gas particles more easily on heating.
+            correct: false
+            info:
+              de: Dann entstünden andere Stoffe. Im Gas sind weiter ganze Moleküle.
+              en: Then other substances would form. The gas still holds whole molecules.
+          - text:
+              de: Pentan-Moleküle berühren sich auf kleinerer Fläche und trennen sich leichter.
+              en: Pentane molecules touch over a smaller area and separate more easily.
+            correct: true
+            info:
+              de: Die kürzere Kette zieht schwächer an.
+              en: The shorter chain attracts more weakly.
+          - text:
+              de: Decan-Moleküle werden beim Erwärmen größer und sinken deshalb nach unten.
+              en: Decane molecules grow on heating and therefore sink to the bottom.
             correct: false
             info:
               de: Teilchen wachsen beim Erwärmen nicht.
               en: Particles do not grow when heated.
-          - text:
-              de: Die H-Atome lösen sich von den C-Atomen.
-              en: The H atoms come off the C atoms.
-            correct: false
-            info:
-              de: C–H-Bindungen sind viel fester als die Anziehung zwischen Molekülen.
-              en: C–H bonds are much stronger than the attraction between molecules.
-          - text:
-              de: Ganze Moleküle entfernen sich voneinander.
-              en: Whole molecules move away from each other.
-            correct: true
-            info:
-              de: Überwunden wird nur die Anziehung zwischen den Molekülen.
-              en: Only the attraction between the molecules is overcome.
         explanation:
-          de: Sieden ist eine Zustandsänderung, die Moleküle bleiben gleich.
-          en: Boiling is a change of state, the molecules stay the same.
+          de: Die Moleküle bleiben ganz. Es trennen sich zuerst die, die sich am schwächsten anziehen.
+          en: The molecules stay whole. Those that attract each other least separate first.
       - type: single-choice
         id: winterflasche
         text:
@@ -423,8 +436,8 @@ blocks:
               en: At this temperature butane has frozen.
             correct: false
             info:
-              de: "Im Kocher hört man es noch schwappen: Es ist flüssig, nur verdampft es nicht."
-              en: "You can still hear it slosh in the can: it is liquid, it just does not evaporate."
+              de: "Die Leiter zeigt, wann ein Stoff siedet, nicht wann er gefriert. Schüttle die Kartusche in Gedanken: Was hörst du?"
+              en: "The ladder shows when a substance boils, not when it freezes. Imagine shaking the can: what do you hear?"
           - text:
               de: Propan hat die stärkere Anziehung zwischen den Molekülen.
               en: Propane has the stronger attraction between its molecules.

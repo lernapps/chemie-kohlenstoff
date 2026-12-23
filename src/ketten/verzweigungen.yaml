@@ -29,6 +29,20 @@ blocks:
       - type: vue-component
         component: VersuchAnzeige
         props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Zwei Gase mit derselben Summenformel kommen in ein Bad von −5 °C. Was passiert?"
+              en: "Guess first: two gases with the same molecular formula go into a bath at −5 °C. What happens?"
+            optionen:
+              - de: Beide sieden
+                en: Both boil
+              - de: Nur eines siedet
+                en: Only one boils
+              - de: Keines siedet
+                en: Neither boils
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
           gefaess: becherglas
           geraete:
             - thermometer
@@ -113,10 +127,10 @@ blocks:
                 thermometer: -5
           deutung:
             de:
-              "So erklärst du es: Gas A ist Butan, Gas B ist Isobutan (2-Methylpropan). Eine Analyse ergibt für beide C₄H₁₀. Trotzdem
+              "So erklärst du es: Gas A ist Butan, Gas B ist Isobutan (2-Methylpropan). Eine Untersuchung im Labor ergibt für beide C₄H₁₀. Trotzdem
               sind es zwei Stoffe. Die Atome müssen also verschieden verbunden sein."
             en:
-              "How you explain it: gas A is butane, gas B is isobutane (2-methylpropane). Analysis gives C₄H₁₀ for both. Still they
+              "How you explain it: gas A is butane, gas B is isobutane (2-methylpropane). A laboratory test gives C₄H₁₀ for both. Still they
               are two substances. So the atoms must be connected differently."
         nojs:
           de: "Bild: Zwei bei −20 °C verflüssigte Gase stehen in einem Bad von −5 °C. Gas A bleibt ruhig, Gas B siedet. So erklärst du es: A ist Butan, B ist Isobutan (2-Methylpropan). Beide haben die Summenformel C₄H₁₀, ihre Moleküle sind aber verschieden gebaut."
@@ -222,13 +236,13 @@ blocks:
               en: °C
             wasserGut:
               de: gut
-              en: well
+              en: good
             wasserMaessig:
               de: mäßig
-              en: moderately
+              en: moderate
             wasserKaum:
               de: kaum
-              en: hardly
+              en: poor
             status:
               de: "{name}: {formel}"
               en: "{name}: {formel}"
@@ -269,7 +283,17 @@ blocks:
 
             - CH₃–C(CH₃)₂–CH₃: (CH₃)₂ heißt **zwei** Zweige CH₃ am selben C-Atom.
 
-            - CH₃–CH(CH₂–CH₃)–CH₃: Der Zweig hat zwei C-Atome. Prüfe, ob die längste Kette durch ihn läuft."
+            - CH₃–CH(CH₂–CH₃)–CH₃: Der Zweig hat zwei C-Atome. Prüfe, ob die längste Kette durch ihn läuft.
+
+
+            **Beispiel:** CH₃–CH₂–CH₂–CH₂–CH(CH₃)–CH₃
+
+
+            1. Die längste Kette hat sechs C-Atome: Stammname Hexan.
+
+            2. Von rechts gezählt sitzt der Zweig an C2, von links an C5. Es gilt die kleinere Zahl.
+
+            3. Der Name ist 2-Methylhexan."
           en: "How to name:
 
 
@@ -287,56 +311,23 @@ blocks:
 
             - CH₃–C(CH₃)₂–CH₃: (CH₃)₂ means **two** CH₃ branches on the same C atom.
 
-            - CH₃–CH(CH₂–CH₃)–CH₃: the branch has two C atoms. Check whether the longest chain runs through it."
+            - CH₃–CH(CH₂–CH₃)–CH₃: the branch has two C atoms. Check whether the longest chain runs through it.
+
+
+            **Example:** CH₃–CH₂–CH₂–CH₂–CH(CH₃)–CH₃
+
+
+            1. The longest chain has six C atoms: parent name hexane.
+
+            2. Counted from the right the branch is on C2, from the left on C5. The smaller number counts.
+
+            3. The name is 2-methylhexane."
   - type: section
     id: uebung
     title:
       de: Übung
       en: Practice
     blocks:
-      - type: generated
-        id: zweig-name
-        given:
-          v:
-            pick: 1
-            from:
-              data: verzweigt
-        task:
-          text:
-            de: "Wie heißt dieses Alkan? Suche zuerst die längste Kette.  \n**{{v.formel}}**"
-            en: "What is this alkane called? First find the longest chain.  \n**{{v.formel}}**"
-        answer:
-          value: v.name
-          compare:
-            choice:
-              - de: 2-Methylpropan
-                en: 2-Methylpropane
-              - de: 2-Methylbutan
-                en: 2-Methylbutane
-              - de: 2,2-Dimethylpropan
-                en: 2,2-Dimethylpropane
-              - de: 3-Methylpentan
-                en: 3-Methylpentane
-              - de: 2-Methylpentan
-                en: 2-Methylpentane
-              - de: 2,3-Dimethylbutan
-                en: 2,3-Dimethylbutane
-              - de: 2,2-Dimethylbutan
-                en: 2,2-Dimethylbutane
-              - de: 2,4-Dimethylpentan
-                en: 2,4-Dimethylpentane
-              - de: 3-Methylhexan
-                en: 3-Methylhexane
-              - de: 3,3-Dimethylpentan
-                en: 3,3-Dimethylpentane
-        mistakes:
-          - value: v.falle
-            message:
-              de: "Prüfe zwei Dinge: Wie lang ist die längste Kette, auch um die Ecke? Wie viele Zweige hängen wo?"
-              en: "Check two things: how long is the longest chain, also around corners? How many branches sit where?"
-        hint:
-          de: Eine Klammer kann zur längsten Kette gehören.
-          en: A bracket can belong to the longest chain.
       - type: generated
         id: isomer-gerade
         given:
@@ -422,6 +413,49 @@ blocks:
         explanation:
           de: Isomere haben dieselbe Zahl an C- und H-Atomen. Hexan ist C₆H₁₄.
           en: Isomers have the same number of C and H atoms. Hexane is C₆H₁₄.
+      - type: generated
+        id: zweig-name
+        given:
+          v:
+            pick: 1
+            from:
+              data: verzweigt
+        task:
+          text:
+            de: "Wie heißt dieses Alkan? Suche zuerst die längste Kette.  \n**{{v.formel}}**"
+            en: "What is this alkane called? First find the longest chain.  \n**{{v.formel}}**"
+        answer:
+          value: v.name
+          compare:
+            choice:
+              - de: 2-Methylpropan
+                en: 2-Methylpropane
+              - de: 2-Methylbutan
+                en: 2-Methylbutane
+              - de: 2,2-Dimethylpropan
+                en: 2,2-Dimethylpropane
+              - de: 3-Methylpentan
+                en: 3-Methylpentane
+              - de: 2-Methylpentan
+                en: 2-Methylpentane
+              - de: 2,3-Dimethylbutan
+                en: 2,3-Dimethylbutane
+              - de: 2,2-Dimethylbutan
+                en: 2,2-Dimethylbutane
+              - de: 2,4-Dimethylpentan
+                en: 2,4-Dimethylpentane
+              - de: 3-Methylhexan
+                en: 3-Methylhexane
+              - de: 3,3-Dimethylpentan
+                en: 3,3-Dimethylpentane
+        mistakes:
+          - value: v.falle
+            message:
+              de: "Prüfe zwei Dinge: Wie lang ist die längste Kette, auch um die Ecke? Wie viele Zweige hängen wo?"
+              en: "Check two things: how long is the longest chain, also around corners? How many branches sit where?"
+        hint:
+          de: Eine Klammer kann zur längsten Kette gehören.
+          en: A bracket can belong to the longest chain.
       - type: single-choice
         id: nummer-falsch
         text:

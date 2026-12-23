@@ -27,7 +27,36 @@ Neu: Komponente `MolekuelBaukasten`, Versuche mit `VersuchAnzeige` (C-02), Selbs
 - Antworten weniger an Form oder Name erratbar, Siedetemperatur-Reihen abwechslungsreicher, Englisch überarbeitet.
 - Nicht behoben: „Propansäu-re“ bricht bei 360 px um (Komponente der Laufzeit). Der vereinzelte 404 trat nicht wieder auf.
 
-Die Lernbarkeitsprüfung (Nachtrag 3) steht noch aus.
+## Lernbarkeitsprüfung (Nachtrag 3, `.vibe/lernpruefung.md`)
+
+Alle zehn Funde „muss vor dem Merge“ bearbeitet; die Nachprüfung der Stellen durch `fable` steht aus.
+
+1. `loeslich-ordnen`: je ein Stoff aus gut, mäßig, kaum; jede falsche Folge hat eine eigene Rückmeldung.
+2. `-COOH` bildet Wasserstoffbrücken: steht jetzt im Modell und im Merke vor `mischbar-neu`.
+3. Fünf Rückmeldungen nennen nur noch Fehler und Weg.
+4. Hinweise bzw. typische Fehler ergänzt (auch bei `netz-zuordnen`).
+5. `reihenfolge-neu`: Kurzschreibweisen mit Zweigen statt Namen (jetzt feste Reihenfolge, `data/sieden.yaml` entfällt); `atome-zaehlen` gestrichen.
+6. `verzweigungen` und `alkane` umgestellt, Beispiel zum Benennen im Merke.
+7. `alkohole`: neu `alkanol-formel` und `stellung-name` (Propan-2-ol im Merke), `hydroxid-fehler` mit Butan-1-ol; `kunststoffe`, `stoffklassen`, `kunststoffe-eigenschaften` umgestellt, `weich-werden` neu.
+8. `sieden-bindung`, `duroplast-grund`, `mia-saeure`, `warum-hoeher` an neuen Fällen.
+9. Alle neun Lernseiten: Vermutung vor dem Versuch (ohne Bewertung), neue Prop `vermutung` in `VersuchAnzeige`.
+10. Beobachtung und Deutung beim ersten Versuch erklärt.
+
+„Kann später“ miterledigt: 12 (`lang-kette-grund`), 13, 14, 15, 17, 19, 20, 21, 22.
+
+Nicht behoben:
+- 11 (Struktur bauen prüfen): der Baukasten gibt keine Antwort ab, dafür müsste die Komponente erweitert werden.
+- 16 (Dipol in der Wiederholung): kurze Wiederholung des Vorwissens zur Wasserstoffbrücke, bewusst belassen.
+- 18 (Zahlenfeld liest „80 H“ nicht): Laufzeit, nicht die App.
+- 23 (langer Gefahrenhinweis): Sicherheitsangaben bleiben vollständig.
+- 24 (Eigenschaften der Alkanale): kein Lernziel der Seiten, neuer Stoff wäre nötig.
+- `generated`-Auswahl- und Zahlenaufgaben: nur typische Fehler bekommen eine eigene Rückmeldung, sonst den allgemeinen Satz (Laufzeit).
+
+Außerdem: `test/generatoren.test.ts` schlug schon vor diesen Änderungen bei `alkanol-reihe` und `klasse-erkennen` fehl; behoben durch zusätzliche Datenzeilen.
+
+Ungeprüft nach den Änderungen: kein neuer Lernenden-Durchlauf, Selbsteinschätzung nicht durchgespielt; im Browser (360 px) nur je eine falsche Antwort pro Übung auf Deutsch, Englisch nur Vermutung und Seitenbreite. Die Kurzschreibweisen in `reihenfolge-neu` brechen bei 360 px um.
+
+**C-02 in `vorgaben` geändert** (nach d63e769, Stand 14f8988): die Beschriftung der Probe steht jetzt unter den Füßen (`bildMasse`, `FUSS_UNTEN`), sonst Formatierung. Noch nicht übernommen.
 
 ## Ungeprüft
 
@@ -49,6 +78,7 @@ Die Lernbarkeitsprüfung (Nachtrag 3) steht noch aus.
 Basis ist der nachgebesserte Stand aus `vorgaben` (d63e769: Gefahrzeichen schrumpfen nicht, GHS08 neu, `stand.stopfen`). Darauf:
 
 - Prop `deutung`: Erklärung erst nach dem letzten Schritt.
+- Prop `vermutung`: Frage mit Vermutungen vor dem Versuch, ohne Bewertung.
 - `gefaess: keins`: ohne Gefäß, für Gummi und Tropfen.
 - `inhalt.oben`/`obenFarbe` mit `texte.unten`/`obenName`: zweite Flüssigkeitsschicht mit Namen.
 - `inhalt.gummi`: gedehntes Gummiband.

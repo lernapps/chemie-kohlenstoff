@@ -83,3 +83,10 @@
   falle:
     de: Alkanol
     en: Alkanol
+- f: CH₃CH₂OH
+  klasse:
+    de: Alkanol
+    en: Alkanol
+  falle:
+    de: Alkan
+    en: Alkane

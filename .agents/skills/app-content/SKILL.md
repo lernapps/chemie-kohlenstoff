@@ -17,7 +17,7 @@ Seiten, Dateien und Übungs-IDs: Tabelle in `.vibe/plans/01-chemie-kohlenstoff.m
 
 ## Content structure
 
-Seite: Ziel („danach kannst du …“) → Versuch (`VersuchAnzeige`; „So erklärst du es“ steht in ihrer Prop `deutung` und erscheint erst nach dem letzten Schritt) → Modell (Baukasten: kleine Geschichte, „Das siehst du, das bedienst du“) → Merke → Abschnitt `uebung` → nächster Schritt. Abschnitts-IDs auf allen Seiten gleich: `versuch`, `modell`, `merke`, `uebung`. Wiederholungsseite (`recap`) je Kapitel, kurz, ohne Neues.
+Seite: Ziel („danach kannst du …“) → Versuch (`VersuchAnzeige`; vor den Schritten eine Vermutung in der Prop `vermutung`, ohne Bewertung; „So erklärst du es“ steht in ihrer Prop `deutung` und erscheint erst nach dem letzten Schritt) → Modell (Baukasten: kleine Geschichte, „Das siehst du, das bedienst du“) → Merke → Abschnitt `uebung` → nächster Schritt. Abschnitts-IDs auf allen Seiten gleich: `versuch`, `modell`, `merke`, `uebung`. Wiederholungsseite (`recap`) je Kapitel, kurz, ohne Neues.
 
 ## Terminology
 
@@ -56,3 +56,4 @@ Lernlandkarte; Stoffwerte aus `konzepte/daten/stoffe.yaml` (vor Nutzung an der Q
 - Zuordnungen: jede rechte Seite passt zu genau einer linken.
 - Versuchsbild zeigt, was der Satz sagt (wer siedet, wo die Blasen sind). Bei Kondensieren und Sieden die Temperaturen beider Stoffe prüfen.
 - Jeder Stoff im Versuch hat seine Gefahren aus einem geöffneten Sicherheitsdatenblatt.
+- Wiederholt eine `ordering`- oder `matching`-Übung falsch beantwortet nur den allgemeinen Satz, fehlt ein `hint`. Bei `generated` zählt nur `mistakes` (der `hint` steht nur hinter „Tipp“): `generated`-Reihenfolgen mit höchstens drei Einträgen und allen fünf falschen Folgen, sonst feste `ordering` mit `hint`.

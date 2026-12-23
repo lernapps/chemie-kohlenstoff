@@ -28,15 +28,37 @@ blocks:
             Moleküle) oder **Formel** (Schreibweise).
 
 
-            Dickflüssiges Paraffinöl ist ein klares, farbloses Öl. Was passiert, wenn man es mit Wasser schüttelt?"
+            Dickflüssiges Paraffinöl ist ein klares, farbloses Öl. Was passiert, wenn man es mit Wasser schüttelt?
+
+
+            **Beobachtung** ist, was du siehst, hörst oder riechst. Die **Deutung** erklärt es („So erklärst du es“).
+            Die **Dichte** sagt, wie schwer ein Stoff bei gleichem Volumen ist."
           en: "Each picture says what it is about: **Substance** (what you can see and touch), **Particle** (atoms,
             molecules) or **Formula** (the notation).
 
 
-            Thick (viscous) paraffin oil is a clear, colourless oil. What happens if you shake it with water?"
+            Thick (viscous) paraffin oil is a clear, colourless oil. What happens if you shake it with water?
+
+
+            An **observation** is what you see, hear or smell. The **interpretation** explains it (“How you explain it”).
+            **Density** says how heavy a substance is for the same volume."
       - type: vue-component
         component: VersuchAnzeige
         props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Was siehst du nach dem Schütteln und Warten?"
+              en: "Guess first: what will you see after shaking and waiting?"
+            optionen:
+              - de: Eine einzige Flüssigkeit
+                en: A single liquid
+              - de: Wieder zwei Schichten
+                en: Two layers again
+              - de: Das Öl ist verschwunden
+                en: The oil has disappeared
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
           gefaess: reagenzglas
           geraete: []
           sicherheit:
@@ -239,13 +261,13 @@ blocks:
               en: °C
             wasserGut:
               de: gut
-              en: well
+              en: good
             wasserMaessig:
               de: mäßig
-              en: moderately
+              en: moderate
             wasserKaum:
               de: kaum
-              en: hardly
+              en: poor
             status:
               de: "{name}: {formel}"
               en: "{name}: {formel}"
@@ -405,43 +427,6 @@ blocks:
         explanation:
           de: Eine Beobachtung nennt, was die Sinne wahrnehmen. Dichte und Moleküle gehören zur Erklärung.
           en: An observation names what the senses notice. Density and molecules belong to the explanation.
-      - type: single-choice
-        id: fehler-formel
-        text:
-          de: Sam rechnet für das Alkan mit 16 C-Atomen C₁₆H₃₂. Was hat Sam übersehen?
-          en: For the alkane with 16 C atoms Sam gets C₁₆H₃₂. What did Sam miss?
-        options:
-          - text:
-              de: Die C-Atome in der Mitte tragen je drei H-Atome.
-              en: The C atoms in the middle carry three H atoms each.
-            correct: false
-            info:
-              de: In der Mitte sind schon zwei Bindungen für C-Nachbarn belegt.
-              en: In the middle two bonds are already taken by C neighbours.
-          - text:
-              de: Ab elf C-Atomen gilt eine andere Regel.
-              en: From eleven C atoms on a different rule applies.
-            correct: false
-            info:
-              de: Die homologe Reihe geht mit derselben Gruppe CH₂ weiter.
-              en: The homologous series goes on with the same group CH₂.
-          - text:
-              de: Die beiden Atome am Ende der Kette tragen je ein H mehr.
-              en: The two atoms at the chain ends carry one H more each.
-            correct: true
-            info:
-              de: An einem Ende gibt es nur einen C-Nachbarn.
-              en: At an end there is only one C neighbour.
-          - text:
-              de: Jede Bindung zwischen zwei C-Atomen trägt noch ein H.
-              en: Every bond between two C atoms carries another H.
-            correct: false
-            info:
-              de: Ein H-Atom hat nur eine Bindung und sitzt an einem C-Atom.
-              en: An H atom has only one bond and sits on one C atom.
-        explanation:
-          de: Sam hat nur 2 · 16 gerechnet. Die Enden haben Platz für ein H mehr.
-          en: Sam only worked out 2 · 16. The ends have room for one more H.
       - type: generated
         id: name-kette
         given:
@@ -601,6 +586,43 @@ blocks:
           - de: '$2 \cdot {{n}}$ H-Atome an den {{n}} C-Atomen, dazu je eines an beiden Enden: $2 \cdot {{n}} + 2 = {{answer}}$.'
             en: '$2 \cdot {{n}}$ H atoms on the {{n}} C atoms, plus one at each of the two ends: $2 \cdot {{n}} + 2 =
               {{answer}}$.'
+      - type: single-choice
+        id: fehler-formel
+        text:
+          de: Sam rechnet für das Alkan mit 16 C-Atomen C₁₆H₃₂. Was hat Sam übersehen?
+          en: For the alkane with 16 C atoms Sam gets C₁₆H₃₂. What did Sam miss?
+        options:
+          - text:
+              de: Die C-Atome in der Mitte tragen je drei H-Atome.
+              en: The C atoms in the middle carry three H atoms each.
+            correct: false
+            info:
+              de: In der Mitte sind schon zwei Bindungen für C-Nachbarn belegt.
+              en: In the middle two bonds are already taken by C neighbours.
+          - text:
+              de: Ab elf C-Atomen gilt eine andere Regel.
+              en: From eleven C atoms on a different rule applies.
+            correct: false
+            info:
+              de: Die homologe Reihe geht mit derselben Gruppe CH₂ weiter.
+              en: The homologous series goes on with the same group CH₂.
+          - text:
+              de: Die beiden Atome am Ende der Kette tragen je ein H mehr.
+              en: The two atoms at the chain ends carry one H more each.
+            correct: true
+            info:
+              de: An einem Ende gibt es nur einen C-Nachbarn.
+              en: At an end there is only one C neighbour.
+          - text:
+              de: Jede Bindung zwischen zwei C-Atomen trägt noch ein H.
+              en: Every bond between two C atoms carries another H.
+            correct: false
+            info:
+              de: Ein H-Atom hat nur eine Bindung und sitzt an einem C-Atom.
+              en: An H atom has only one bond and sits on one C atom.
+        explanation:
+          de: Sam hat nur 2 · 16 gerechnet. Die Enden haben Platz für ein H mehr.
+          en: Sam only worked out 2 · 16. The ends have room for one more H.
       - type: generated
         id: c-atome
         given:

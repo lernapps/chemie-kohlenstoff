@@ -31,6 +31,20 @@ blocks:
       - type: vue-component
         component: VersuchAnzeige
         props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Du dehnst ein Gummi und lässt ein Ende langsam zurück. Wie ist es danach?"
+              en: "Guess first: you stretch a rubber band and slowly let one end back. What is it like afterwards?"
+            optionen:
+              - de: Länger als vorher
+                en: Longer than before
+              - de: So kurz wie vorher
+                en: As short as before
+              - de: Kürzer als vorher
+                en: Shorter than before
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
           gefaess: keins
           geraete: []
           sicherheit: []
@@ -91,9 +105,15 @@ blocks:
       - type: text
         text:
           de: "Die drei Bilder zeigen Ausschnitte: Jede Wellenlinie ist eine lange Kette, jeder rote Strich eine Bindung
-            **zwischen** zwei Ketten, eine **Brücke**. Vergleiche, wie viele Brücken jedes Bild hat."
+            **zwischen** zwei Ketten, eine **Brücke**. Vergleiche, wie viele Brücken jedes Bild hat.
+
+
+            Ketten mit Brücken heißen **vernetzt**: **engmaschig** bei vielen Brücken, **weitmaschig** bei wenigen."
           en: "The three pictures show sections: each wavy line is a long chain, each red stroke a bond **between**
-            two chains, a **bridge**. Compare how many bridges each picture has."
+            two chains, a **bridge**. Compare how many bridges each picture has.
+
+
+            Chains with bridges are called **cross-linked**: **closely** with many bridges, **loosely** with few."
       - type: figure
         image:
           de: images/ketten-netze-de.svg
@@ -213,6 +233,9 @@ blocks:
         explanation:
           de: Je mehr Brücken, desto weniger können die Ketten aneinander vorbei.
           en: The more bridges, the less the chains can slide past each other.
+        hint:
+          de: Wie viele Brücken hat jedes Bild?
+          en: How many bridges does each picture have?
       - type: generated
         id: bau-waehlen
         given:
@@ -251,12 +274,12 @@ blocks:
           en: A recycling yard wants to reshape parts by melting. Which are suitable?
         options:
           - text:
-              de: ein Teil, das beim Erhitzen hart bleibt und verkohlt
-              en: a part that stays hard when heated and chars
+              de: ein alter Lichtschalter, der auch bei Hitze seine Form behielt
+              en: an old light switch that kept its shape even when hot
             correct: false
             info:
-              de: Vernetzte Ketten können nicht aneinander vorbei.
-              en: Cross-linked chains cannot slide past each other.
+              de: "Formstabil bei Hitze: Die Ketten können nicht vorbeigleiten."
+              en: "Keeps its shape when hot: the chains cannot slide."
           - text:
               de: Folie aus Polyethen
               en: film made of polyethene
@@ -284,77 +307,81 @@ blocks:
       - type: single-choice
         id: duroplast-grund
         text:
-          de: Warum wird ein Duroplast beim Erhitzen nicht weich?
-          en: Why does a thermoset not soften when heated?
+          de:
+            "Ali will den Duroplast-Griff einer Pfanne biegen wie ein Kunststoffrohr und sagt: „Ich muss nur noch stärker
+            erhitzen.“ Was passiert?"
+          en:
+            "Ali wants to bend the thermoset handle of a pan like a plastic pipe and says: “I just have to heat it more.”
+            What happens?"
         options:
           - text:
-              de: Brücken aus echten Bindungen halten die Ketten fest.
-              en: Bridges of real bonds hold the chains in place.
+              de: Die Brücken werden bei genug Wärme weich, und der Griff lässt sich biegen.
+              en: With enough heat the bridges soften and the handle can be bent.
+            correct: false
+            info:
+              de: Brücken sind keine schwache Anziehung.
+              en: Bridges are not a weak attraction.
+          - text:
+              de: Die Ketten gleiten ab einer höheren Temperatur so wie beim Rohr.
+              en: From a higher temperature the chains slide just as in the pipe.
+            correct: false
+            info:
+              de: Vergleiche Bild 1 mit Bild 3.
+              en: Compare picture 1 with picture 3.
+          - text:
+              de: "Bevor Ketten gleiten können, müssten Bindungen brechen: Der Griff zersetzt sich."
+              en: "Before chains could slide, bonds would have to break: the handle decomposes."
             correct: true
             info:
-              de: Die Ketten bleiben an ihrem Platz.
-              en: The chains stay in place.
+              de: Die Brücken sind echte Bindungen.
+              en: The bridges are real bonds.
           - text:
-              de: Seine Atome sind größer und bewegen sich deshalb kaum.
-              en: Its atoms are bigger and therefore hardly move.
+              de: Die Atome werden größer und drücken die Brücken auseinander, bis er nachgibt.
+              en: The atoms grow and push the bridges apart until it gives way.
             correct: false
             info:
-              de: Die Atome sind gleich groß. Der Unterschied ist die Vernetzung.
-              en: The atoms are the same size. The difference is the cross-linking.
-          - text:
-              de: Seine sehr kurzen Moleküle verhaken sich besonders fest.
-              en: Its very short molecules hook together very tightly.
-            correct: false
-            info:
-              de: Kurze Moleküle schmelzen leicht.
-              en: Short molecules melt easily.
-          - text:
-              de: Ohne Kohlenstoffketten kann nichts aneinander vorbeigleiten.
-              en: Without carbon chains nothing can slide past anything.
-            correct: false
-            info:
-              de: Auch Duroplaste haben Kohlenstoffketten.
-              en: Thermosets have carbon chains too.
+              de: Teilchen wachsen beim Erwärmen nicht.
+              en: Particles do not grow when heated.
         explanation:
-          de: Um die Ketten zu trennen, müssten Bindungen brechen, und dann zersetzt sich der Stoff.
-          en: To separate the chains, bonds would have to break, and then the substance decomposes.
-      - type: multiple-choice
-        id: kapitel-neues-alkan
+          de: Stärkeres Erhitzen zerstört einen Duroplast.
+          en: Heating more destroys a thermoset.
+      - type: single-choice
+        id: kapitel-zwei-proben
         text:
-          de: "Knobeln zum ganzen Kapitel: Welche Sätze stimmen für CH₃–C(CH₃)₂–CH₂–CH₃?"
-          en: "A challenge on the whole chapter: which sentences are true for CH₃–C(CH₃)₂–CH₂–CH₃?"
+          de: "Probe X wird bei Hitze weich und lässt sich neu formen. Probe Y bleibt hart und verkohlt schließlich. Welche Erklärung passt zu beiden?"
+          en: "Sample X softens when hot and can be reshaped. Sample Y stays hard and finally chars. Which explanation fits both?"
         options:
           - text:
-              de: "Er ist ein Isomer von Hexan."
-              en: "It is an isomer of hexane."
-            correct: true
-            info:
-              de: "Zähle alle C-Atome: längste Kette und Zweige."
-              en: "Count all C atoms: longest chain and branches."
-          - text:
-              de: "Seine längste Kette hat sechs C-Atome."
-              en: "Its longest chain has six C atoms."
+              de: "X hat kurze Ketten mit starken Bindungen, Y lange Ketten mit schwachen Bindungen."
+              en: "X has short chains with strong bonds, Y long chains with weak bonds."
             correct: false
             info:
-              de: "Die CH₃ in Klammern hängen seitlich."
-              en: "The CH₃ in brackets hang sideways."
+              de: "Kurze Ketten ergäben dünnflüssiges Wachs."
+              en: "Short chains would give runny wax."
           - text:
-              de: "Er siedet tiefer als Hexan."
-              en: "It boils lower than hexane."
+              de: "X hat keine Brücken, bei Y halten viele Brücken die Ketten fest, bis Bindungen brechen."
+              en: "X has no bridges, in Y many bridges hold the chains until bonds break."
             correct: true
             info:
-              de: "Kompakte Moleküle berühren sich weniger."
-              en: "Compact molecules touch each other less."
+              de: "Brücken sind echte Bindungen: Verkohlen heißt, der Stoff zersetzt sich."
+              en: "Bridges are real bonds: charring means the substance decomposes."
           - text:
-              de: "Er siedet tiefer, weil seine C–C-Bindungen leichter brechen."
-              en: "It boils lower because its C–C bonds break more easily."
+              de: "Bei X schmelzen die Atome, bei Y sind die Atome hitzefest."
+              en: "In X the atoms melt, in Y the atoms resist heat."
             correct: false
             info:
-              de: "Beim Sieden bricht keine Bindung im Molekül."
-              en: "No bond inside the molecule breaks on boiling."
+              de: "Atome schmelzen nicht. Schmelzen ist eine Eigenschaft des Stoffs."
+              en: "Atoms do not melt. Melting is a property of the substance."
+          - text:
+              de: "In X ist Luft zwischen den Ketten, in Y nicht."
+              en: "X has air between its chains, Y does not."
+            correct: false
+            info:
+              de: "Zwischen den Teilchen ist keine Luft, die etwas weich macht."
+              en: "There is no air between particles that makes anything soft."
         explanation:
-          de: "Erst die Kette finden, dann zählen, dann über die Berührungsfläche nachdenken."
-          en: "First find the chain, then count, then think about the contact area."
+          de: "Vom Verhalten schließt du auf den Bau."
+          en: "From the behaviour you infer the structure."
       - type: single-choice
         id: kapitel-neues-monomer
         text:
@@ -392,43 +419,43 @@ blocks:
         explanation:
           de: "Du kennst das Muster von Ethen und Propen: Es gilt auch für ein neues Monomer."
           en: "You know the pattern from ethene and propene: it holds for a new monomer too."
-      - type: single-choice
-        id: kapitel-zwei-proben
+      - type: multiple-choice
+        id: kapitel-neues-alkan
         text:
-          de: "Probe X wird bei Hitze weich und lässt sich neu formen. Probe Y bleibt hart und verkohlt schließlich. Welche Erklärung passt zu beiden?"
-          en: "Sample X softens when hot and can be reshaped. Sample Y stays hard and finally chars. Which explanation fits both?"
+          de: "Knobeln zum ganzen Kapitel: Welche Sätze stimmen für CH₃–C(CH₃)₂–CH₂–CH₃?"
+          en: "A challenge on the whole chapter: which sentences are true for CH₃–C(CH₃)₂–CH₂–CH₃?"
         options:
           - text:
-              de: "X hat kurze Ketten mit starken Bindungen, Y lange Ketten mit schwachen Bindungen."
-              en: "X has short chains with strong bonds, Y long chains with weak bonds."
-            correct: false
-            info:
-              de: "Entscheidend sind Bindungen zwischen den Ketten, nicht innerhalb."
-              en: "What matters are bonds between the chains, not inside them."
-          - text:
-              de: "X hat keine Brücken, bei Y halten viele Brücken die Ketten fest, bis Bindungen brechen."
-              en: "X has no bridges, in Y many bridges hold the chains until bonds break."
+              de: "Er ist ein Isomer von Hexan."
+              en: "It is an isomer of hexane."
             correct: true
             info:
-              de: "Brücken sind echte Bindungen: Verkohlen heißt, der Stoff zersetzt sich."
-              en: "Bridges are real bonds: charring means the substance decomposes."
+              de: "Zähle alle C-Atome: längste Kette und Zweige."
+              en: "Count all C atoms: longest chain and branches."
           - text:
-              de: "Bei X schmelzen die Atome, bei Y sind die Atome hitzefest."
-              en: "In X the atoms melt, in Y the atoms resist heat."
+              de: "Seine längste Kette hat sechs C-Atome."
+              en: "Its longest chain has six C atoms."
             correct: false
             info:
-              de: "Atome schmelzen nicht. Schmelzen ist eine Eigenschaft des Stoffs."
-              en: "Atoms do not melt. Melting is a property of the substance."
+              de: "Die CH₃ in Klammern hängen seitlich."
+              en: "The CH₃ in brackets hang sideways."
           - text:
-              de: "In X ist Luft zwischen den Ketten, in Y nicht."
-              en: "X has air between its chains, Y does not."
+              de: "Er siedet tiefer als Hexan."
+              en: "It boils lower than hexane."
+            correct: true
+            info:
+              de: "Kompakte Moleküle berühren sich weniger."
+              en: "Compact molecules touch each other less."
+          - text:
+              de: "Er siedet tiefer, weil seine C–C-Bindungen leichter brechen."
+              en: "It boils lower because its C–C bonds break more easily."
             correct: false
             info:
-              de: "Zwischen den Teilchen ist keine Luft, die etwas weich macht."
-              en: "There is no air between particles that makes anything soft."
+              de: "Beim Sieden bricht keine Bindung im Molekül."
+              en: "No bond inside the molecule breaks on boiling."
         explanation:
-          de: "Vom Verhalten schließt du auf den Bau."
-          en: "From the behaviour you infer the structure."
+          de: "Erst die Kette finden, dann zählen, dann über die Berührungsfläche nachdenken."
+          en: "First find the chain, then count, then think about the contact area."
       - type: text
         text:
           de: "Das war Kapitel 1. Als Nächstes: Was ändert ein Sauerstoff-Atom am Kettenende?"

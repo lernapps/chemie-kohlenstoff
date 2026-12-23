@@ -1,7 +1,5 @@
 # Nach Siedetemperatur geordnet (Werte siehe molekuele.yaml). Kette und Gruppe wachsen nie gegenläufig.
 - folge:
-    - de: Ethan
-      en: Ethane
     - de: Pentan
       en: Pentane
     - de: Pentan-1-ol
@@ -11,8 +9,6 @@
 - folge:
     - de: Propan
       en: Propane
-    - de: Propan-1-ol
-      en: Propan-1-ol
     - de: Hexan-1-ol
       en: Hexan-1-ol
     - de: Hexansäure
@@ -20,8 +16,6 @@
 - folge:
     - de: Methan
       en: Methane
-    - de: Butan
-      en: Butane
     - de: Heptan
       en: Heptane
     - de: Heptan-1-ol
@@ -29,15 +23,11 @@
 - folge:
     - de: Methanol
       en: Methanol
-    - de: Butan-1-ol
-      en: Butan-1-ol
     - de: Butansäure
       en: Butanoic acid
     - de: Hexansäure
       en: Hexanoic acid
 - folge:
-    - de: Ethan
-      en: Ethane
     - de: Ethanol
       en: Ethanol
     - de: Ethansäure (Essigsäure)
@@ -49,15 +39,11 @@
       en: Propane
     - de: Hexan
       en: Hexane
-    - de: Nonan
-      en: Nonane
     - de: Nonansäure
       en: Nonanoic acid
 - folge:
     - de: Methan
       en: Methane
-    - de: Methanol
-      en: Methanol
     - de: Pentan-1-ol
       en: Pentan-1-ol
     - de: Octan-1-ol
@@ -69,13 +55,9 @@
       en: Butan-1-ol
     - de: Heptan-1-ol
       en: Heptan-1-ol
-    - de: Octansäure
-      en: Octanoic acid
 - folge:
     - de: Ethanol
       en: Ethanol
-    - de: Ethansäure (Essigsäure)
-      en: Ethanoic acid (acetic acid)
     - de: Butansäure
       en: Butanoic acid
     - de: Heptansäure
@@ -83,8 +65,6 @@
 - folge:
     - de: Ethan
       en: Ethane
-    - de: Propan
-      en: Propane
     - de: Butan-1-ol
       en: Butan-1-ol
     - de: Pentansäure
@@ -94,8 +74,6 @@
       en: Pentane
     - de: Octan
       en: Octane
-    - de: Octan-1-ol
-      en: Octan-1-ol
     - de: Octansäure
       en: Octanoic acid
 - folge:
@@ -103,13 +81,9 @@
       en: Methane
     - de: Methansäure (Ameisensäure)
       en: Methanoic acid (formic acid)
-    - de: Propansäure
-      en: Propanoic acid
     - de: Hexansäure
       en: Hexanoic acid
 - folge:
-    - de: Hexan
-      en: Hexane
     - de: Hexan-1-ol
       en: Hexan-1-ol
     - de: Hexansäure
@@ -119,8 +93,6 @@
 - folge:
     - de: Methan
       en: Methane
-    - de: Ethan
-      en: Ethane
     - de: Propan-1-ol
       en: Propan-1-ol
     - de: Hexan-1-ol

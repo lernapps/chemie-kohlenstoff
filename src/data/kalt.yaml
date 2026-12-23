@@ -1,19 +1,19 @@
 # Bei t Grad: das kürzeste unverzweigte Alkan, dessen Siedetemperatur darüber liegt.
-- t: -120
+- t: "−120"
   name:
     de: Ethan
     en: Ethane
   davor:
     de: Methan
     en: Methane
-- t: -60
+- t: "−60"
   name:
     de: Propan
     en: Propane
   davor:
     de: Ethan
     en: Ethane
-- t: -20
+- t: "−20"
   name:
     de: Butan
     en: Butane

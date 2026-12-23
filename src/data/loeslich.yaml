@@ -1,33 +1,106 @@
-# Reihenfolge der Löslichkeit in Wasser, kleiner rang = löst sich besser (Werte je Datensatz in molekuele.yaml, de.wikipedia).
-- name:
-    de: Butan-1-ol
-    en: Butan-1-ol
-  rang: 4
-- name:
-    de: Pentan-1-ol
-    en: Pentan-1-ol
-  rang: 5
-- name:
-    de: Hexan-1-ol
-    en: Hexan-1-ol
-  rang: 6
-- name:
-    de: Heptan-1-ol
-    en: Heptan-1-ol
-  rang: 7
-- name:
-    de: Octan-1-ol
-    en: Octan-1-ol
-  rang: 8
-- name:
-    de: Pentan
-    en: Pentane
-  rang: 20
-- name:
-    de: Hexan
-    en: Hexane
-  rang: 21
-- name:
-    de: Heptan
-    en: Heptane
-  rang: 22
+# Je Aufgabe ein Stoff je Stufe der Leiter (gut, mäßig, kaum), die beste Löslichkeit zuerst. Stufen: molekuele.yaml.
+- folge:
+    - de: Methanol
+      en: Methanol
+    - de: Butan-1-ol
+      en: Butan-1-ol
+    - de: Propan
+      en: Propane
+- folge:
+    - de: Methanol
+      en: Methanol
+    - de: Pentan-1-ol
+      en: Pentan-1-ol
+    - de: Butan
+      en: Butane
+- folge:
+    - de: Ethanol
+      en: Ethanol
+    - de: Hexan-1-ol
+      en: Hexan-1-ol
+    - de: Pentan
+      en: Pentane
+- folge:
+    - de: Ethanol
+      en: Ethanol
+    - de: Heptan-1-ol
+      en: Heptan-1-ol
+    - de: Hexan
+      en: Hexane
+- folge:
+    - de: Ethanol
+      en: Ethanol
+    - de: Butan-1-ol
+      en: Butan-1-ol
+    - de: Propan
+      en: Propane
+- folge:
+    - de: Propan-1-ol
+      en: Propan-1-ol
+    - de: Hexan-1-ol
+      en: Hexan-1-ol
+    - de: Butan
+      en: Butane
+- folge:
+    - de: Propan-1-ol
+      en: Propan-1-ol
+    - de: Heptan-1-ol
+      en: Heptan-1-ol
+    - de: Pentan
+      en: Pentane
+- folge:
+    - de: Propan-1-ol
+      en: Propan-1-ol
+    - de: Pentan-1-ol
+      en: Pentan-1-ol
+    - de: Butan
+      en: Butane
+- folge:
+    - de: Methanol
+      en: Methanol
+    - de: Hexan-1-ol
+      en: Hexan-1-ol
+    - de: Pentan
+      en: Pentane
+- folge:
+    - de: Methanol
+      en: Methanol
+    - de: Heptan-1-ol
+      en: Heptan-1-ol
+    - de: Hexan
+      en: Hexane
+- folge:
+    - de: Ethanol
+      en: Ethanol
+    - de: Pentan-1-ol
+      en: Pentan-1-ol
+    - de: Butan
+      en: Butane
+- folge:
+    - de: Propan-1-ol
+      en: Propan-1-ol
+    - de: Heptan-1-ol
+      en: Heptan-1-ol
+    - de: Hexan
+      en: Hexane
+- folge:
+    - de: Methanol
+      en: Methanol
+    - de: Butan-1-ol
+      en: Butan-1-ol
+    - de: Decan-1-ol
+      en: Decan-1-ol
+- folge:
+    - de: Ethanol
+      en: Ethanol
+    - de: Hexan-1-ol
+      en: Hexan-1-ol
+    - de: Octan-1-ol
+      en: Octan-1-ol
+- folge:
+    - de: Propan-1-ol
+      en: Propan-1-ol
+    - de: Pentan-1-ol
+      en: Pentan-1-ol
+    - de: Nonan-1-ol
+      en: Nonan-1-ol

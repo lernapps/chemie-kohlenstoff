@@ -18,20 +18,17 @@ export const naiv: Record<string, (a: Aufgabe) => number | string | string[]> = 
   "zweig-name": erste,
   "isomer-gerade": erste,
   "kalt-fluessig": erste,
-  // die Namen so lassen, wie sie dastehen
-  "reihenfolge-neu": (a) => (a.werte["a"] as { name: unknown }[]).map((e) => String(e.name)),
-  "atome-zaehlen": (a) => zahl(a, "n"),
   "monomere-zaehlen": (a) => zahl(a, "N") / 2,
   "bau-waehlen": erste,
   "alkanol-name": (a) => platz(a, Number(feld(a, "a", "k"))),
   "alkanol-reihe": (a) => platz(a, Number(feld(a, "r", "k"))),
   "klasse-erkennen": erste,
   "gruppen-name": erste,
-  // ohne die Seite: nach der Länge ordnen, die der Name verrät, oder die Namen so lassen
+  // ohne die Seite: nach der Länge ordnen, die der Name verrät
   "loeslich-ordnen": (a) => {
     const stamm = ["Meth", "Eth", "Prop", "But", "Pent", "Hex", "Hept", "Oct", "Non", "Dec"];
     const laenge = (n: string) => stamm.reduce((treffer, s, i) => (n.startsWith(s) ? i : treffer), -1);
-    return (a.werte["a"] as { name: unknown }[]).map((e) => String(e.name)).sort((x, y) => laenge(x) - laenge(y));
+    return [...(a.werte["r"] as { folge: string[] }).folge].sort((x, y) => laenge(x) - laenge(y));
   },
   "siede-vergleich": (a) => [...(a.werte["r"] as { folge: string[] }).folge].sort(),
 };

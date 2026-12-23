@@ -33,6 +33,20 @@ blocks:
       - type: vue-component
         component: VersuchAnzeige
         props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Ethanol und Paraffinöl kommen je in Wasser. Was siehst du?"
+              en: "Guess first: ethanol and paraffin oil are each added to water. What will you see?"
+            optionen:
+              - de: Nur Ethanol mischt sich
+                en: Only ethanol mixes
+              - de: Beide mischen sich
+                en: Both mix
+              - de: Keines mischt sich
+                en: Neither mixes
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
           gefaess: reagenzglas
           geraete: []
           sicherheit:
@@ -205,13 +219,13 @@ blocks:
               en: °C
             wasserGut:
               de: gut
-              en: well
+              en: good
             wasserMaessig:
               de: mäßig
-              en: moderately
+              en: moderate
             wasserKaum:
               de: kaum
-              en: hardly
+              en: poor
             status:
               de: "{name}: {formel}"
               en: "{name}: {formel}"
@@ -244,14 +258,16 @@ blocks:
         text:
           de:
             "Der Name ist der Alkanname mit der Endung **-ol**: Ethan wird Ethanol. Ab drei C-Atomen sagt eine Zahl, an welchem
-            C-Atom die Gruppe sitzt: In **Propan-1-ol** ist es das C-Atom am Ende.
+            C-Atom die Gruppe sitzt: In **Propan-1-ol** ist es das C-Atom am Ende, in **Propan-2-ol** das mittlere. Wie beim Zweig zählst du von dem
+            Ende, das die kleinere Zahl ergibt.
 
 
             Die OH-Gruppe ist **kein Hydroxid-Ion**. Sie ist fest an ein C-Atom gebunden und löst sich in Wasser nicht ab. Deshalb
             ist eine Ethanol-Lösung nicht alkalisch."
           en:
             "The name is the alkane name with the ending **-ol**: ethane becomes ethanol. From three C atoms on, a number
-            says which C atom carries the group: in **propan-1-ol** it is the C atom at the end.
+            says which C atom carries the group: in **propan-1-ol** it is the C atom at the end, in **propan-2-ol** the middle one. As with a branch, count from the
+            end that gives the smaller number.
 
 
             The OH group is **not a hydroxide ion**. It is firmly bonded to a C atom and does not come off in water. So an ethanol
@@ -283,12 +299,12 @@ blocks:
               de: Alkan-Kette mit -OH am Ende.
               en: An alkane chain with -OH at the end.
           - text:
-              de: CH₃CH₂CHO
-              en: CH₃CH₂CHO
+              de: CH₃CH₂CH₂Cl
+              en: CH₃CH₂CH₂Cl
             correct: false
             info:
-              de: "Hier sitzt am Ende eine andere Gruppe: CHO."
-              en: "Here a different group sits at the end: CHO."
+              de: "Am Ende sitzt hier ein Cl-Atom, keine OH-Gruppe."
+              en: "Here a Cl atom sits at the end, not an OH group."
           - text:
               de: CH₃(CH₂)₆OH
               en: CH₃(CH₂)₆OH
@@ -399,40 +415,117 @@ blocks:
       - type: single-choice
         id: hydroxid-fehler
         text:
-          de: "Kim sagt: „Ethanol hat OH, also ist es eine Base wie Natronlauge.“ Was stimmt?"
-          en: "Kim says: “Ethanol has OH, so it is a base like sodium hydroxide solution.” What is right?"
+          de: "Kim sagt: „Butan-1-ol hat OH. Also ist seine Lösung alkalisch wie Natronlauge.“ Was stimmt?"
+          en: "Kim says: “Butan-1-ol has OH. So its solution is alkaline like sodium hydroxide solution.” What is right?"
         options:
           - text:
-              de: Stimmt, beide geben Hydroxid-Ionen ab.
-              en: Right, both release hydroxide ions.
+              de: Stimmt, beide geben in Wasser Hydroxid-Ionen ab.
+              en: Right, both release hydroxide ions in water.
             correct: false
             info:
-              de: Beim Ethanol bleibt die Gruppe am C-Atom.
-              en: In ethanol the group stays on the C atom.
+              de: In Natronlauge schwimmen Hydroxid-Ionen frei. Schau nach, woran das OH beim Butan-1-ol hängt.
+              en: In sodium hydroxide solution hydroxide ions move freely. Check what the OH of butan-1-ol is attached to.
           - text:
-              de: Die OH-Gruppe im Ethanol ist an ein C-Atom gebunden und kein Ion.
-              en: The OH group in ethanol is bonded to a C atom and is not an ion.
+              de: Das OH ist fest an ein C-Atom gebunden und kein Ion.
+              en: The OH is firmly bonded to a C atom and is not an ion.
             correct: true
             info:
               de: Deshalb entstehen keine Hydroxid-Ionen.
               en: So no hydroxide ions form.
           - text:
-              de: Ethanol ist eine Säure, weil es O enthält.
-              en: Ethanol is an acid because it contains O.
+              de: Butan-1-ol ist eine Säure, weil es ein O-Atom enthält.
+              en: Butan-1-ol is an acid because it contains an O atom.
             correct: false
             info:
               de: Ein O-Atom allein macht keinen Stoff zur Säure.
               en: An O atom alone does not make a substance an acid.
           - text:
-              de: Ethanol enthält gar keine OH-Gruppe.
-              en: Ethanol has no OH group at all.
+              de: Butan-1-ol hat gar keine OH-Gruppe, das sagt nur der Name.
+              en: Butan-1-ol has no OH group at all, only the name says so.
             correct: false
             info:
-              de: "Schau im Baukasten: -OH ist da."
-              en: "Look at the building set: -OH is there."
+              de: Die Endung -ol steht für die OH-Gruppe. Baue das Molekül im Baukasten.
+              en: The ending -ol stands for the OH group. Build the molecule in the building set.
         explanation:
           de: Gleiche Buchstaben heißen nicht gleiche Teilchen.
           en: The same letters do not mean the same particles.
+      - type: single-choice
+        id: alkanol-formel
+        text:
+          de: Welche Summenformel hat Nonan-1-ol?
+          en: What is the molecular formula of nonan-1-ol?
+        options:
+          - text:
+              de: C₉H₂₁O
+              en: C₉H₂₁O
+            correct: false
+            info:
+              de: Prüfe, was mit dem H-Atom am Kettenende und mit dem der OH-Gruppe geschieht.
+              en: Check what happens to the H atom at the chain end and to the one in the OH group.
+          - text:
+              de: C₉H₁₈O
+              en: C₉H₁₈O
+            correct: false
+            info:
+              de: Zähle zuerst die H-Atome des Alkans mit neun C-Atomen. Ändert der Tausch ihre Zahl?
+              en: First count the H atoms of the alkane with nine C atoms. Does the swap change their number?
+          - text:
+              de: C₉H₂₀O
+              en: C₉H₂₀O
+            correct: true
+            info:
+              de: Ein H geht weg, -OH bringt wieder eines mit.
+              en: One H leaves and -OH brings one back.
+          - text:
+              de: C₉H₁₉O
+              en: C₉H₁₉O
+            correct: false
+            info:
+              de: Die Gruppe -OH bringt selbst ein H-Atom mit.
+              en: The group -OH brings an H atom of its own.
+        explanation:
+          de: Aus Nonan C₉H₂₀ wird durch den Tausch von H gegen -OH C₉H₂₀O.
+          en: Swapping one H of nonane C₉H₂₀ for -OH gives C₉H₂₀O.
+        hint:
+          de: Beginne beim Alkan gleicher Länge und tausche ein H gegen -OH.
+          en: Start from the alkane of the same length and swap one H for -OH.
+      - type: single-choice
+        id: stellung-name
+        text:
+          de: Wie heißt CH₃–CH₂–CH₂–CH(OH)–CH₃?
+          en: What is CH₃–CH₂–CH₂–CH(OH)–CH₃ called?
+        options:
+          - text:
+              de: Pentan-4-ol
+              en: Pentan-4-ol
+            correct: false
+            info:
+              de: Du hast von links gezählt. Prüfe die Regel zur Zählrichtung.
+              en: You counted from the left. Check the rule on the direction of counting.
+          - text:
+              de: Pentan-2-ol
+              en: Pentan-2-ol
+            correct: true
+            info:
+              de: Von rechts gezählt sitzt die Gruppe an C2.
+              en: Counted from the right the group is on C2.
+          - text:
+              de: Pentan-1-ol
+              en: Pentan-1-ol
+            correct: false
+            info:
+              de: Bei -1-ol sitzt die Gruppe ganz am Ende. Schau, was rechts vom C mit OH noch steht.
+              en: With -1-ol the group is at the very end. Look at what stands to the right of the C with OH.
+          - text:
+              de: Butan-2-ol
+              en: Butan-2-ol
+            correct: false
+            info:
+              de: Zähle alle C-Atome der Kette, auch die CH₃-Gruppen.
+              en: Count all C atoms of the chain, including the CH₃ groups.
+        explanation:
+          de: Fünf C-Atome geben den Stamm Pentan, die kleinere Zahl der Gruppe ist 2.
+          en: Five C atoms give the parent pentane; the smaller number of the group is 2.
       - type: text
         text:
           de: "Als Nächstes: Welche anderen Gruppen kann eine Kette tragen?"

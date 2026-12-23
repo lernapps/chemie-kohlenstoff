@@ -31,6 +31,20 @@ blocks:
       - type: vue-component
         component: VersuchAnzeige
         props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Was passiert, wenn Essig auf Natron kommt?"
+              en: "Guess first: what happens when vinegar is added to baking soda?"
+            optionen:
+              - de: Nichts Sichtbares
+                en: Nothing visible
+              - de: Es wird fest
+                en: It turns solid
+              - de: Es sprudelt
+                en: It fizzes
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
           gefaess: becherglas
           geraete: []
           sicherheit: []
@@ -183,13 +197,13 @@ blocks:
               en: °C
             wasserGut:
               de: gut
-              en: well
+              en: good
             wasserMaessig:
               de: mäßig
-              en: moderately
+              en: moderate
             wasserKaum:
               de: kaum
-              en: hardly
+              en: poor
             status:
               de: "{name}: {formel}"
               en: "{name}: {formel}"
@@ -258,6 +272,43 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: multiple-choice
+        id: beobachtung-sprudeln
+        text:
+          de: Ben gibt Zitronensaft auf Backpulver. Welche Sätze sind Beobachtungen?
+          en: Ben pours lemon juice on baking powder. Which sentences are observations?
+        options:
+          - text:
+              de: Es entsteht Kohlenstoffdioxid.
+              en: Carbon dioxide forms.
+            correct: false
+            info:
+              de: Welches Gas es ist, sieht man nicht.
+              en: You cannot see which gas it is.
+          - text:
+              de: Es bildet sich weißer Schaum.
+              en: White foam forms.
+            correct: true
+            info:
+              de: Das siehst du.
+              en: You can see that.
+          - text:
+              de: Die Säure-Moleküle geben Teilchen ab.
+              en: The acid molecules give off particles.
+            correct: false
+            info:
+              de: Das ist eine Deutung auf Teilchenebene.
+              en: That is an interpretation at the particle level.
+          - text:
+              de: Man hört es leise knistern.
+              en: You hear a quiet crackling.
+            correct: true
+            info:
+              de: Auch Hören ist Beobachten.
+              en: Hearing is observing too.
+        explanation:
+          de: Teilchen und Gasnamen sieht man nicht.
+          en: You cannot see particles or the names of gases.
       - type: generated
         id: klasse-erkennen
         given:
@@ -273,12 +324,12 @@ blocks:
           value: r.klasse
           compare:
             choice:
+              - de: Alkanal
+                en: Alkanal
               - de: Alkan
                 en: Alkane
               - de: Alkanol
                 en: Alkanol
-              - de: Alkanal
-                en: Alkanal
               - de: Alkansäure
                 en: Alkanoic acid
         mistakes:
@@ -289,6 +340,79 @@ blocks:
         hint:
           de: Schau auf das rechte Ende der Formel.
           en: Look at the right end of the formula.
+      - type: matching
+        id: formel-klasse
+        text:
+          de: Ordne jeder Formel ihre Stoffklasse zu.
+          en: Match each formula with its class.
+        pairs:
+          - left:
+              de: Formel CH₃OH
+              en: formula CH₃OH
+            right:
+              de: Alkanol
+              en: alkanol
+          - left:
+              de: Formel HCHO
+              en: formula HCHO
+            right:
+              de: Alkanal
+              en: alkanal
+          - left:
+              de: Formel HCOOH
+              en: formula HCOOH
+            right:
+              de: Alkansäure
+              en: alkanoic acid
+          - left:
+              de: Formel CH₄
+              en: formula CH₄
+            right:
+              de: Alkan
+              en: alkane
+        explanation:
+          de: Auch bei nur einem C-Atom entscheidet die Gruppe.
+          en: Even with only one C atom the group decides.
+        hint:
+          de: "Suche in jeder Formel die Gruppe am Ende: -OH, -CHO, -COOH oder keine davon."
+          en: "In each formula look for the group at the end: -OH, -CHO, -COOH or none of them."
+      - type: single-choice
+        id: mia-saeure
+        text:
+          de: "Mia sagt: „HO–CH₂–CH₂–COOH hat zweimal OH, also zwei Alkoholgruppen.“ Was stimmt?"
+          en: "Mia says: “HO–CH₂–CH₂–COOH has OH twice, so two alcohol groups.” What is right?"
+        options:
+          - text:
+              de: Es sind zwei Alkoholgruppen, denn jedes OH zählt für sich allein.
+              en: There are two alcohol groups, because each OH counts on its own.
+            correct: false
+            info:
+              de: Schau bei jedem OH, was am selben C-Atom noch hängt.
+              en: For each OH look at what else sits on the same C atom.
+          - text:
+              de: Es ist keine Alkoholgruppe, denn eine Säure hat nur Säuregruppen.
+              en: There is no alcohol group, because an acid has only acid groups.
+            correct: false
+            info:
+              de: Ein Molekül kann mehrere verschiedene Gruppen tragen. Prüfe das linke Ende.
+              en: A molecule can carry several different groups. Check the left end.
+          - text:
+              de: Links sitzt eine Alkoholgruppe, rechts bildet das OH mit =O eine Säuregruppe.
+              en: On the left is an alcohol group; on the right the OH forms an acid group with =O.
+            correct: true
+            info:
+              de: Jede Gruppe wird als Ganzes gelesen.
+              en: Each group is read as a whole.
+          - text:
+              de: Links sitzt eine Alkoholgruppe, rechts wegen C=O eine Aldehydgruppe.
+              en: On the left is an alcohol group, on the right an aldehyde group because of C=O.
+            correct: false
+            info:
+              de: Beim Aldehyd steht an diesem C-Atom ein H, kein OH.
+              en: In an aldehyde this C atom carries an H, not an OH.
+        explanation:
+          de: "Die ganze Gruppe zählt: -COOH ist eine Carboxygruppe, das andere OH eine Alkoholgruppe."
+          en: "The whole group counts: -COOH is a carboxy group, the other OH an alcohol group."
       - type: generated
         id: gruppen-name
         given:
@@ -340,113 +464,6 @@ blocks:
         hint:
           de: Erst die Gruppe bestimmen, dann alle C-Atome zählen, auch das in der Gruppe.
           en: First find the group, then count all C atoms, including the one in the group.
-      - type: matching
-        id: formel-klasse
-        text:
-          de: Ordne jeder Formel ihre Stoffklasse zu.
-          en: Match each formula with its class.
-        pairs:
-          - left:
-              de: Formel CH₃OH
-              en: formula CH₃OH
-            right:
-              de: Alkanol
-              en: alkanol
-          - left:
-              de: Formel HCHO
-              en: formula HCHO
-            right:
-              de: Alkanal
-              en: alkanal
-          - left:
-              de: Formel HCOOH
-              en: formula HCOOH
-            right:
-              de: Alkansäure
-              en: alkanoic acid
-          - left:
-              de: Formel CH₄
-              en: formula CH₄
-            right:
-              de: Alkan
-              en: alkane
-        explanation:
-          de: Auch bei nur einem C-Atom entscheidet die Gruppe.
-          en: Even with only one C atom the group decides.
-      - type: single-choice
-        id: mia-saeure
-        text:
-          de: "Mia sagt: „CH₃CH₂COOH hat OH, also ist es ein Alkohol.“ Was antwortest du?"
-          en: "Mia says: “CH₃CH₂COOH has OH, so it is an alcohol.” What do you answer?"
-        options:
-          - text:
-              de: Richtig, jedes OH macht einen Alkohol.
-              en: Right, any OH makes an alcohol.
-            correct: false
-            info:
-              de: Schau, was am selben C-Atom noch hängt.
-              en: Look at what else sits on the same C atom.
-          - text:
-              de: Es ist ein Aldehyd, weil C und O doppelt verbunden sind.
-              en: It is an aldehyde because C and O are double bonded.
-            correct: false
-            info:
-              de: Beim Aldehyd steht an diesem C-Atom ein H, kein OH.
-              en: In an aldehyde this C atom carries an H, not an OH.
-          - text:
-              de: "OH und =O sitzen am selben C-Atom: Das ist eine Carboxygruppe, also eine Säure."
-              en: "OH and =O sit on the same C atom: that is a carboxy group, so an acid."
-            correct: true
-            info:
-              de: Zusammen bilden sie -COOH.
-              en: Together they form -COOH.
-          - text:
-              de: Es ist ein Alkan, weil die Kette drei C-Atome hat.
-              en: It is an alkane because the chain has three C atoms.
-            correct: false
-            info:
-              de: Ein Alkan enthält nur C und H.
-              en: An alkane contains only C and H.
-        explanation:
-          de: Die ganze Gruppe zählt.
-          en: The whole group counts.
-      - type: multiple-choice
-        id: beobachtung-sprudeln
-        text:
-          de: Ben gibt Zitronensaft auf Backpulver. Welche Sätze sind Beobachtungen?
-          en: Ben pours lemon juice on baking powder. Which sentences are observations?
-        options:
-          - text:
-              de: Es entsteht Kohlenstoffdioxid.
-              en: Carbon dioxide forms.
-            correct: false
-            info:
-              de: Welches Gas es ist, sieht man nicht.
-              en: You cannot see which gas it is.
-          - text:
-              de: Es bildet sich weißer Schaum.
-              en: White foam forms.
-            correct: true
-            info:
-              de: Das siehst du.
-              en: You can see that.
-          - text:
-              de: Die Säure-Moleküle geben Teilchen ab.
-              en: The acid molecules give off particles.
-            correct: false
-            info:
-              de: Das ist eine Deutung auf Teilchenebene.
-              en: That is an interpretation at the particle level.
-          - text:
-              de: Man hört es leise knistern.
-              en: You hear a quiet crackling.
-            correct: true
-            info:
-              de: Auch Hören ist Beobachten.
-              en: Hearing is observing too.
-        explanation:
-          de: Teilchen und Gasnamen sieht man nicht.
-          en: You cannot see particles or the names of gases.
       - type: text
         text:
           de: "Als Nächstes: Warum mischt sich Ethanol mit Wasser, ein langer Alkohol aber nicht?"

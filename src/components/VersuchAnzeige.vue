@@ -109,12 +109,15 @@ const props = defineProps<{
     tropfenRechts?: string;
     stopfen?: string;
   };
+  /** A guess asked before the experiment: a choice is kept and only refers to the steps, it is not marked. */
+  vermutung?: { frage: string; optionen: string[]; hinweis: string };
   /** The explanation, shown only once the last step is reached. */
   deutung?: string;
   skala?: { von: number; bis: number };
 }>();
 
 const index = ref(0);
+const vermutet = ref<number>();
 const nummer = computed(() => begrenzt(index.value, props.schritte.length));
 const schritt = computed(() => props.schritte[nummer.value]!);
 const inhalt = computed(() => schritt.value.inhalt);
@@ -250,6 +253,20 @@ const eiswuerfel = computed(() => {
         <span>{{ texte.sicherheit[s] }}</span>
       </li>
     </ul>
+
+    <div v-if="vermutung" class="versuch-vermutung" role="group" :aria-label="vermutung.frage">
+      <p>{{ vermutung.frage }}</p>
+      <button
+        v-for="(option, i) in vermutung.optionen"
+        :key="option"
+        type="button"
+        :aria-pressed="vermutet === i"
+        @click="vermutet = i"
+      >
+        {{ option }}
+      </button>
+      <p role="status">{{ vermutet === undefined ? "" : vermutung.hinweis }}</p>
+    </div>
 
     <svg class="versuch-bild" viewBox="0 0 340 260" role="img" :aria-label="texte.bild">
       <!-- stand: a balance, else a tripod (beaker, flask) or a clamp (test tube) -->
@@ -583,6 +600,29 @@ const eiswuerfel = computed(() => {
 /* The signs keep their size next to a long text. */
 .versuch-sicherheit svg {
   flex-shrink: 0;
+}
+.versuch-vermutung {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+.versuch-vermutung p {
+  flex-basis: 100%;
+}
+.versuch-vermutung button {
+  min-height: 2.75rem;
+  padding: 0.25rem 0.75rem;
+  border: 2px solid var(--page-border);
+  border-radius: 0.5rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.versuch-vermutung button[aria-pressed="true"] {
+  border-color: currentColor;
+  font-weight: 700;
 }
 .versuch-abzug {
   fill: none;
