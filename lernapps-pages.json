@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "strand": "chemie/stoffe-und-teilchen",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "ketten/das-brauchst-du/",
+      "title": {
+        "de": "Das brauchst du hier",
+        "en": "What you need here"
+      },
+      "recap": [
+        "chemie/lewis-formeln",
+        "chemie/wechselwirkungen-zwischen-teilchen"
+      ]
+    },
+    {
+      "path": "ketten/alkane/",
+      "title": {
+        "de": "Alkane bauen und benennen",
+        "en": "Building and naming alkanes"
+      },
+      "competencies": [
+        "kohlenwasserstoffe-alkane"
+      ]
+    },
+    {
+      "path": "ketten/verzweigungen/",
+      "title": {
+        "de": "Verzweigte Alkane",
+        "en": "Branched alkanes"
+      },
+      "competencies": [
+        "kohlenwasserstoffe-alkane"
+      ]
+    },
+    {
+      "path": "ketten/siedetemperatur/",
+      "title": {
+        "de": "Die Leiter der Siedetemperaturen",
+        "en": "The ladder of boiling temperatures"
+      },
+      "competencies": [
+        "eigenschaften-organischer-stoffe"
+      ],
+      "ahead": [
+        "funktionelle-gruppen-und-stoffklassen"
+      ]
+    },
+    {
+      "path": "ketten/kunststoffe/",
+      "title": {
+        "de": "Von der Kette zum Kunststoff",
+        "en": "From chain to plastic"
+      },
+      "competencies": [
+        "kunststoffe"
+      ]
+    },
+    {
+      "path": "ketten/kunststoffe-eigenschaften/",
+      "title": {
+        "de": "Weich, hart, elastisch",
+        "en": "Soft, hard, elastic"
+      },
+      "competencies": [
+        "kunststoffe"
+      ]
+    },
+    {
+      "path": "gruppen/das-brauchst-du/",
+      "title": {
+        "de": "Das brauchst du hier",
+        "en": "What you need here"
+      },
+      "recap": "chemie/wechselwirkungen-zwischen-teilchen"
+    },
+    {
+      "path": "gruppen/alkohole/",
+      "title": {
+        "de": "Ein Tausch am Kettenende: -OH",
+        "en": "A swap at the chain end: -OH"
+      },
+      "competencies": [
+        "funktionelle-gruppen-und-stoffklassen"
+      ]
+    },
+    {
+      "path": "gruppen/stoffklassen/",
+      "title": {
+        "de": "Stoffklassen erkennen",
+        "en": "Recognising classes of substances"
+      },
+      "competencies": [
+        "funktionelle-gruppen-und-stoffklassen"
+      ]
+    },
+    {
+      "path": "gruppen/loeslichkeit/",
+      "title": {
+        "de": "Was löst sich in Wasser?",
+        "en": "What dissolves in water?"
+      },
+      "competencies": [
+        "eigenschaften-organischer-stoffe"
+      ]
+    },
+    {
+      "path": "gruppen/vergleich/",
+      "title": {
+        "de": "Alkan, Alkohol, Säure im Vergleich",
+        "en": "Alkane, alcohol and acid compared"
+      },
+      "competencies": [
+        "eigenschaften-organischer-stoffe"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="264" viewBox="0 0 320 264" font-family="system-ui, sans-serif" font-size="16" text-anchor="middle">
+<rect width="320" height="264" fill="#ffffff"/>
+<rect x="8" y="8" width="92" height="24" rx="12" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><text x="54" y="25" font-size="15" font-weight="700" fill="#1e40af">Particle</text>
+<text x="28" y="66" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">CH₂</text>
+<text x="82" y="66" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">CH₂</text>
+<line x1="45" y1="57" x2="65" y2="57" stroke="#111111" stroke-width="2" />
+<line x1="45" y1="65" x2="65" y2="65" stroke="#111111" stroke-width="2" />
+<text x="128" y="66" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">CH₂</text>
+<text x="182" y="66" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">CH₂</text>
+<line x1="145" y1="57" x2="165" y2="57" stroke="#111111" stroke-width="2" />
+<line x1="145" y1="65" x2="165" y2="65" stroke="#111111" stroke-width="2" />
+<text x="228" y="66" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">CH₂</text>
+<text x="282" y="66" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">CH₂</text>
+<line x1="245" y1="57" x2="265" y2="57" stroke="#111111" stroke-width="2" />
+<line x1="245" y1="65" x2="265" y2="65" stroke="#111111" stroke-width="2" />
+<text x="160" y="95" font-size="14" text-anchor="middle" font-weight="400" fill="#111111">three ethene molecules (monomers)</text>
+<line x1="160" y1="108" x2="160" y2="138" stroke="#111111" stroke-width="3" />
+<path d="M152 132L160 146L168 132Z" fill="#111111"/>
+<text x="35" y="183" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">CH₂</text>
+<text x="85" y="183" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">CH₂</text>
+<text x="135" y="183" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">CH₂</text>
+<text x="185" y="183" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">CH₂</text>
+<text x="235" y="183" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">CH₂</text>
+<text x="285" y="183" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">CH₂</text>
+<line x1="52" y1="177" x2="68" y2="177" stroke="#111111" stroke-width="2" />
+<line x1="102" y1="177" x2="118" y2="177" stroke="#111111" stroke-width="2" />
+<line x1="152" y1="177" x2="168" y2="177" stroke="#111111" stroke-width="2" />
+<line x1="202" y1="177" x2="218" y2="177" stroke="#111111" stroke-width="2" />
+<line x1="252" y1="177" x2="268" y2="177" stroke="#111111" stroke-width="2" />
+<line x1="2" y1="177" x2="18" y2="177" stroke="#111111" stroke-width="2" />
+<line x1="302" y1="177" x2="318" y2="177" stroke="#111111" stroke-width="2" />
+<text x="10" y="166" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">…</text>
+<text x="310" y="166" font-size="16" text-anchor="middle" font-weight="400" fill="#111111">…</text>
+<text x="160" y="215" font-size="14" text-anchor="middle" font-weight="400" fill="#111111">a piece of polyethene (polymer)</text>
+</svg>
