@@ -1,0 +1,99 @@
+# Nach Siedetemperatur geordnet (Werte siehe molekuele.yaml). Kette und Gruppe wachsen nie gegenläufig.
+- folge:
+    - de: Pentan
+      en: Pentane
+    - de: Pentan-1-ol
+      en: Pentan-1-ol
+    - de: Pentansäure
+      en: Pentanoic acid
+- folge:
+    - de: Propan
+      en: Propane
+    - de: Hexan-1-ol
+      en: Hexan-1-ol
+    - de: Hexansäure
+      en: Hexanoic acid
+- folge:
+    - de: Methan
+      en: Methane
+    - de: Heptan
+      en: Heptane
+    - de: Heptan-1-ol
+      en: Heptan-1-ol
+- folge:
+    - de: Propan-1-ol
+      en: Propan-1-ol
+    - de: Butansäure
+      en: Butanoic acid
+    - de: Hexansäure
+      en: Hexanoic acid
+- folge:
+    - de: Ethanol
+      en: Ethanol
+    - de: Ethansäure (Essigsäure)
+      en: Ethanoic acid (acetic acid)
+    - de: Heptansäure
+      en: Heptanoic acid
+- folge:
+    - de: Propan
+      en: Propane
+    - de: Hexan
+      en: Hexane
+    - de: Nonansäure
+      en: Nonanoic acid
+- folge:
+    - de: Methan
+      en: Methane
+    - de: Pentan-1-ol
+      en: Pentan-1-ol
+    - de: Octan-1-ol
+      en: Octan-1-ol
+- folge:
+    - de: Butan
+      en: Butane
+    - de: Butan-1-ol
+      en: Butan-1-ol
+    - de: Heptan-1-ol
+      en: Heptan-1-ol
+- folge:
+    - de: Ethanol
+      en: Ethanol
+    - de: Butansäure
+      en: Butanoic acid
+    - de: Heptansäure
+      en: Heptanoic acid
+- folge:
+    - de: Ethan
+      en: Ethane
+    - de: Butan-1-ol
+      en: Butan-1-ol
+    - de: Pentansäure
+      en: Pentanoic acid
+- folge:
+    - de: Pentan
+      en: Pentane
+    - de: Octan
+      en: Octane
+    - de: Octansäure
+      en: Octanoic acid
+- folge:
+    - de: Methan
+      en: Methane
+    - de: Methansäure (Ameisensäure)
+      en: Methanoic acid (formic acid)
+    - de: Hexansäure
+      en: Hexanoic acid
+- folge:
+    - de: Hexan-1-ol
+      en: Hexan-1-ol
+    - de: Hexansäure
+      en: Hexanoic acid
+    - de: Nonansäure
+      en: Nonanoic acid
+- folge:
+    - de: Methan
+      en: Methane
+    - de: Propan-1-ol
+      en: Propan-1-ol
+    - de: Hexan-1-ol
+      en: Hexan-1-ol

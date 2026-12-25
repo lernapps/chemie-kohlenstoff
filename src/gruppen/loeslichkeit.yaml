@@ -1,0 +1,509 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Was löst sich in Wasser?
+  en: What dissolves in water?
+description:
+  de: Löslichkeit in Wasser mit OH-Gruppe und Kettenlänge erklären.
+  en: Explain solubility in water by the OH group and the chain length.
+competencies:
+  - eigenschaften-organischer-stoffe
+blocks:
+  - type: text
+    text:
+      de: >-
+        Fettige Teller bekommst du mit Wasser allein nicht sauber. Ein Reiniger soll Fett lösen und sich mit Wasser
+        mischen. Welche Stoffe lösen sich gut in Wasser?
+
+
+        **Danach kannst du** vorhersagen, wie gut sich ein Stoff in Wasser löst. Du kannst es auch begründen.
+      en: >-
+        Water alone does not get greasy plates clean. A cleaner should dissolve grease and mix with water. Which
+        substances dissolve well in water?
+
+
+        **Afterwards you can** predict how well a substance dissolves in water. You can also give the reason.
+  - type: section
+    id: versuch
+    title:
+      de: "Versuch: Drei Alkohole in Wasser"
+      en: "Experiment: three alcohols in water"
+    blocks:
+      - type: text
+        text:
+          de:
+            "Nur zeigen lassen, ohne Flamme. Ethanol: leicht entzündbar (H225), reizt die Augen (H319). Butan-1-ol: entzündbar (H226), gesundheitsschädlich
+            beim Verschlucken (H302), reizt Haut und Atemwege (H315, H335), schwere Augenschäden (H318), macht benommen (H336).
+            Octan-1-ol: reizt die Augen (H319), schadet Wasserlebewesen (H412)."
+          en:
+            "Demonstration only, no flame. Ethanol: highly flammable (H225), irritates the eyes (H319). Butan-1-ol: flammable (H226), harmful
+            if swallowed (H302), irritates skin and airways (H315, H335), serious eye damage (H318), causes drowsiness (H336).
+            Octan-1-ol: irritates the eyes (H319), harms aquatic life (H412)."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Von jedem der drei Alkohole kommt reichlich in Wasser. Welche bilden eine eigene Schicht?"
+              en: "Guess first: plenty of each of the three alcohols is added to water. Which form their own layer?"
+            optionen:
+              - de: Keiner der drei
+                en: None of the three
+              - de: Nur Octan-1-ol
+                en: Only octan-1-ol
+              - de: Butan-1-ol und Octan-1-ol
+                en: Butan-1-ol and octan-1-ol
+              - de: Alle drei
+                en: All three
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
+          gefaess: reagenzglas
+          geraete: []
+          sicherheit:
+            - schutzbrille
+            - ghs02
+            - ghs05
+            - ghs07
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+              ghs02:
+                de: "GHS02: entzündbar"
+                en: "GHS02: flammable"
+              ghs05:
+                de: "GHS05: ätzend"
+                en: "GHS05: corrosive"
+              ghs07:
+                de: "GHS07: reizend, gesundheitsschädlich"
+                en: "GHS07: irritant, harmful"
+            unten:
+              de: Wasser
+              en: water
+            obenName:
+              de: Alkohol
+              en: alcohol
+          schritte:
+            - satz:
+                de: "Glas 1: Im Reagenzglas ist Wasser. Gleich kommt Ethanol dazu."
+                en: "Tube 1: there is water in the test tube. Ethanol will be added next."
+              inhalt:
+                fluessig: 0.4
+                farbe: wasser
+              stand: {}
+            - satz:
+                de: "Viel Ethanol kommt in Glas 1 und wird geschwenkt. Du siehst eine einzige klare Flüssigkeit."
+                en: "A lot of ethanol goes into tube 1 and is swirled. You see one clear liquid."
+              inhalt:
+                fluessig: 0.7
+                farbe: wasser
+              stand: {}
+            - satz:
+                de: "Glas 2: ein wenig Butan-1-ol in Wasser. Nach dem Schwenken siehst du nur eine Flüssigkeit."
+                en: "Tube 2: a little butan-1-ol in water. After swirling you see only one liquid."
+              inhalt:
+                fluessig: 0.5
+                farbe: wasser
+              stand: {}
+            - satz:
+                de: "Mehr Butan-1-ol in Glas 2: Jetzt bleibt oben eine zweite Schicht."
+                en: "More butan-1-ol in tube 2: now a second layer stays on top."
+              inhalt:
+                fluessig: 0.5
+                farbe: wasser
+                oben: 0.2
+                obenFarbe: farblos
+              stand: {}
+            - satz:
+                de: "Glas 3: schon wenig Octan-1-ol schwimmt als eigene Schicht oben."
+                en: "Tube 3: even a little octan-1-ol floats on top as its own layer."
+              inhalt:
+                fluessig: 0.5
+                farbe: wasser
+                oben: 0.12
+                obenFarbe: farblos
+              stand: {}
+          deutung:
+            de:
+              "So erklärst du es: Alle drei haben eine OH-Gruppe. Sie unterscheiden sich in der Länge der Kette. Je länger
+              die Kette, desto weniger löst sich."
+            en:
+              "How you explain it: all three have an OH group. They differ in the length of the chain. The longer the chain,
+              the less dissolves."
+        nojs:
+          de:
+            "Bild: Ethanol mischt sich ganz mit Wasser, Butan-1-ol nur begrenzt, Octan-1-ol fast gar nicht. Die Ketten werden
+            immer länger."
+          en:
+            "Picture: ethanol mixes completely with water, butan-1-ol only to a limit, octan-1-ol hardly at all. The chains
+            get longer and longer."
+  - type: section
+    id: modell
+    title:
+      de: "Modell: die Löslichkeitsleiter"
+      en: "Model: the solubility ladder"
+    blocks:
+      - type: text
+        text:
+          de:
+            "Die OH-Gruppe ist **hydrophil**: Sie bildet Wasserstoffbrücken mit Wasser-Molekülen. Auch die Gruppe -COOH bildet solche Brücken. Die
+            Kohlenstoffkette ist **hydrophob**: Sie kann das nicht.
+
+
+            **Das siehst du:** eine Leiter mit „gut“, „mäßig“ oder „kaum“ je Kettenlänge. **Das bedienst du:** Verlängere die
+            Kette und nimm die OH-Gruppe weg."
+          en:
+            "The OH group is **hydrophilic**: it forms hydrogen bonds with water molecules. The group -COOH forms such bonds too. The carbon chain is **hydrophobic**:
+            it cannot.
+
+
+            **What you see:** a ladder with “good”, “moderate” or “poor” for each chain length. **What you do:** lengthen
+            the chain and remove the OH group."
+      - type: vue-component
+        component: MolekuelBaukasten
+        props:
+          molekuele:
+            data: molekuele
+          start:
+            kette: 2
+            gruppe: oh
+            zweige: []
+          regler:
+            - kette
+            - gruppe
+          gruppen:
+            - keine
+            - oh
+          maxKette: 10
+          ansichten:
+            - struktur
+          mitName: true
+          leiter: loeslichkeit
+          ebene: formel
+          texte:
+            kette:
+              de: Kette
+              en: Chain
+            kuerzer:
+              de: − kürzer
+              en: − shorter
+            laenger:
+              de: länger +
+              en: longer +
+            zweigDazu:
+              de: Zweig dazu
+              en: Add a branch
+            zweigWeg:
+              de: Zweig weg
+              en: Remove branch
+            zweigOrt:
+              de: an C{n}
+              en: at C{n}
+            gruppe:
+              de: Gruppe am Kettenende
+              en: Group at the chain end
+            gruppeKeine:
+              de: keine (Alkan)
+              en: none (alkane)
+            gruppeOh:
+              de: -OH (Alkohol)
+              en: -OH (alcohol)
+            gruppeCho:
+              de: -CHO (Aldehyd)
+              en: -CHO (aldehyde)
+            gruppeCooh:
+              de: -COOH (Säure)
+              en: -COOH (acid)
+            zurueck:
+              de: Zurücksetzen
+              en: Reset
+            marke:
+              de: Formel
+              en: Formula
+            markeFormel:
+              de: Formel
+              en: Formula
+            markeStoff:
+              de: Stoff
+              en: Substance
+            summenformel:
+              de: Summenformel
+              en: Molecular formula
+            leiterTitel:
+              de: Löslichkeit in Wasser
+              en: Solubility in water
+            leiterAchse:
+              de: Anzahl der C-Atome
+              en: Number of C atoms
+            siedeEinheit:
+              de: °C
+              en: °C
+            wasserGut:
+              de: gut
+              en: good
+            wasserMaessig:
+              de: mäßig
+              en: moderate
+            wasserKaum:
+              de: kaum
+              en: poor
+            status:
+              de: "{name}: {formel}"
+              en: "{name}: {formel}"
+        nojs:
+          de:
+            "Löslichkeit in Wasser: Alkanole bis drei C-Atome gut, mit vier bis sieben mäßig, ab acht kaum. Alkane lösen sich
+            kaum."
+          en:
+            "Solubility in water: alkanols up to three C atoms well, with four to seven moderately, from eight on hardly.
+            Alkanes hardly dissolve."
+  - type: section
+    id: merke
+    title:
+      de: Merke
+      en: Remember
+    blocks:
+      - type: definition
+        term:
+          de: Hydrophil und hydrophob
+          en: Hydrophilic and hydrophobic
+        explanation:
+          de: "Hydrophil heißt „wasserliebend“: Der Teil passt zu Wasser. Hydrophob heißt „wassermeidend“."
+          en: "Hydrophilic means “water-loving”: this part suits water. Hydrophobic means “water-avoiding”."
+      - type: text
+        text:
+          de:
+            "Bei kurzen Alkanolen überwiegt die OH-Gruppe. Bei langen überwiegt die Kette: Sie drängt sich zwischen die Wasser-Moleküle
+            und trennt deren Wasserstoffbrücken, ohne neue zu bilden.
+
+
+            Auch kurze Säuren mit -COOH lösen sich gut.
+
+
+            **Methanol ist giftig beim Verschlucken, auf der Haut und beim Einatmen und schädigt Organe** (H301, H311, H331, H370).
+
+
+            Ähnliches löst sich in Ähnlichem: Lange Ketten lösen sich gut in Öl und Fett."
+          en:
+            "In short alkanols the OH group wins. In long ones the chain wins: it pushes in between water molecules and breaks
+            their hydrogen bonds without forming new ones.
+
+
+            Short acids with -COOH dissolve well too.
+
+
+            **Methanol is toxic if swallowed, on the skin and if breathed in, and it damages organs** (H301, H311, H331, H370).
+
+
+            Like dissolves like: long chains dissolve well in oil and grease."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: loeslich-ordnen
+        given:
+          r:
+            pick: 1
+            from:
+              data: loeslich
+        task:
+          text:
+            de: Ordne nach der Löslichkeit in Wasser, **{{r.frage}}**.
+            en: Order by solubility in water, **{{r.frage}}**.
+        answer:
+          value: r.folge
+          compare: order
+        mistakes:
+          - value: reverse(r.folge)
+            message:
+              de: "Deine Reihenfolge läuft verkehrt herum: Lies in der Aufgabe, welcher Stoff zuerst kommt."
+              en: "Your order runs the wrong way: check in the task which substance comes first."
+          - value: "[r.folge[1], r.folge[0], r.folge[2]]"
+            message:
+              de: "Vergleiche deine ersten zwei Plätze: Hat jeder Stoff eine OH-Gruppe, und wie lang ist seine Kette?"
+              en: "Compare your first two places: does each substance have an OH group, and how long is its chain?"
+          - value: "[r.folge[0], r.folge[2], r.folge[1]]"
+            message:
+              de: "Vergleiche deine letzten zwei Plätze: Hat jeder Stoff eine OH-Gruppe, und wie lang ist seine Kette?"
+              en: "Compare your last two places: does each substance have an OH group, and how long is its chain?"
+          - value: "[r.folge[1], r.folge[2], r.folge[0]]"
+            message:
+              de: "Prüfe deinen letzten Platz: Hat der Stoff eine OH-Gruppe, und wie lang ist seine Kette?"
+              en: "Check your last place: does the substance have an OH group, and how long is its chain?"
+          - value: "[r.folge[2], r.folge[0], r.folge[1]]"
+            message:
+              de: "Prüfe deinen ersten Platz: Hat der Stoff eine OH-Gruppe, und wie lang ist seine Kette?"
+              en: "Check your first place: does the substance have an OH group, and how long is its chain?"
+        hint:
+          de: "Lies jeden Stoff auf der Leiter ab: gut, mäßig oder kaum?"
+          en: "Read each substance off the ladder: good, moderate or poor?"
+      - type: multiple-choice
+        id: mischbar-neu
+        text:
+          de: Welche Stoffe lösen sich gut in Wasser?
+          en: Which substances dissolve well in water?
+        options:
+          - text:
+              de: Decan-1-ol
+              en: Decan-1-ol
+            correct: false
+            info:
+              de: Die lange Kette überwiegt.
+              en: The long chain wins.
+          - text:
+              de: Methanol
+              en: Methanol
+            correct: true
+            info:
+              de: Eine OH-Gruppe an nur einem C-Atom.
+              en: An OH group on only one C atom.
+          - text:
+              de: Hexan
+              en: Hexane
+            correct: false
+            info:
+              de: Ohne OH-Gruppe gibt es keine Wasserstoffbrücken.
+              en: Without an OH group there are no hydrogen bonds.
+          - text:
+              de: Propansäure
+              en: Propanoic acid
+            correct: true
+            info:
+              de: Kurze Kette mit -COOH.
+              en: Short chain with -COOH.
+        explanation:
+          de: Gut löslich sind kleine Moleküle mit Gruppen, die Wasserstoffbrücken bilden.
+          en: Small molecules with groups that form hydrogen bonds dissolve well.
+      - type: single-choice
+        id: alle-oh
+        text:
+          de: "Noa sagt: „Jeder Stoff mit OH-Gruppe löst sich gut in Wasser.“ Welches Beispiel widerlegt das?"
+          en: "Noa says: “Every substance with an OH group dissolves well in water.” Which example disproves it?"
+        options:
+          - text:
+              de: Ethanol
+              en: Ethanol
+            correct: false
+            info:
+              de: "Ethanol hat OH und löst sich gut: Das passt zu Noas Satz."
+              en: "Ethanol has OH and dissolves well: that fits Noa’s claim."
+          - text:
+              de: Heptan
+              en: Heptane
+            correct: false
+            info:
+              de: Heptan hat keine OH-Gruppe und sagt nichts darüber.
+              en: Heptane has no OH group and says nothing about it.
+          - text:
+              de: Propan-1-ol
+              en: Propan-1-ol
+            correct: false
+            info:
+              de: Propan-1-ol löst sich gut.
+              en: Propan-1-ol dissolves well.
+          - text:
+              de: Nonan-1-ol
+              en: Nonan-1-ol
+            correct: true
+            info:
+              de: Es hat OH und löst sich kaum.
+              en: It has OH and hardly dissolves.
+        explanation:
+          de: Es kommt auf das Verhältnis von Gruppe und Kette an.
+          en: What matters is the balance between group and chain.
+      - type: matching
+        id: teil-wirkung
+        text:
+          de: Ordne jedem Stoff zu, was du in Wasser erwartest.
+          en: Match each substance with what you expect in water.
+        pairs:
+          - left:
+              de: Methanol, CH₃OH
+              en: methanol, CH₃OH
+            right:
+              de: "mischt sich in jedem Verhältnis mit Wasser"
+              en: "mixes with water in any ratio"
+          - left:
+              de: Hexan-1-ol
+              en: hexan-1-ol
+            right:
+              de: "löst sich nur zum Teil: ein paar Gramm je Liter"
+              en: "dissolves only partly: a few grams per litre"
+          - left:
+              de: Decan-1-ol
+              en: decan-1-ol
+            right:
+              de: "löst sich kaum, obwohl eine OH-Gruppe da ist"
+              en: "hardly dissolves although an OH group is there"
+          - left:
+              de: Octan
+              en: octane
+            right:
+              de: "löst sich kaum, und eine OH-Gruppe fehlt"
+              en: "hardly dissolves, and an OH group is missing"
+        explanation:
+          de: Die OH-Gruppe zieht zum Wasser, die Kette hält dagegen. Es zählt, was überwiegt.
+          en: The OH group pulls towards water, the chain works against it. What counts is which one wins.
+        hint:
+          de: "Prüfe bei jedem Stoff zwei Dinge: Gibt es eine OH-Gruppe? Wie lang ist die Kette dagegen?"
+          en: "Check two things for each substance: is there an OH group? How long is the chain against it?"
+      - type: single-choice
+        id: lang-kette-grund
+        text:
+          de: Nonan-1-ol löst sich viel schlechter in Wasser als Ethanol. Beide haben eine OH-Gruppe. Warum?
+          en: Nonan-1-ol dissolves much worse in water than ethanol. Both have one OH group. Why?
+        options:
+          - text:
+              de: Die OH-Gruppe wird durch die lange Kette schwächer und hält Wasser kaum.
+              en: The long chain makes the OH group weaker, so it hardly holds water.
+            correct: false
+            info:
+              de: Die OH-Gruppe bildet weiter Wasserstoffbrücken. Denke an den Rest des Moleküls.
+              en: The OH group still forms hydrogen bonds. Think about the rest of the molecule.
+          - text:
+              de: Die lange Kette trennt viele Wasser-Moleküle und bildet keine neuen Brücken.
+              en: The long chain separates many water molecules and forms no new bonds.
+            correct: true
+            info:
+              de: Die eine OH-Gruppe wiegt das nicht auf.
+              en: The single OH group does not make up for it.
+          - text:
+              de: Die Wasser-Moleküle sind zu klein, um ein so großes Molekül zu umgeben.
+              en: The water molecules are too small to surround such a big molecule.
+            correct: false
+            info:
+              de: Auch große Moleküle können sich lösen, wenn sie genug passende Gruppen haben.
+              en: Big molecules can dissolve too if they have enough suitable groups.
+          - text:
+              de: Die lange Kette ist schwerer als Wasser und sinkt deshalb nach unten ab.
+              en: The long chain is heavier than water and therefore sinks to the bottom.
+            correct: false
+            info:
+              de: Ob sich etwas löst, hängt nicht vom Sinken ab. Im Versuch schwamm der lange Alkohol oben.
+              en: Whether something dissolves does not depend on sinking. In the experiment the long alcohol floated.
+        explanation:
+          de: "Es zählt, was überwiegt: die OH-Gruppe oder die Kette."
+          en: "What counts is which one wins: the OH group or the chain."
+      - type: text
+        text:
+          de: "Als Nächstes: Ändert die Gruppe auch die Siedetemperatur?"
+          en: "Next: does the group also change the boiling temperature?"

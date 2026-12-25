@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Funktionelle Gruppen
+  en: Functional groups
+pages:
+  - das-brauchst-du
+  - alkohole
+  - stoffklassen
+  - loeslichkeit
+  - vergleich
+selfAssessment:
+  pages:
+    - exercises:
+        - /gruppen/alkohole/#alkanol-erkennen
+        - /gruppen/alkohole/#alkanol-name
+        - /gruppen/stoffklassen/#klasse-erkennen
+    - exercises:
+        - /gruppen/stoffklassen/#gruppen-name
+        - /gruppen/loeslichkeit/#loeslich-ordnen
+        - /gruppen/loeslichkeit/#alle-oh
+    - exercises:
+        - /gruppen/vergleich/#siede-vergleich
+        - /gruppen/vergleich/#warum-hoeher

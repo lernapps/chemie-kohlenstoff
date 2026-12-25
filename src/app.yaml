@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: chemie/stoffe-und-teilchen
+title: { de: Kohlenstoffverbindungen, en: Carbon compounds }
+intro:
+  de: Erdgas, Benzin und Plastik enthalten Kohlenstoff. Du baust Moleküle nach. Du erklärst, wie ihr Bau die Eigenschaften bestimmt.
+  en: Natural gas, petrol and plastics contain carbon. You build models of molecules. You explain how their structure sets the properties.
+languages: [de, en]
+chapters: [ketten, gruppen]

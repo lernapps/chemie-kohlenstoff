@@ -1,0 +1,211 @@
+# Schritte in der homologen Reihe: von start um k CH2-Gruppen weiter.
+- start:
+    de: Methan
+    en: methane
+  k: 2
+  ziel:
+    de: Propan
+    en: Propane
+  falle:
+    de: Ethan
+    en: Ethane
+- start:
+    de: Methan
+    en: methane
+  k: 3
+  ziel:
+    de: Butan
+    en: Butane
+  falle:
+    de: Propan
+    en: Propane
+- start:
+    de: Methan
+    en: methane
+  k: 4
+  ziel:
+    de: Pentan
+    en: Pentane
+  falle:
+    de: Butan
+    en: Butane
+- start:
+    de: Ethan
+    en: ethane
+  k: 2
+  ziel:
+    de: Butan
+    en: Butane
+  falle:
+    de: Propan
+    en: Propane
+- start:
+    de: Ethan
+    en: ethane
+  k: 3
+  ziel:
+    de: Pentan
+    en: Pentane
+  falle:
+    de: Butan
+    en: Butane
+- start:
+    de: Ethan
+    en: ethane
+  k: 4
+  ziel:
+    de: Hexan
+    en: Hexane
+  falle:
+    de: Pentan
+    en: Pentane
+- start:
+    de: Propan
+    en: propane
+  k: 2
+  ziel:
+    de: Pentan
+    en: Pentane
+  falle:
+    de: Butan
+    en: Butane
+- start:
+    de: Propan
+    en: propane
+  k: 3
+  ziel:
+    de: Hexan
+    en: Hexane
+  falle:
+    de: Pentan
+    en: Pentane
+- start:
+    de: Propan
+    en: propane
+  k: 4
+  ziel:
+    de: Heptan
+    en: Heptane
+  falle:
+    de: Hexan
+    en: Hexane
+- start:
+    de: Butan
+    en: butane
+  k: 2
+  ziel:
+    de: Hexan
+    en: Hexane
+  falle:
+    de: Pentan
+    en: Pentane
+- start:
+    de: Butan
+    en: butane
+  k: 3
+  ziel:
+    de: Heptan
+    en: Heptane
+  falle:
+    de: Hexan
+    en: Hexane
+- start:
+    de: Butan
+    en: butane
+  k: 4
+  ziel:
+    de: Octan
+    en: Octane
+  falle:
+    de: Heptan
+    en: Heptane
+- start:
+    de: Pentan
+    en: pentane
+  k: 2
+  ziel:
+    de: Heptan
+    en: Heptane
+  falle:
+    de: Hexan
+    en: Hexane
+- start:
+    de: Pentan
+    en: pentane
+  k: 3
+  ziel:
+    de: Octan
+    en: Octane
+  falle:
+    de: Heptan
+    en: Heptane
+- start:
+    de: Pentan
+    en: pentane
+  k: 4
+  ziel:
+    de: Nonan
+    en: Nonane
+  falle:
+    de: Octan
+    en: Octane
+- start:
+    de: Hexan
+    en: hexane
+  k: 2
+  ziel:
+    de: Octan
+    en: Octane
+  falle:
+    de: Heptan
+    en: Heptane
+- start:
+    de: Hexan
+    en: hexane
+  k: 3
+  ziel:
+    de: Nonan
+    en: Nonane
+  falle:
+    de: Octan
+    en: Octane
+- start:
+    de: Hexan
+    en: hexane
+  k: 4
+  ziel:
+    de: Decan
+    en: Decane
+  falle:
+    de: Nonan
+    en: Nonane
+- start:
+    de: Heptan
+    en: heptane
+  k: 2
+  ziel:
+    de: Nonan
+    en: Nonane
+  falle:
+    de: Octan
+    en: Octane
+- start:
+    de: Heptan
+    en: heptane
+  k: 3
+  ziel:
+    de: Decan
+    en: Decane
+  falle:
+    de: Nonan
+    en: Nonane
+- start:
+    de: Octan
+    en: octane
+  k: 2
+  ziel:
+    de: Decan
+    en: Decane
+  falle:
+    de: Nonan
+    en: Nonane

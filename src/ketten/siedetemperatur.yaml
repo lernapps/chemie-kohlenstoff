@@ -1,0 +1,470 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Leiter der Siedetemperaturen
+  en: The ladder of boiling temperatures
+description:
+  de: Wie Kettenlänge und Verzweigung die Siedetemperatur der Alkane bestimmen.
+  en: How chain length and branching set the boiling temperature of alkanes.
+competencies:
+  - eigenschaften-organischer-stoffe
+ahead:
+  - funktionelle-gruppen-und-stoffklassen
+blocks:
+  - type: text
+    text:
+      de: >-
+        Beim Camping kocht man oft mit Gas aus der Flasche. Dieses Gas besteht aus Alkanen. Das sind Stoffe aus
+        Kohlenstoff und Wasserstoff. Im Winter kommt manchmal kein Gas heraus. Woran liegt das?
+
+
+        **Danach kannst du** Siedetemperaturen von Alkanen vergleichen. Du erklärst sie mit dem Bau der Moleküle.
+      en: >-
+        When camping, people often cook with gas from a cylinder. This gas consists of alkanes. These are substances
+        made of carbon and hydrogen. In winter, sometimes no gas comes out. Why is that?
+
+
+        **Afterwards you can** compare boiling temperatures of alkanes. You explain them by the structure of the
+        molecules.
+  - type: section
+    id: versuch
+    title:
+      de: "Versuch: Zwei Alkane im warmen Wasser"
+      en: "Experiment: two alkanes in warm water"
+    blocks:
+      - type: text
+        text:
+          de: "Nur zeigen lassen, im Abzug, ohne Flamme. Pentan: leicht entzündbar (H225), kann beim Verschlucken
+            und Eindringen in die Atemwege tödlich sein (H304), macht schläfrig (H336), schadet Wasserlebewesen (H411),
+            wiederholter Kontakt macht die Haut spröde (EUH066). Heptan: leicht entzündbar (H225), kann beim Verschlucken und Eindringen in die Atemwege tödlich sein (H304), reizt die Haut (H315), macht schläfrig (H336), sehr giftig für Wasserlebewesen (H410)."
+          en: "Demonstration only, in a fume hood, no flame. Pentane: highly flammable (H225), may be fatal if swallowed
+            and it enters the airways (H304), causes drowsiness (H336), harms aquatic life (H411), repeated contact
+            dries the skin (EUH066). Heptane: highly flammable (H225), may be fatal if swallowed and it enters the airways (H304), irritates the skin (H315), causes drowsiness (H336), very toxic to aquatic life (H410)."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Welche Flüssigkeit siedet im Wasser mit 45 °C?"
+              en: "Guess first: which liquid boils in water at 45 °C?"
+            optionen:
+              - de: Pentan und Heptan
+                en: Pentane and heptane
+              - de: Nur Heptan
+                en: Only heptane
+              - de: Nur Pentan
+                en: Only pentane
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
+          gefaess: becherglas
+          geraete:
+            - thermometer
+          sicherheit:
+            - schutzbrille
+            - abzug
+            - ghs02
+            - ghs07
+            - ghs08
+            - ghs09
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+              abzug:
+                de: im Abzug
+                en: in a fume hood
+              ghs02:
+                de: "GHS02: entzündbar"
+                en: "GHS02: flammable"
+              ghs07:
+                de: "GHS07: reizend, gesundheitsschädlich"
+                en: "GHS07: irritant, harmful"
+              ghs08:
+                de: "GHS08: Gesundheitsgefahr"
+                en: "GHS08: health hazard"
+              ghs09:
+                de: "GHS09: gewässergefährdend"
+                en: "GHS09: harmful to water life"
+            thermometer:
+              de: "Thermometer: {t} °C"
+              en: "Thermometer: {t} °C"
+          schritte:
+            - satz:
+                de: "Im Becherglas steht Wasser mit 45 °C, ohne Brenner. Darüber hängen zwei Reagenzgläser: eines mit Pentan, eines mit Heptan."
+                en: "The beaker holds water at 45 °C, no burner. Two test tubes hang above it: one with pentane, one with heptane."
+              inhalt:
+                fluessig: 0.55
+                farbe: wasser
+                glaeser:
+                  - name: { de: Pentan, en: pentane }
+                    fluessig: 0.5
+                    hoch: true
+                  - name: { de: Heptan, en: heptane }
+                    fluessig: 0.5
+                    hoch: true
+              stand:
+                thermometer: 45
+            - satz:
+                de: "Das Glas mit Pentan taucht in das warme Wasser: Im Pentan steigen Blasen auf, es siedet."
+                en: "The tube with pentane goes into the warm water: bubbles rise in the pentane, it boils."
+              inhalt:
+                fluessig: 0.55
+                farbe: wasser
+                glaeser:
+                  - name: { de: Pentan, en: pentane }
+                    fluessig: 0.45
+                    blasen: true
+                  - name: { de: Heptan, en: heptane }
+                    fluessig: 0.5
+                    hoch: true
+              stand:
+                thermometer: 45
+            - satz:
+                de: "Auch das Glas mit Heptan taucht ein: Im Heptan passiert nichts, es bleibt ruhig."
+                en: "The tube with heptane goes in too: nothing happens in the heptane, it stays calm."
+              inhalt:
+                fluessig: 0.55
+                farbe: wasser
+                glaeser:
+                  - name: { de: Pentan, en: pentane }
+                    fluessig: 0.35
+                    blasen: true
+                  - name: { de: Heptan, en: heptane }
+                    fluessig: 0.5
+              stand:
+                thermometer: 45
+          deutung:
+            de: "So erklärst du es: Die Siedetemperatur von Pentan (36 °C) liegt unter 45 °C, die von Heptan (98 °C) darüber. Zwei C-Atome mehr in der Kette machen so viel aus."
+            en: "How you explain it: the boiling temperature of pentane (36 °C) is below 45 °C, that of heptane (98 °C) above. Two more C atoms in the chain make that much difference."
+        nojs:
+          de: "Bild: In 45 °C warmem Wasser siedet Pentan, Heptan bleibt ruhig. So erklärst du es: Pentan siedet bei 36 °C, Heptan erst bei 98 °C."
+          en: "Picture: in water at 45 °C pentane boils while heptane stays calm. How you explain it: pentane boils at 36 °C, heptane only at 98 °C."
+  - type: section
+    id: modell
+    title:
+      de: "Modell: die Leiter"
+      en: "Model: the ladder"
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Das siehst du:** Jeder Punkt ist ein Alkan, nach rechts mit mehr C-Atomen, nach oben mit höherer Siedetemperatur.
+            Die gestrichelte Linie ist Raumtemperatur: Punkte darunter sind Gase. **Das bedienst du:** Verlängere die
+            Kette Schritt für Schritt und beobachte die Abstände."
+          en: "**What you see:** each dot is an alkane, further right with more C atoms, higher up with a higher boiling
+            temperature. The dashed line is room temperature: dots below it are gases. **What you do:** lengthen
+            the chain step by step and watch the gaps."
+      - type: vue-component
+        component: MolekuelBaukasten
+        props:
+          molekuele:
+            data: molekuele
+          start:
+            kette: 1
+            gruppe: keine
+            zweige: []
+          regler:
+            - kette
+          gruppen:
+            - keine
+          maxKette: 10
+          ansichten:
+            - struktur
+          mitName: true
+          leiter: siede
+          ebene: formel
+          texte:
+            kette:
+              de: Kette
+              en: Chain
+            kuerzer:
+              de: − kürzer
+              en: − shorter
+            laenger:
+              de: länger +
+              en: longer +
+            zweigDazu:
+              de: Zweig dazu
+              en: Add a branch
+            zweigWeg:
+              de: Zweig weg
+              en: Remove branch
+            zweigOrt:
+              de: an C{n}
+              en: at C{n}
+            gruppe:
+              de: Gruppe am Kettenende
+              en: Group at the chain end
+            gruppeKeine:
+              de: keine (Alkan)
+              en: none (alkane)
+            gruppeOh:
+              de: -OH (Alkohol)
+              en: -OH (alcohol)
+            gruppeCho:
+              de: -CHO (Aldehyd)
+              en: -CHO (aldehyde)
+            gruppeCooh:
+              de: -COOH (Säure)
+              en: -COOH (acid)
+            zurueck:
+              de: Zurücksetzen
+              en: Reset
+            marke:
+              de: Formel
+              en: Formula
+            markeFormel:
+              de: Formel
+              en: Formula
+            markeStoff:
+              de: Stoff
+              en: Substance
+            summenformel:
+              de: Summenformel
+              en: Molecular formula
+            leiterTitel:
+              de: Siedetemperatur
+              en: Boiling temperature
+            leiterAchse:
+              de: Anzahl der C-Atome
+              en: Number of C atoms
+            siedeEinheit:
+              de: °C
+              en: °C
+            wasserGut:
+              de: gut
+              en: good
+            wasserMaessig:
+              de: mäßig
+              en: moderate
+            wasserKaum:
+              de: kaum
+              en: poor
+            status:
+              de: "{name}: {formel}"
+              en: "{name}: {formel}"
+        nojs:
+          de: "Leiter der Siedetemperaturen in °C: Methan −162, Ethan −89, Propan −42, Butan −1, Pentan 36, Hexan 69,
+            Heptan 98, Octan 126, Nonan 151, Decan 174."
+          en:
+            "Ladder of boiling temperatures in °C: methane −162, ethane −89, propane −42, butane −1, pentane 36, hexane
+            69, heptane 98, octane 126, nonane 151, decane 174."
+  - type: section
+    id: merke
+    title:
+      de: Merke
+      en: Remember
+    blocks:
+      - type: text
+        text:
+          de: "Beim Sieden trennen sich ganze Moleküle voneinander. Die Bindungen **im** Molekül bleiben.
+
+
+            Alkan-Moleküle ziehen sich nur schwach an. Je länger die Kette, desto größer die Fläche, an der sich zwei
+            Moleküle berühren. Dann ist die Anziehung stärker und die Siedetemperatur höher.
+
+
+            Ein verzweigtes Molekül ist kompakter als sein gerades Isomer. Es berührt andere weniger und siedet tiefer:
+            Pentan bei 36 °C, 2,2-Dimethylpropan bei 9 °C. Genauso bei den Feuerzeuggasen: Butan siedet bei −1 °C, Isobutan
+            (2-Methylpropan) schon bei −12 °C."
+          en: "When a liquid boils, whole molecules separate. The bonds **inside** the molecule stay.
+
+
+            Alkane molecules attract each other only weakly. The longer the chain, the larger the area where two molecules
+            touch. Then the attraction is stronger and the boiling temperature higher.
+
+
+            A branched molecule is more compact than its straight isomer. It touches others less and boils lower: pentane at 36 °C, 2,2-dimethylpropane at 9 °C. The same with the lighter gases: butane boils at −1 °C, isobutane
+            (2-methylpropane) already at −12 °C."
+      - type: definition
+        term:
+          de: Van-der-Waals-Kräfte
+          en: Van der Waals forces
+        explanation:
+          de: Schwache Anziehung zwischen Molekülen. Sie wächst mit der Fläche, an der sich die Moleküle berühren.
+          en: Weak attraction between molecules. It grows with the area where the molecules touch.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: sieden-ordnen
+        text:
+          de: Ordne nach der Siedetemperatur, die niedrigste zuerst.
+          en: Order by boiling temperature, lowest first.
+        items:
+          - de: Isomer von Pentan mit zwei Zweigen
+            en: isomer of pentane with two branches
+          - de: Isomer von Pentan mit einem Zweig
+            en: isomer of pentane with one branch
+          - de: Pentan
+            en: Pentane
+          - de: Hexan
+            en: Hexane
+        explanation:
+          de: Bei gleicher Summenformel siedet das stärker verzweigte Molekül tiefer. Hexan hat die längste Kette.
+          en: With the same formula the more branched molecule boils lower. Hexane has the longest chain.
+        hint:
+          de: Vergleiche zuerst die Zahl der C-Atome, dann die Verzweigung.
+          en: First compare the number of C atoms, then the branching.
+      - type: generated
+        id: kalt-fluessig
+        given:
+          k:
+            pick: 1
+            from:
+              data: kalt
+        task:
+          text:
+            de: Es sind {{k.t}} °C. Welches ist das kürzeste unverzweigte Alkan, das noch nicht siedet? Nutze die Leiter.
+            en: It is {{k.t}} °C. Which is the shortest unbranched alkane that does not yet boil? Use the ladder.
+        answer:
+          value: k.name
+          compare:
+            choice:
+              - de: Methan
+                en: Methane
+              - de: Ethan
+                en: Ethane
+              - de: Propan
+                en: Propane
+              - de: Butan
+                en: Butane
+              - de: Pentan
+                en: Pentane
+              - de: Hexan
+                en: Hexane
+              - de: Heptan
+                en: Heptane
+              - de: Octan
+                en: Octane
+              - de: Nonan
+                en: Nonane
+              - de: Decan
+                en: Decane
+        mistakes:
+          - value: k.davor
+            message:
+              de: "Dieses Alkan siedet bei der Temperatur schon. Vergleiche seinen Wert auf der Leiter mit ihr, auch das Minuszeichen."
+              en: "This alkane already boils at that temperature. Compare its value on the ladder with it, including the minus sign."
+        hint:
+          de: Suche den ersten Punkt, dessen Wert über der Temperatur liegt.
+          en: Find the first dot whose value is above the temperature.
+      - type: ordering
+        id: reihenfolge-neu
+        text:
+          de: Vier Alkane in Kurzschreibweise. Ordne nach der Siedetemperatur, die niedrigste zuerst.
+          en: Four alkanes in short notation. Order by boiling temperature, lowest first.
+        items:
+          - de: CH₃–C(CH₃)₂–CH₂–CH₃
+            en: CH₃–C(CH₃)₂–CH₂–CH₃
+          - de: CH₃–CH(CH₃)–CH₂–CH₂–CH₃
+            en: CH₃–CH(CH₃)–CH₂–CH₂–CH₃
+          - de: CH₃–(CH₂)₄–CH₃
+            en: CH₃–(CH₂)₄–CH₃
+          - de: CH₃–(CH₂)₆–CH₃
+            en: CH₃–(CH₂)₆–CH₃
+        explanation:
+          de: "Die ersten drei haben je sechs C-Atome: Je mehr Zweige, desto tiefer. Die vierte Kette hat acht C-Atome
+            und siedet am höchsten."
+          en: "The first three have six C atoms each: the more branches, the lower. The fourth chain has eight C atoms
+            and boils highest."
+        hint:
+          de: Zähle zuerst alle C-Atome jeder Formel. Vergleiche bei gleicher Zahl, wie verzweigt die Moleküle sind.
+          en: First count all C atoms of each formula. For equal numbers compare how branched the molecules are.
+      - type: single-choice
+        id: sieden-bindung
+        text:
+          de: Ein Gemisch aus Pentan und Decan wird sanft erwärmt. Zuerst verdampft vor allem Pentan. Warum?
+          en: A mixture of pentane and decane is gently heated. Mainly pentane evaporates first. Why?
+        options:
+          - text:
+              de: Im Decan sind die C–C-Bindungen fester und brechen erst später.
+              en: In decane the C–C bonds are stronger and only break later.
+            correct: false
+            info:
+              de: Zum Verdampfen muss keine Bindung im Molekül brechen.
+              en: No bond inside the molecule has to break for evaporation.
+          - text:
+              de: Pentan-Moleküle zerfallen beim Erwärmen leichter in kleine Gasteilchen.
+              en: Pentane molecules break up into small gas particles more easily on heating.
+            correct: false
+            info:
+              de: Dann entstünden andere Stoffe. Im Gas sind weiter ganze Moleküle.
+              en: Then other substances would form. The gas still holds whole molecules.
+          - text:
+              de: Pentan-Moleküle berühren sich auf kleinerer Fläche und trennen sich leichter.
+              en: Pentane molecules touch over a smaller area and separate more easily.
+            correct: true
+            info:
+              de: Die kürzere Kette zieht schwächer an.
+              en: The shorter chain attracts more weakly.
+          - text:
+              de: Decan-Moleküle werden beim Erwärmen größer und sinken deshalb nach unten.
+              en: Decane molecules grow on heating and therefore sink to the bottom.
+            correct: false
+            info:
+              de: Teilchen wachsen beim Erwärmen nicht.
+              en: Particles do not grow when heated.
+        explanation:
+          de: Die Moleküle bleiben ganz. Es trennen sich zuerst die, die sich am schwächsten anziehen.
+          en: The molecules stay whole. Those that attract each other least separate first.
+      - type: single-choice
+        id: winterflasche
+        text:
+          de: Im Zelt sind es −10 °C. Der Kocher mit Butan geht nicht, der mit Propan schon. Warum?
+          en: It is −10 °C in the tent. The butane stove fails, the propane stove works. Why?
+        options:
+          - text:
+              de: Butan ist bei dieser Kälte noch flüssig, es verdampft kaum.
+              en: At this temperature butane is still liquid and hardly evaporates.
+            correct: true
+            info:
+              de: −10 °C liegt unter der Siedetemperatur von Butan, aber über der von Propan.
+              en: −10 °C is below the boiling temperature of butane but above that of propane.
+          - text:
+              de: Butan ist bei dieser Kälte gefroren.
+              en: At this temperature butane has frozen.
+            correct: false
+            info:
+              de: "Die Leiter zeigt, wann ein Stoff siedet, nicht wann er gefriert. Schüttle die Kartusche in Gedanken: Was hörst du?"
+              en: "The ladder shows when a substance boils, not when it freezes. Imagine shaking the can: what do you hear?"
+          - text:
+              de: Propan hat die stärkere Anziehung zwischen den Molekülen.
+              en: Propane has the stronger attraction between its molecules.
+            correct: false
+            info:
+              de: Die kürzere Kette zieht schwächer an.
+              en: The shorter chain attracts more weakly.
+          - text:
+              de: Die Bindungen im Butan-Molekül sind bei Kälte zu fest.
+              en: The bonds inside the butane molecule are too strong in the cold.
+            correct: false
+            info:
+              de: Zum Verdampfen muss keine Bindung im Molekül brechen.
+              en: No bond inside the molecule has to break for evaporation.
+        explanation:
+          de: Nur was verdampft, strömt als Gas zum Brenner.
+          en: Only what evaporates flows to the burner as a gas.
+      - type: text
+        text:
+          de: "Als Nächstes: Was passiert, wenn eine Kette tausende C-Atome lang wird?"
+          en: "Next: what happens when a chain gets thousands of C atoms long?"

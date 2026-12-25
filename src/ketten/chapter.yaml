@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Ketten aus Kohlenstoff
+  en: Chains of carbon
+pages:
+  - das-brauchst-du
+  - alkane
+  - verzweigungen
+  - siedetemperatur
+  - kunststoffe
+  - kunststoffe-eigenschaften
+selfAssessment:
+  pages:
+    - exercises:
+        - /ketten/alkane/#name-kette
+        - /ketten/alkane/#h-atome
+        - /ketten/verzweigungen/#zweig-name
+    - exercises:
+        - /ketten/verzweigungen/#isomer-gerade
+        - /ketten/siedetemperatur/#reihenfolge-neu
+        - /ketten/siedetemperatur/#sieden-bindung
+    - exercises:
+        - /ketten/kunststoffe/#monomere-zaehlen
+        - /ketten/kunststoffe-eigenschaften/#bau-waehlen
+        - /ketten/kunststoffe-eigenschaften/#duroplast-grund

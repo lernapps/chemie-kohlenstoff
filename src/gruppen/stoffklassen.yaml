@@ -1,0 +1,477 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Stoffklassen erkennen
+  en: Recognising classes of substances
+description:
+  de: Alkanole, Alkanale und Alkansäuren an ihrer Gruppe unterscheiden.
+  en: Tell alkanols, alkanals and alkanoic acids apart by their group.
+competencies:
+  - funktionelle-gruppen-und-stoffklassen
+blocks:
+  - type: text
+    text:
+      de: >-
+        Essig steht in fast jeder Küche. Er enthält Essigsäure. Verwandte Stoffe fasst man zu Stoffklassen zusammen.
+        Zu welcher Stoffklasse gehört Essigsäure?
+
+
+        **Danach kannst du** an einer Formel die Stoffklasse eines Stoffs ablesen. Du kannst den Stoff auch
+        benennen.
+      en: >-
+        Almost every kitchen has vinegar. It contains acetic acid. Related substances are grouped into classes.
+        Which class does acetic acid belong to?
+
+
+        **Afterwards you can** read the class of a substance from its formula. You can also name the substance.
+  - type: section
+    id: versuch
+    title:
+      de: "Versuch: Essig auf Natron"
+      en: "Experiment: vinegar on baking soda"
+    blocks:
+      - type: text
+        text:
+          de: "Das kannst du zu Hause selbst tun: ein Glas, ein wenig Natron und Haushaltsessig. Nimm **keine Essig-Essenz**: Sie ist ätzend. Halte den Essig von deinen Augen fern."
+          en:
+            "You can try this at home: a glass, a little baking soda and household vinegar. Do **not** use vinegar essence: it is corrosive. Keep it away from
+            your eyes."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Was passiert, wenn Essig auf Natron kommt?"
+              en: "Guess first: what happens when vinegar is added to baking soda?"
+            optionen:
+              - de: Nichts Sichtbares
+                en: Nothing visible
+              - de: Es wird fest
+                en: It turns solid
+              - de: Es sprudelt
+                en: It fizzes
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
+          gefaess: becherglas
+          geraete: []
+          sicherheit: []
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit: {}
+          schritte:
+            - satz:
+                de: Im Glas liegt weißes Natron.
+                en: There is white baking soda in the glass.
+              inhalt:
+                feststoff: weiss
+              stand: {}
+            - satz:
+                de: "Essig kommt dazu: Es schäumt und sprudelt kräftig."
+                en: "Vinegar is added: it foams and fizzes strongly."
+              inhalt:
+                fluessig: 0.5
+                farbe: farblos
+                blasen: true
+              stand: {}
+            - satz:
+                de: Nach einer Weile ist das Sprudeln vorbei.
+                en: After a while the fizzing stops.
+              inhalt:
+                fluessig: 0.5
+                farbe: farblos
+              stand: {}
+          deutung:
+            de:
+              "So erklärst du es: Die Essigsäure reagiert mit dem Natron. Dabei entsteht das Gas Kohlenstoffdioxid. Verantwortlich
+              ist eine Gruppe im Säure-Molekül."
+            en:
+              "How you explain it: the acetic acid reacts with the baking soda. The gas carbon dioxide forms. A group in the
+              acid molecule is responsible."
+        nojs:
+          de: "Bild: Essig auf Natron sprudelt. So erklärst du es: Essigsäure reagiert mit Natron, dabei entsteht Kohlenstoffdioxid."
+          en:
+            "Picture: vinegar on baking soda fizzes. How you explain it: acetic acid reacts with baking soda, carbon dioxide
+            forms."
+  - type: section
+    id: modell
+    title:
+      de: "Modell: drei Gruppen"
+      en: "Model: three groups"
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Das siehst du:** die Kette mit einer Gruppe rechts. Ein Doppelstrich ist eine Doppelbindung zum O-Atom. **Das
+            bedienst du:** Wechsle zwischen -OH, -CHO und -COOH und ändere die Länge. Beachte: Das C-Atom in CHO und COOH zählt
+            zur Kette."
+          en:
+            "**What you see:** the chain with a group on the right. A double line is a double bond to the O atom. **What you do:** switch between -OH, -CHO and -COOH and change the length. Note: the C atom in CHO and COOH belongs to
+            the chain."
+      - type: vue-component
+        component: MolekuelBaukasten
+        props:
+          molekuele:
+            data: molekuele
+          start:
+            kette: 2
+            gruppe: oh
+            zweige: []
+          regler:
+            - kette
+            - gruppe
+          gruppen:
+            - oh
+            - cho
+            - cooh
+          maxKette: 6
+          ansichten:
+            - struktur
+            - summenformel
+          mitName: true
+          leiter: keine
+          ebene: formel
+          texte:
+            kette:
+              de: Kette
+              en: Chain
+            kuerzer:
+              de: − kürzer
+              en: − shorter
+            laenger:
+              de: länger +
+              en: longer +
+            zweigDazu:
+              de: Zweig dazu
+              en: Add a branch
+            zweigWeg:
+              de: Zweig weg
+              en: Remove branch
+            zweigOrt:
+              de: an C{n}
+              en: at C{n}
+            gruppe:
+              de: Gruppe am Kettenende
+              en: Group at the chain end
+            gruppeKeine:
+              de: keine (Alkan)
+              en: none (alkane)
+            gruppeOh:
+              de: -OH (Alkohol)
+              en: -OH (alcohol)
+            gruppeCho:
+              de: -CHO (Aldehyd)
+              en: -CHO (aldehyde)
+            gruppeCooh:
+              de: -COOH (Säure)
+              en: -COOH (acid)
+            zurueck:
+              de: Zurücksetzen
+              en: Reset
+            marke:
+              de: Formel
+              en: Formula
+            markeFormel:
+              de: Formel
+              en: Formula
+            markeStoff:
+              de: Stoff
+              en: Substance
+            summenformel:
+              de: Summenformel
+              en: Molecular formula
+            leiterTitel:
+              de: Siedetemperatur
+              en: Boiling temperature
+            leiterAchse:
+              de: Anzahl der C-Atome
+              en: Number of C atoms
+            siedeEinheit:
+              de: °C
+              en: °C
+            wasserGut:
+              de: gut
+              en: good
+            wasserMaessig:
+              de: mäßig
+              en: moderate
+            wasserKaum:
+              de: kaum
+              en: poor
+            status:
+              de: "{name}: {formel}"
+              en: "{name}: {formel}"
+        nojs:
+          de: "Baukasten: Bei zwei C-Atomen gibt es Ethanol (-OH), Ethanal (-CHO) und Ethansäure, also Essigsäure (-COOH)."
+          en:
+            "Building set: with two C atoms there are ethanol (-OH), ethanal (-CHO) and ethanoic acid, that is acetic acid
+            (-COOH)."
+  - type: section
+    id: merke
+    title:
+      de: Merke
+      en: Remember
+    blocks:
+      - type: definition
+        term:
+          de: Alkanal
+          en: Alkanal
+        explanation:
+          de: "Stoff, dessen Kette am Ende die Gruppe -CHO trägt. Man nennt ihn auch Aldehyd."
+          en: "A substance whose chain carries the group -CHO at the end. It is also called an aldehyde."
+      - type: definition
+        term:
+          de: Alkansäure
+          en: Alkanoic acid
+        explanation:
+          de: "Stoff, dessen Kette am Ende die Gruppe -COOH (Carboxygruppe) trägt. Man nennt ihn auch Carbonsäure."
+          en: "A substance whose chain carries the group -COOH (carboxy group) at the end. It is also called a carboxylic acid."
+      - type: table
+        caption:
+          de: Woran erkennst du die Stoffklasse?
+          en: How do you recognise the class?
+        header:
+          - de: Gruppe
+            en: Group
+          - de: Klasse
+            en: Class
+          - de: Endung
+            en: Ending
+        rows:
+          - - de: -OH
+              en: -OH
+            - de: Alkanol
+              en: Alkanol
+            - de: -ol
+              en: -ol
+          - - de: -CHO
+              en: -CHO
+            - de: Alkanal
+              en: Alkanal
+            - de: -al
+              en: -al
+          - - de: -COOH
+              en: -COOH
+            - de: Alkansäure
+              en: Alkanoic acid
+            - de: -säure
+              en: -oic acid
+      - type: text
+        text:
+          de: COOH ist **eine** Gruppe. Das OH darin macht den Stoff nicht zum Alkanol.
+          en: COOH is **one** group. The OH inside it does not make the substance an alkanol.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: beobachtung-sprudeln
+        text:
+          de: Ben gibt Zitronensaft auf Backpulver. Welche Sätze sind Beobachtungen?
+          en: Ben pours lemon juice on baking powder. Which sentences are observations?
+        options:
+          - text:
+              de: Es entsteht Kohlenstoffdioxid.
+              en: Carbon dioxide forms.
+            correct: false
+            info:
+              de: Welches Gas es ist, sieht man nicht.
+              en: You cannot see which gas it is.
+          - text:
+              de: Es bildet sich weißer Schaum.
+              en: White foam forms.
+            correct: true
+            info:
+              de: Das siehst du.
+              en: You can see that.
+          - text:
+              de: Die Säure-Moleküle geben Teilchen ab.
+              en: The acid molecules give off particles.
+            correct: false
+            info:
+              de: Das ist eine Deutung auf Teilchenebene.
+              en: That is an interpretation at the particle level.
+          - text:
+              de: Man hört es leise knistern.
+              en: You hear a quiet crackling.
+            correct: true
+            info:
+              de: Auch Hören ist Beobachten.
+              en: Hearing is observing too.
+        explanation:
+          de: Teilchen und Gasnamen sieht man nicht.
+          en: You cannot see particles or the names of gases.
+      - type: generated
+        id: klasse-erkennen
+        given:
+          r:
+            pick: 1
+            from:
+              data: klassen
+        task:
+          text:
+            de: Zu welcher Stoffklasse gehört {{r.f}}?
+            en: Which class does {{r.f}} belong to?
+        answer:
+          value: r.klasse
+          compare:
+            choice:
+              - de: Alkanal
+                en: Alkanal
+              - de: Alkan
+                en: Alkane
+              - de: Alkanol
+                en: Alkanol
+              - de: Alkansäure
+                en: Alkanoic acid
+        mistakes:
+          - value: r.falle
+            message:
+              de: "Lies die ganze Gruppe am Kettenende: Welche Atome gehören dazu?"
+              en: "Read the whole group at the chain end: which atoms belong to it?"
+        hint:
+          de: Schau auf das rechte Ende der Formel.
+          en: Look at the right end of the formula.
+      - type: matching
+        id: formel-klasse
+        text:
+          de: Ordne jeder Formel ihre Stoffklasse zu.
+          en: Match each formula with its class.
+        pairs:
+          - left:
+              de: Formel CH₃OH
+              en: formula CH₃OH
+            right:
+              de: Alkanol
+              en: alkanol
+          - left:
+              de: Formel HCHO
+              en: formula HCHO
+            right:
+              de: Alkanal
+              en: alkanal
+          - left:
+              de: Formel HCOOH
+              en: formula HCOOH
+            right:
+              de: Alkansäure
+              en: alkanoic acid
+          - left:
+              de: Formel CH₄
+              en: formula CH₄
+            right:
+              de: Alkan
+              en: alkane
+        explanation:
+          de: Auch bei nur einem C-Atom entscheidet die Gruppe.
+          en: Even with only one C atom the group decides.
+        hint:
+          de: "Suche in jeder Formel die Gruppe am Ende: -OH, -CHO, -COOH oder keine davon."
+          en: "In each formula look for the group at the end: -OH, -CHO, -COOH or none of them."
+      - type: single-choice
+        id: mia-saeure
+        text:
+          de: "Mia sagt: „HO–CH₂–CH₂–COOH hat zweimal OH, also zwei Alkoholgruppen.“ Was stimmt?"
+          en: "Mia says: “HO–CH₂–CH₂–COOH has OH twice, so two alcohol groups.” What is right?"
+        options:
+          - text:
+              de: Es sind zwei Alkoholgruppen, denn jedes OH zählt für sich allein.
+              en: There are two alcohol groups, because each OH counts on its own.
+            correct: false
+            info:
+              de: Schau bei jedem OH, was am selben C-Atom noch hängt.
+              en: For each OH look at what else sits on the same C atom.
+          - text:
+              de: Es ist keine Alkoholgruppe, denn eine Säure hat nur Säuregruppen.
+              en: There is no alcohol group, because an acid has only acid groups.
+            correct: false
+            info:
+              de: Ein Molekül kann mehrere verschiedene Gruppen tragen. Prüfe das linke Ende.
+              en: A molecule can carry several different groups. Check the left end.
+          - text:
+              de: Links sitzt eine Alkoholgruppe, rechts bildet das OH mit =O eine Säuregruppe.
+              en: On the left is an alcohol group; on the right the OH forms an acid group with =O.
+            correct: true
+            info:
+              de: Jede Gruppe wird als Ganzes gelesen.
+              en: Each group is read as a whole.
+          - text:
+              de: Links sitzt eine Alkoholgruppe, rechts wegen C=O eine Aldehydgruppe.
+              en: On the left is an alcohol group, on the right an aldehyde group because of C=O.
+            correct: false
+            info:
+              de: Beim Aldehyd steht an diesem C-Atom ein H, kein OH.
+              en: In an aldehyde this C atom carries an H, not an OH.
+        explanation:
+          de: "Die ganze Gruppe zählt: -COOH ist eine Carboxygruppe, das andere OH eine Alkoholgruppe."
+          en: "The whole group counts: -COOH is a carboxy group, the other OH an alcohol group."
+      - type: generated
+        id: gruppen-name
+        given:
+          r:
+            pick: 1
+            from:
+              data: gruppennamen
+        task:
+          text:
+            de: Wie heißt der Stoff {{r.f}}?
+            en: What is the substance {{r.f}} called?
+        answer:
+          value: r.name
+          compare:
+            choice:
+              - de: Propan-1-ol
+                en: Propan-1-ol
+              - de: Propanal
+                en: Propanal
+              - de: Propansäure
+                en: Propanoic acid
+              - de: Butan-1-ol
+                en: Butan-1-ol
+              - de: Butanal
+                en: Butanal
+              - de: Butansäure
+                en: Butanoic acid
+              - de: Pentan-1-ol
+                en: Pentan-1-ol
+              - de: Pentanal
+                en: Pentanal
+              - de: Pentansäure
+                en: Pentanoic acid
+              - de: Hexan-1-ol
+                en: Hexan-1-ol
+              - de: Hexanal
+                en: Hexanal
+              - de: Hexansäure
+                en: Hexanoic acid
+        mistakes:
+          - value: r.falle
+            message:
+              de: "Die Klasse stimmt, die Zahl der C-Atome nicht. Zähle alle, auch das C in der Gruppe."
+              en: "The class is right, the number of C atoms is not. Count all, including the C in the group."
+          - value: r.verwechselt
+            message:
+              de: "Die Zahl der C-Atome stimmt, die Gruppe nicht. Vergleiche das Kettenende mit der Tabelle."
+              en: "The number of C atoms is right, the group is not. Compare the chain end with the table."
+        hint:
+          de: Erst die Gruppe bestimmen, dann alle C-Atome zählen, auch das in der Gruppe.
+          en: First find the group, then count all C atoms, including the one in the group.
+      - type: text
+        text:
+          de: "Als Nächstes: Warum mischt sich Ethanol mit Wasser, ein langer Alkohol aber nicht?"
+          en: "Next: why does ethanol mix with water but a long alcohol does not?"

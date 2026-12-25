@@ -1,0 +1,507 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Verzweigte Alkane
+  en: Branched alkanes
+description:
+  de: "Gleiche Summenformel, anderer Stoff: Verzweigungen bauen und benennen."
+  en: "Same formula, different substance: build and name branched alkanes."
+competencies:
+  - kohlenwasserstoffe-alkane
+blocks:
+  - type: text
+    text:
+      de: >-
+        In einem Feuerzeug steckt oft das Gas Butan. Manchmal ist es stattdessen Isobutan. Beide sind Alkane. So
+        heißen bestimmte Stoffe aus Kohlenstoff und Wasserstoff. Was hat es mit den zwei Namen auf sich?
+
+
+        **Danach kannst du** verzweigte Alkane erkennen und benennen.
+      en: >-
+        A lighter often contains the gas butane. Sometimes it is isobutane instead. Both are alkanes. These are
+        certain substances made of carbon and hydrogen. Why are there two names?
+
+
+        **Afterwards you can** recognise and name branched alkanes.
+  - type: section
+    id: versuch
+    title:
+      de: "Versuch: Zwei Feuerzeuggase"
+      en: "Experiment: two gases from lighters"
+    blocks:
+      - type: text
+        text:
+          de: "Nur zeigen lassen: Beide Gase brennen sehr leicht (H220) und stehen unter Druck (H280). Keine Flamme
+            in der Nähe."
+          en: "Demonstration only: both gases catch fire very easily (H220) and are under pressure (H280). No flame
+            nearby."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Zwei Gase mit derselben Summenformel kommen in ein Bad von −5 °C. Was passiert?"
+              en: "Guess first: two gases with the same molecular formula go into a bath at −5 °C. What happens?"
+            optionen:
+              - de: Beide sieden
+                en: Both boil
+              - de: Nur eines siedet
+                en: Only one boils
+              - de: Keines siedet
+                en: Neither boils
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
+          gefaess: becherglas
+          geraete:
+            - thermometer
+          sicherheit:
+            - schutzbrille
+            - abzug
+            - ghs02
+            - ghs04
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            thermometer:
+              de: "Thermometer: {t} °C"
+              en: "Thermometer: {t} °C"
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+              abzug:
+                de: im Abzug
+                en: in a fume hood
+              ghs02:
+                de: "GHS02: entzündbar"
+                en: "GHS02: flammable"
+              ghs04:
+                de: "GHS04: Gas unter Druck"
+                en: "GHS04: gas under pressure"
+          schritte:
+            - satz:
+                de: Zwei Gase wurden im Kältebad bei −20 °C zu Flüssigkeiten abgekühlt, jedes in einem eigenen Reagenzglas.
+                en: Two gases have been cooled to liquids in a cooling bath at −20 °C, each in its own test tube.
+              inhalt:
+                fluessig: 0.7
+                farbe: farblos
+                glaeser:
+                  - name: { de: Gas A, en: gas A }
+                    fluessig: 0.5
+                  - name: { de: Gas B, en: gas B }
+                    fluessig: 0.5
+              stand:
+                thermometer: -20
+            - satz:
+                de: "Beide Gläser stehen jetzt in einem Bad von −5 °C: Im Glas mit Gas B steigen Blasen auf, es siedet. Gas A bleibt ruhig."
+                en: "Both tubes now stand in a bath at −5 °C: bubbles rise in the tube with gas B, it boils. Gas A stays calm."
+              inhalt:
+                fluessig: 0.7
+                farbe: farblos
+                glaeser:
+                  - name: { de: Gas A, en: gas A }
+                    fluessig: 0.5
+                  - name: { de: Gas B, en: gas B }
+                    fluessig: 0.5
+                    blasen: true
+              stand:
+                thermometer: -5
+            - satz:
+                de: Nach einer Weile ist von Gas B viel weniger Flüssigkeit übrig. Gas A steht noch gleich hoch.
+                en: After a while much less liquid is left of gas B. Gas A is still as high as before.
+              inhalt:
+                fluessig: 0.7
+                farbe: farblos
+                glaeser:
+                  - name: { de: Gas A, en: gas A }
+                    fluessig: 0.5
+                  - name: { de: Gas B, en: gas B }
+                    fluessig: 0.2
+                    blasen: true
+              stand:
+                thermometer: -5
+          deutung:
+            de:
+              "So erklärst du es: Gas A ist Butan, Gas B ist Isobutan (2-Methylpropan). Eine Untersuchung im Labor ergibt für beide C₄H₁₀. Trotzdem
+              sind es zwei Stoffe. Die Atome müssen also verschieden verbunden sein."
+            en:
+              "How you explain it: gas A is butane, gas B is isobutane (2-methylpropane). A laboratory test gives C₄H₁₀ for both. Still they
+              are two substances. So the atoms must be connected differently."
+        nojs:
+          de: "Bild: Zwei bei −20 °C verflüssigte Gase stehen in einem Bad von −5 °C. Gas A bleibt ruhig, Gas B siedet. So erklärst du es: A ist Butan, B ist Isobutan (2-Methylpropan). Beide haben die Summenformel C₄H₁₀, ihre Moleküle sind aber verschieden gebaut."
+          en: "Picture: two gases liquefied at −20 °C stand in a bath at −5 °C. Gas A stays calm, gas B boils. How you explain it: A is butane, B is isobutane (2-methylpropane). Both have the formula C₄H₁₀, but their molecules are built differently."
+  - type: section
+    id: modell
+    title:
+      de: "Modell: Zweige bauen"
+      en: "Model: building branches"
+    blocks:
+      - type: text
+        text:
+          de:
+            "Eine Kette kann wie ein Baum einen Seitenast haben. Der Ast hier ist eine CH₃-Gruppe, sie heißt **Methyl**.
+
+
+            **Das siehst du:** Die Zahlen an den C-Atomen zählen die längste Kette. **Das bedienst du:** Verlängere
+            auf vier, dann „an C2“. Lies Name und Summenformel. „Zweig weg“ nimmt den Ast wieder ab. Probiere dann zwei
+            Zweige."
+          en: "A chain can have a side branch, like a tree. The branch here is a CH₃ group, called **methyl**.
+
+
+            **What you see:** the numbers on the C atoms count the longest chain. **What you do:** make the chain
+            four long, then press “at C2”. Read the name and formula. “Remove branch” takes it off. Then try two branches."
+      - type: vue-component
+        component: MolekuelBaukasten
+        props:
+          molekuele:
+            data: molekuele
+          start:
+            kette: 3
+            gruppe: keine
+            zweige: []
+          regler:
+            - kette
+            - zweig
+          gruppen:
+            - keine
+          maxKette: 6
+          ansichten:
+            - struktur
+            - summenformel
+          mitName: true
+          leiter: keine
+          ebene: formel
+          texte:
+            kette:
+              de: Kette
+              en: Chain
+            kuerzer:
+              de: − kürzer
+              en: − shorter
+            laenger:
+              de: länger +
+              en: longer +
+            zweigDazu:
+              de: Zweig dazu
+              en: Add a branch
+            zweigWeg:
+              de: Zweig weg
+              en: Remove branch
+            zweigOrt:
+              de: an C{n}
+              en: at C{n}
+            gruppe:
+              de: Gruppe am Kettenende
+              en: Group at the chain end
+            gruppeKeine:
+              de: keine (Alkan)
+              en: none (alkane)
+            gruppeOh:
+              de: -OH (Alkohol)
+              en: -OH (alcohol)
+            gruppeCho:
+              de: -CHO (Aldehyd)
+              en: -CHO (aldehyde)
+            gruppeCooh:
+              de: -COOH (Säure)
+              en: -COOH (acid)
+            zurueck:
+              de: Zurücksetzen
+              en: Reset
+            marke:
+              de: Formel
+              en: Formula
+            markeFormel:
+              de: Formel
+              en: Formula
+            markeStoff:
+              de: Stoff
+              en: Substance
+            summenformel:
+              de: Summenformel
+              en: Molecular formula
+            leiterTitel:
+              de: Siedetemperatur
+              en: Boiling temperature
+            leiterAchse:
+              de: Anzahl der C-Atome
+              en: Number of C atoms
+            siedeEinheit:
+              de: °C
+              en: °C
+            wasserGut:
+              de: gut
+              en: good
+            wasserMaessig:
+              de: mäßig
+              en: moderate
+            wasserKaum:
+              de: kaum
+              en: poor
+            status:
+              de: "{name}: {formel}"
+              en: "{name}: {formel}"
+        nojs:
+          de: "Baukasten: Butan ist eine gerade Kette aus vier C-Atomen. 2-Methylpropan hat drei C-Atome in der Kette
+            und am mittleren eine CH₃-Gruppe. Beide haben die Summenformel C₄H₁₀."
+          en: "Building set: butane is a straight chain of four C atoms. 2-Methylpropane has three C atoms in the chain
+            and a CH₃ group on the middle one. Both have the formula C₄H₁₀."
+  - type: section
+    id: merke
+    title:
+      de: Merke
+      en: Remember
+    blocks:
+      - type: definition
+        term:
+          de: Isomere
+          en: Isomers
+        explanation:
+          de: Verschiedene Stoffe mit derselben Summenformel, deren Atome unterschiedlich verbunden sind.
+          en: Different substances with the same molecular formula whose atoms are connected differently.
+      - type: text
+        text:
+          de: "So benennst du:
+
+
+            1. Suche die **längste** C-Kette, auch um Ecken. Sie gibt den Stammnamen.
+
+            2. Nummeriere von dem Ende, an dem der Zweig die **kleinere** Zahl bekommt.
+
+            3. Schreibe Zahl und „Methyl“ davor, bei zwei Zweigen „Dimethyl“ mit beiden Zahlen.
+
+
+            In der Kurzschreibweise steht ein Zweig in Klammern hinter seinem C-Atom:
+
+
+            - CH₃–CH(CH₃)–CH₃: Am zweiten C-Atom hängt ein Zweig CH₃.
+
+            - CH₃–C(CH₃)₂–CH₃: (CH₃)₂ heißt **zwei** Zweige CH₃ am selben C-Atom.
+
+            - CH₃–CH(CH₂–CH₃)–CH₃: Der Zweig hat zwei C-Atome. Prüfe, ob die längste Kette durch ihn läuft.
+
+
+            **Beispiel:** CH₃–CH₂–CH₂–CH₂–CH(CH₃)–CH₃
+
+
+            1. Die längste Kette hat sechs C-Atome: Stammname Hexan.
+
+            2. Von rechts gezählt sitzt der Zweig an C2, von links an C5. Es gilt die kleinere Zahl.
+
+            3. Der Name ist 2-Methylhexan."
+          en: "How to name:
+
+
+            1. Find the **longest** C chain, also around corners. It gives the parent name.
+
+            2. Number from the end that gives the branch the **smaller** number.
+
+            3. Put number and “methyl” in front, with two branches “dimethyl” and both numbers.
+
+
+            In the short notation a branch is written in brackets after its C atom:
+
+
+            - CH₃–CH(CH₃)–CH₃: the second C atom carries one CH₃ branch.
+
+            - CH₃–C(CH₃)₂–CH₃: (CH₃)₂ means **two** CH₃ branches on the same C atom.
+
+            - CH₃–CH(CH₂–CH₃)–CH₃: the branch has two C atoms. Check whether the longest chain runs through it.
+
+
+            **Example:** CH₃–CH₂–CH₂–CH₂–CH(CH₃)–CH₃
+
+
+            1. The longest chain has six C atoms: parent name hexane.
+
+            2. Counted from the right the branch is on C2, from the left on C5. The smaller number counts.
+
+            3. The name is 2-methylhexane."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: generated
+        id: isomer-gerade
+        given:
+          c:
+            int:
+              - 4
+              - 8
+          i:
+            pick: 1
+            from:
+              data: isomere
+        where:
+          - i.c == c
+        task:
+          text:
+            de: Welches unverzweigte Alkan ist ein Isomer von {{i.name}}?
+            en: Which unbranched alkane is an isomer of {{i.name}}?
+        answer:
+          value: i.ziel
+          compare:
+            choice:
+              - de: Propan
+                en: Propane
+              - de: Butan
+                en: Butane
+              - de: Pentan
+                en: Pentane
+              - de: Hexan
+                en: Hexane
+              - de: Heptan
+                en: Heptane
+              - de: Octan
+                en: Octane
+              - de: Nonan
+                en: Nonane
+              - de: Decan
+                en: Decane
+        mistakes:
+          - value: i.stamm
+            message:
+              de: "Das ist nur die Stammkette. Die C-Atome der Methylgruppen gehören mit dazu."
+              en: "That is only the parent chain. The C atoms of the methyl groups count too."
+        hint:
+          de: "Zähle alle C-Atome: Stammkette und jede Methylgruppe."
+          en: "Count all C atoms: parent chain and every methyl group."
+        steps:
+          - de: Stammkette und Zweige zusammen sind {{c}} C-Atome. Gesucht ist die gerade Kette dieser Länge.
+            en: Parent chain and branches add up to {{c}} C atoms. You need the straight chain of that length.
+      - type: multiple-choice
+        id: isomere-hexan
+        text:
+          de: Welche Stoffe sind Isomere von Hexan?
+          en: Which substances are isomers of hexane?
+        options:
+          - text:
+              de: 2-Methylbutan
+              en: 2-Methylbutane
+            correct: false
+            info:
+              de: Vier C in der Kette und ein Methyl sind zusammen fünf.
+              en: Four C in the chain and one methyl make five.
+          - text:
+              de: 2,3-Dimethylbutan
+              en: 2,3-Dimethylbutane
+            correct: true
+            info:
+              de: Vier C und zwei Methylgruppen sind sechs.
+              en: Four C and two methyl groups make six.
+          - text:
+              de: 2,2-Dimethylpentan
+              en: 2,2-Dimethylpentane
+            correct: false
+            info:
+              de: Fünf C und zwei Methylgruppen sind sieben.
+              en: Five C and two methyl groups make seven.
+          - text:
+              de: 3-Methylpentan
+              en: 3-Methylpentane
+            correct: true
+            info:
+              de: Fünf C und eine Methylgruppe sind sechs.
+              en: Five C and one methyl group make six.
+        explanation:
+          de: Isomere haben dieselbe Zahl an C- und H-Atomen. Hexan ist C₆H₁₄.
+          en: Isomers have the same number of C and H atoms. Hexane is C₆H₁₄.
+      - type: generated
+        id: zweig-name
+        given:
+          v:
+            pick: 1
+            from:
+              data: verzweigt
+        task:
+          text:
+            de: "Wie heißt dieses Alkan? Suche zuerst die längste Kette.  \n**{{v.formel}}**"
+            en: "What is this alkane called? First find the longest chain.  \n**{{v.formel}}**"
+        answer:
+          value: v.name
+          compare:
+            choice:
+              - de: 2-Methylpropan
+                en: 2-Methylpropane
+              - de: 2-Methylbutan
+                en: 2-Methylbutane
+              - de: 2,2-Dimethylpropan
+                en: 2,2-Dimethylpropane
+              - de: 3-Methylpentan
+                en: 3-Methylpentane
+              - de: 2-Methylpentan
+                en: 2-Methylpentane
+              - de: 2,3-Dimethylbutan
+                en: 2,3-Dimethylbutane
+              - de: 2,2-Dimethylbutan
+                en: 2,2-Dimethylbutane
+              - de: 2,4-Dimethylpentan
+                en: 2,4-Dimethylpentane
+              - de: 3-Methylhexan
+                en: 3-Methylhexane
+              - de: 3,3-Dimethylpentan
+                en: 3,3-Dimethylpentane
+        mistakes:
+          - value: v.falle
+            message:
+              de: "Prüfe zwei Dinge: Wie lang ist die längste Kette, auch um die Ecke? Wie viele Zweige hängen wo?"
+              en: "Check two things: how long is the longest chain, also around corners? How many branches sit where?"
+        hint:
+          de: Eine Klammer kann zur längsten Kette gehören.
+          en: A bracket can belong to the longest chain.
+      - type: single-choice
+        id: nummer-falsch
+        text:
+          de: Jamie nennt CH₃–CH₂–CH₂–CH(CH₃)–CH₃ „4-Methylpentan“. Was stimmt nicht?
+          en: Jamie calls CH₃–CH₂–CH₂–CH(CH₃)–CH₃ “4-methylpentane”. What is wrong?
+        options:
+          - text:
+              de: Die Zählung beginnt am falschen Ende.
+              en: The counting starts at the wrong end.
+            correct: true
+            info:
+              de: Von rechts gezählt bekommt der Zweig die kleinere Zahl.
+              en: Counted from the right the branch gets the smaller number.
+          - text:
+              de: Die längste Kette hat sechs C-Atome.
+              en: The longest chain has six C atoms.
+            correct: false
+            info:
+              de: Das Methyl in der Klammer hängt seitlich und verlängert die Kette nicht.
+              en: The methyl in brackets hangs sideways and does not lengthen the chain.
+          - text:
+              de: Ein Zweig bekommt keine Zahl.
+              en: A branch gets no number.
+            correct: false
+            info:
+              de: Die Zahl sagt, an welchem C-Atom der Zweig sitzt.
+              en: The number tells which C atom carries the branch.
+          - text:
+              de: Der Stoff heißt wie die gerade Kette Hexan.
+              en: It is called hexane, like the straight chain.
+            correct: false
+            info:
+              de: Hexan ist ein Isomer mit unverzweigter Kette, also ein anderer Stoff.
+              en: Hexane is an isomer with an unbranched chain, so a different substance.
+        explanation:
+          de: Man wählt die Zählrichtung mit den kleinsten Zahlen.
+          en: You count in the direction that gives the smallest numbers.
+      - type: text
+        text:
+          de: "Als Nächstes: Warum siedet Butan anders als Isobutan?"
+          en: "Next: why does butane boil differently from isobutane?"

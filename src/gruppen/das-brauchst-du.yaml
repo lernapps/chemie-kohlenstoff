@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap: chemie/wechselwirkungen-zwischen-teilchen
+recapTitles:
+  chemie/wechselwirkungen-zwischen-teilchen:
+    de: Zwischenmolekulare Wechselwirkungen
+    en: Intermolecular forces
+blocks:
+  - type: text
+    text:
+      de: "**Zwischenmolekulare Wechselwirkungen**, hier zwei davon:
+
+
+        - **Dipol:** In einem Wasser-Molekül zieht das O-Atom die Elektronen stärker an als die H-Atome. Deshalb ist das O-Ende
+        etwas negativ, die H-Enden etwas positiv.
+
+        - **Wasserstoffbrücke:** Ein H-Atom, das an O gebunden ist, wird vom O-Atom eines Nachbar-Moleküls angezogen. Diese
+        Anziehung ist stärker als die Van-der-Waals-Kräfte, aber viel schwächer als eine Bindung im Molekül."
+      en: "**Intermolecular forces**, two of them here:
+
+
+        - **Dipole:** in a water molecule the O atom pulls the electrons more strongly than the H atoms do. So the O end is
+        slightly negative and the H ends slightly positive.
+
+        - **Hydrogen bond:** an H atom bonded to O is attracted by the O atom of a neighbouring molecule. This attraction
+        is stronger than van der Waals forces but much weaker than a bond inside a molecule."
+  - type: self-test
+    question:
+      de: Was ist eine Wasserstoffbrücke zwischen zwei Wasser-Molekülen?
+      en: What is a hydrogen bond between two water molecules?
+    options:
+      - text:
+          de: Eine Bindung in einem Molekül, zwischen O und H
+          en: A bond inside one molecule, between O and H
+        correct: false
+        info:
+          de: Das ist die Elektronenpaarbindung.
+          en: That is the covalent bond.
+      - text:
+          de: Eine Anziehung zwischen H des einen und O des anderen Moleküls
+          en: An attraction between H of one and O of the other molecule
+        correct: true
+        info:
+          de: Sie wirkt zwischen zwei Molekülen.
+          en: It acts between two molecules.
+      - text:
+          de: Eine Brücke aus H₂-Molekülen
+          en: A bridge of H₂ molecules
+        correct: false
+        info:
+          de: Dabei entsteht kein Wasserstoffgas.
+          en: No hydrogen gas is formed.
+  - type: self-test
+    question:
+      de: Welches Ende eines Wasser-Moleküls ist etwas negativ?
+      en: Which end of a water molecule is slightly negative?
+    options:
+      - text:
+          de: Die beiden H-Enden
+          en: Both H ends
+        correct: false
+        info:
+          de: Dort fehlt es etwas an Elektronen.
+          en: Electrons are slightly missing there.
+      - text:
+          de: Keines, es ist überall neutral
+          en: Neither, it is neutral everywhere
+        correct: false
+        info:
+          de: Im Ganzen ja, aber die Ladung ist ungleich verteilt.
+          en: Overall yes, but the charge is spread unevenly.
+      - text:
+          de: Das O-Ende
+          en: The O end
+        correct: true
+        info:
+          de: O zieht die Elektronen stärker an.
+          en: O pulls the electrons more strongly.

@@ -1,0 +1,598 @@
+# Moleküle des Steckbaukastens (MolekuelBaukasten). Ein Datensatz je Molekül; zweige = Methylgruppen am C-Atom der Hauptkette.
+# siede: Siedetemperatur in °C bei Normaldruck, ganze Zahl. wasser: Löslichkeit in Wasser bei etwa 20 bis 25 °C;
+# gut = mischbar oder ab 100 g/L, maessig = 1 bis unter 100 g/L, kaum = unter 1 g/L.
+# Quelle je Datensatz im Kommentar darüber, alle abgerufen am 2026-12-23:
+#   NIST <CAS>: NIST Chemistry WebBook, SRD 69, webbook.nist.gov, Phase change data, Tboil in K minus 273,15.
+#   WP <Artikel>: de.wikipedia.org, Infobox des Artikels, Feld "Löslichkeit".
+#   PubChem CID <Nr>: pubchem.ncbi.nlm.nih.gov, Feld "Boiling Point".
+# GESTIS wurde nicht ausgewertet (Datenblätter antworten mit 401).
+# siede: NIST 74-82-8; wasser: WP Methan
+- {
+    kette: 1,
+    gruppe: keine,
+    zweige: [],
+    name: { de: "Methan", en: "Methane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: -162,
+    wasser: kaum,
+  }
+# siede: NIST 74-84-0; wasser: WP Ethan
+- {
+    kette: 2,
+    gruppe: keine,
+    zweige: [],
+    name: { de: "Ethan", en: "Ethane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: -89,
+    wasser: kaum,
+  }
+# siede: NIST 74-98-6; wasser: WP Propan
+- {
+    kette: 3,
+    gruppe: keine,
+    zweige: [],
+    name: { de: "Propan", en: "Propane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: -42,
+    wasser: kaum,
+  }
+# siede: NIST 106-97-8 (-0,15); -1 nach WP Butan (-0,5), gerundet; wasser: WP Butan
+- {
+    kette: 4,
+    gruppe: keine,
+    zweige: [],
+    name: { de: "Butan", en: "Butane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: -1,
+    wasser: kaum,
+  }
+# siede: NIST 109-66-0; wasser: WP Pentan
+- {
+    kette: 5,
+    gruppe: keine,
+    zweige: [],
+    name: { de: "Pentan", en: "Pentane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 36,
+    wasser: kaum,
+  }
+# siede: NIST 110-54-3; wasser: WP Hexan
+- {
+    kette: 6,
+    gruppe: keine,
+    zweige: [],
+    name: { de: "Hexan", en: "Hexane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 69,
+    wasser: kaum,
+  }
+# siede: NIST 142-82-5; wasser: WP Heptan
+- {
+    kette: 7,
+    gruppe: keine,
+    zweige: [],
+    name: { de: "Heptan", en: "Heptane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 98,
+    wasser: kaum,
+  }
+# siede: NIST 111-65-9; wasser: WP Octan
+- {
+    kette: 8,
+    gruppe: keine,
+    zweige: [],
+    name: { de: "Octan", en: "Octane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 126,
+    wasser: kaum,
+  }
+# siede: NIST 111-84-2; wasser: WP Nonan
+- {
+    kette: 9,
+    gruppe: keine,
+    zweige: [],
+    name: { de: "Nonan", en: "Nonane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 151,
+    wasser: kaum,
+  }
+# siede: NIST 124-18-5; wasser: WP Decan
+- {
+    kette: 10,
+    gruppe: keine,
+    zweige: [],
+    name: { de: "Decan", en: "Decane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 174,
+    wasser: kaum,
+  }
+# siede: NIST 67-56-1; wasser: WP Methanol
+- {
+    kette: 1,
+    gruppe: oh,
+    zweige: [],
+    name: { de: "Methanol", en: "Methanol" },
+    stoffklasse: { de: "Alkohol (Alkanol)", en: "Alcohol (alkanol)" },
+    siede: 65,
+    wasser: gut,
+  }
+# siede: NIST 64-17-5; wasser: WP Ethanol
+- {
+    kette: 2,
+    gruppe: oh,
+    zweige: [],
+    name: { de: "Ethanol", en: "Ethanol" },
+    stoffklasse: { de: "Alkohol (Alkanol)", en: "Alcohol (alkanol)" },
+    siede: 78,
+    wasser: gut,
+  }
+# siede: NIST 71-23-8; wasser: WP 1-Propanol
+- {
+    kette: 3,
+    gruppe: oh,
+    zweige: [],
+    name: { de: "Propan-1-ol", en: "Propan-1-ol" },
+    stoffklasse: { de: "Alkohol (Alkanol)", en: "Alcohol (alkanol)" },
+    siede: 97,
+    wasser: gut,
+  }
+# siede: NIST 71-36-3; wasser: WP 1-Butanol
+- {
+    kette: 4,
+    gruppe: oh,
+    zweige: [],
+    name: { de: "Butan-1-ol", en: "Butan-1-ol" },
+    stoffklasse: { de: "Alkohol (Alkanol)", en: "Alcohol (alkanol)" },
+    siede: 117,
+    wasser: maessig,
+  }
+# siede: NIST 71-41-0; wasser: WP 1-Pentanol
+- {
+    kette: 5,
+    gruppe: oh,
+    zweige: [],
+    name: { de: "Pentan-1-ol", en: "Pentan-1-ol" },
+    stoffklasse: { de: "Alkohol (Alkanol)", en: "Alcohol (alkanol)" },
+    siede: 138,
+    wasser: maessig,
+  }
+# siede: NIST 111-27-3; wasser: WP 1-Hexanol
+- {
+    kette: 6,
+    gruppe: oh,
+    zweige: [],
+    name: { de: "Hexan-1-ol", en: "Hexan-1-ol" },
+    stoffklasse: { de: "Alkohol (Alkanol)", en: "Alcohol (alkanol)" },
+    siede: 157,
+    wasser: maessig,
+  }
+# siede: NIST 111-70-6; wasser: WP 1-Heptanol
+- {
+    kette: 7,
+    gruppe: oh,
+    zweige: [],
+    name: { de: "Heptan-1-ol", en: "Heptan-1-ol" },
+    stoffklasse: { de: "Alkohol (Alkanol)", en: "Alcohol (alkanol)" },
+    siede: 175,
+    wasser: maessig,
+  }
+# siede: NIST 111-87-5; wasser: WP 1-Octanol
+- {
+    kette: 8,
+    gruppe: oh,
+    zweige: [],
+    name: { de: "Octan-1-ol", en: "Octan-1-ol" },
+    stoffklasse: { de: "Alkohol (Alkanol)", en: "Alcohol (alkanol)" },
+    siede: 195,
+    wasser: kaum,
+  }
+# siede: NIST 143-08-8; wasser: WP 1-Nonanol
+- {
+    kette: 9,
+    gruppe: oh,
+    zweige: [],
+    name: { de: "Nonan-1-ol", en: "Nonan-1-ol" },
+    stoffklasse: { de: "Alkohol (Alkanol)", en: "Alcohol (alkanol)" },
+    siede: 212,
+    wasser: kaum,
+  }
+# siede: NIST 112-30-1; wasser: WP 1-Decanol
+- {
+    kette: 10,
+    gruppe: oh,
+    zweige: [],
+    name: { de: "Decan-1-ol", en: "Decan-1-ol" },
+    stoffklasse: { de: "Alkohol (Alkanol)", en: "Alcohol (alkanol)" },
+    siede: 232,
+    wasser: kaum,
+  }
+# siede: NIST 50-00-0; wasser: WP Formaldehyd
+- {
+    kette: 1,
+    gruppe: cho,
+    zweige: [],
+    name: { de: "Methanal (Formaldehyd)", en: "Methanal (formaldehyde)" },
+    stoffklasse: { de: "Aldehyd (Alkanal)", en: "Aldehyde (alkanal)" },
+    siede: -19,
+    wasser: gut,
+  }
+# siede: NIST 75-07-0; wasser: WP Acetaldehyd
+- {
+    kette: 2,
+    gruppe: cho,
+    zweige: [],
+    name: { de: "Ethanal (Acetaldehyd)", en: "Ethanal (acetaldehyde)" },
+    stoffklasse: { de: "Aldehyd (Alkanal)", en: "Aldehyde (alkanal)" },
+    siede: 21,
+    wasser: gut,
+  }
+# siede: NIST 123-38-6; wasser: WP Propionaldehyd
+- {
+    kette: 3,
+    gruppe: cho,
+    zweige: [],
+    name: { de: "Propanal", en: "Propanal" },
+    stoffklasse: { de: "Aldehyd (Alkanal)", en: "Aldehyde (alkanal)" },
+    siede: 49,
+    wasser: gut,
+  }
+# siede: NIST 123-72-8; wasser: WP Butanal
+- {
+    kette: 4,
+    gruppe: cho,
+    zweige: [],
+    name: { de: "Butanal", en: "Butanal" },
+    stoffklasse: { de: "Aldehyd (Alkanal)", en: "Aldehyde (alkanal)" },
+    siede: 75,
+    wasser: maessig,
+  }
+# siede: NIST 110-62-3; wasser: WP Pentanal
+- {
+    kette: 5,
+    gruppe: cho,
+    zweige: [],
+    name: { de: "Pentanal", en: "Pentanal" },
+    stoffklasse: { de: "Aldehyd (Alkanal)", en: "Aldehyde (alkanal)" },
+    siede: 103,
+    wasser: maessig,
+  }
+# siede: NIST 66-25-1; wasser: WP Hexanal
+- {
+    kette: 6,
+    gruppe: cho,
+    zweige: [],
+    name: { de: "Hexanal", en: "Hexanal" },
+    stoffklasse: { de: "Aldehyd (Alkanal)", en: "Aldehyde (alkanal)" },
+    siede: 129,
+    wasser: maessig,
+  }
+# siede: NIST 111-71-7; wasser: WP Heptanal
+- {
+    kette: 7,
+    gruppe: cho,
+    zweige: [],
+    name: { de: "Heptanal", en: "Heptanal" },
+    stoffklasse: { de: "Aldehyd (Alkanal)", en: "Aldehyde (alkanal)" },
+    siede: 154,
+    wasser: maessig,
+  }
+# siede: NIST 124-13-0 (Einzelwerte, um bis zu 6 K verschieden); wasser: WP Octanal
+- {
+    kette: 8,
+    gruppe: cho,
+    zweige: [],
+    name: { de: "Octanal", en: "Octanal" },
+    stoffklasse: { de: "Aldehyd (Alkanal)", en: "Aldehyde (alkanal)" },
+    siede: 171,
+    wasser: kaum,
+  }
+# siede: NIST 124-19-6 (Einzelwerte, um bis zu 6 K verschieden); wasser: WP Nonanal
+- {
+    kette: 9,
+    gruppe: cho,
+    zweige: [],
+    name: { de: "Nonanal", en: "Nonanal" },
+    stoffklasse: { de: "Aldehyd (Alkanal)", en: "Aldehyde (alkanal)" },
+    siede: 191,
+    wasser: kaum,
+  }
+# siede: NIST 112-31-2 (Einzelwerte, um bis zu 6 K verschieden); wasser: WP Decanal
+- {
+    kette: 10,
+    gruppe: cho,
+    zweige: [],
+    name: { de: "Decanal", en: "Decanal" },
+    stoffklasse: { de: "Aldehyd (Alkanal)", en: "Aldehyde (alkanal)" },
+    siede: 209,
+    wasser: kaum,
+  }
+# siede: NIST 64-18-6; wasser: WP Ameisensäure
+- {
+    kette: 1,
+    gruppe: cooh,
+    zweige: [],
+    name: { de: "Methansäure (Ameisensäure)", en: "Methanoic acid (formic acid)" },
+    stoffklasse: { de: "Carbonsäure (Alkansäure)", en: "Carboxylic acid (alkanoic acid)" },
+    siede: 101,
+    wasser: gut,
+  }
+# siede: NIST 64-19-7; wasser: WP Essigsäure
+- {
+    kette: 2,
+    gruppe: cooh,
+    zweige: [],
+    name: { de: "Ethansäure (Essigsäure)", en: "Ethanoic acid (acetic acid)" },
+    stoffklasse: { de: "Carbonsäure (Alkansäure)", en: "Carboxylic acid (alkanoic acid)" },
+    siede: 118,
+    wasser: gut,
+  }
+# siede: NIST 79-09-4; wasser: WP Propionsäure
+- {
+    kette: 3,
+    gruppe: cooh,
+    zweige: [],
+    name: { de: "Propansäure", en: "Propanoic acid" },
+    stoffklasse: { de: "Carbonsäure (Alkansäure)", en: "Carboxylic acid (alkanoic acid)" },
+    siede: 141,
+    wasser: gut,
+  }
+# siede: NIST 107-92-6; wasser: WP Buttersäure
+- {
+    kette: 4,
+    gruppe: cooh,
+    zweige: [],
+    name: { de: "Butansäure", en: "Butanoic acid" },
+    stoffklasse: { de: "Carbonsäure (Alkansäure)", en: "Carboxylic acid (alkanoic acid)" },
+    siede: 163,
+    wasser: gut,
+  }
+# siede: NIST 109-52-4; wasser: WP Valeriansäure
+- {
+    kette: 5,
+    gruppe: cooh,
+    zweige: [],
+    name: { de: "Pentansäure", en: "Pentanoic acid" },
+    stoffklasse: { de: "Carbonsäure (Alkansäure)", en: "Carboxylic acid (alkanoic acid)" },
+    siede: 186,
+    wasser: maessig,
+  }
+# siede: NIST 142-62-1; wasser: WP Capronsäure
+- {
+    kette: 6,
+    gruppe: cooh,
+    zweige: [],
+    name: { de: "Hexansäure", en: "Hexanoic acid" },
+    stoffklasse: { de: "Carbonsäure (Alkansäure)", en: "Carboxylic acid (alkanoic acid)" },
+    siede: 204,
+    wasser: maessig,
+  }
+# siede: NIST 111-14-8; wasser: WP Önanthsäure
+- {
+    kette: 7,
+    gruppe: cooh,
+    zweige: [],
+    name: { de: "Heptansäure", en: "Heptanoic acid" },
+    stoffklasse: { de: "Carbonsäure (Alkansäure)", en: "Carboxylic acid (alkanoic acid)" },
+    siede: 222,
+    wasser: maessig,
+  }
+# siede: NIST 124-07-2; wasser: WP Caprylsäure
+- {
+    kette: 8,
+    gruppe: cooh,
+    zweige: [],
+    name: { de: "Octansäure", en: "Octanoic acid" },
+    stoffklasse: { de: "Carbonsäure (Alkansäure)", en: "Carboxylic acid (alkanoic acid)" },
+    siede: 237,
+    wasser: kaum,
+  }
+# siede: NIST 112-05-0; wasser: WP Pelargonsäure
+- {
+    kette: 9,
+    gruppe: cooh,
+    zweige: [],
+    name: { de: "Nonansäure", en: "Nonanoic acid" },
+    stoffklasse: { de: "Carbonsäure (Alkansäure)", en: "Carboxylic acid (alkanoic acid)" },
+    siede: 253,
+    wasser: kaum,
+  }
+# siede: WP Caprinsäure (268-270; NIST-Mittel mit ±60 K unbrauchbar); wasser: WP Caprinsäure
+- {
+    kette: 10,
+    gruppe: cooh,
+    zweige: [],
+    name: { de: "Decansäure", en: "Decanoic acid" },
+    stoffklasse: { de: "Carbonsäure (Alkansäure)", en: "Carboxylic acid (alkanoic acid)" },
+    siede: 269,
+    wasser: kaum,
+  }
+# siede: PubChem CID 6360 (CRC Handbook: -11,7); wasser: WP Isobutan
+- {
+    kette: 3,
+    gruppe: keine,
+    zweige: [2],
+    name: { de: "2-Methylpropan", en: "2-Methylpropane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: -12,
+    wasser: kaum,
+  }
+# siede: NIST 463-82-1; wasser: WP Neopentan
+- {
+    kette: 3,
+    gruppe: keine,
+    zweige: [2, 2],
+    name: { de: "2,2-Dimethylpropan", en: "2,2-Dimethylpropane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 9,
+    wasser: kaum,
+  }
+# siede: NIST 78-78-4; wasser: WP Isopentan
+- {
+    kette: 4,
+    gruppe: keine,
+    zweige: [2],
+    name: { de: "2-Methylbutan", en: "2-Methylbutane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 28,
+    wasser: kaum,
+  }
+# siede: NIST 75-83-2; wasser: ungeprüft
+- {
+    kette: 4,
+    gruppe: keine,
+    zweige: [2, 2],
+    name: { de: "2,2-Dimethylbutan", en: "2,2-Dimethylbutane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 50,
+    wasser: kaum,
+  }
+# siede: NIST 79-29-8; wasser: ungeprüft
+- {
+    kette: 4,
+    gruppe: keine,
+    zweige: [2, 3],
+    name: { de: "2,3-Dimethylbutan", en: "2,3-Dimethylbutane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 58,
+    wasser: kaum,
+  }
+# siede: PubChem CID 7892 (CRC Handbook: 60,21); wasser: ungeprüft
+- {
+    kette: 5,
+    gruppe: keine,
+    zweige: [2],
+    name: { de: "2-Methylpentan", en: "2-Methylpentane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 60,
+    wasser: kaum,
+  }
+# siede: NIST 96-14-0; wasser: ungeprüft
+- {
+    kette: 5,
+    gruppe: keine,
+    zweige: [3],
+    name: { de: "3-Methylpentan", en: "3-Methylpentane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 63,
+    wasser: kaum,
+  }
+# siede: NIST 590-35-2; wasser: ungeprüft
+- {
+    kette: 5,
+    gruppe: keine,
+    zweige: [2, 2],
+    name: { de: "2,2-Dimethylpentan", en: "2,2-Dimethylpentane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 79,
+    wasser: kaum,
+  }
+# siede: NIST 565-59-3; wasser: ungeprüft
+- {
+    kette: 5,
+    gruppe: keine,
+    zweige: [2, 3],
+    name: { de: "2,3-Dimethylpentan", en: "2,3-Dimethylpentane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 90,
+    wasser: kaum,
+  }
+# siede: NIST 108-08-7; wasser: ungeprüft
+- {
+    kette: 5,
+    gruppe: keine,
+    zweige: [2, 4],
+    name: { de: "2,4-Dimethylpentan", en: "2,4-Dimethylpentane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 81,
+    wasser: kaum,
+  }
+# siede: NIST 562-49-2; wasser: ungeprüft
+- {
+    kette: 5,
+    gruppe: keine,
+    zweige: [3, 3],
+    name: { de: "3,3-Dimethylpentan", en: "3,3-Dimethylpentane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 86,
+    wasser: kaum,
+  }
+# siede: NIST 591-76-4; wasser: ungeprüft
+- {
+    kette: 6,
+    gruppe: keine,
+    zweige: [2],
+    name: { de: "2-Methylhexan", en: "2-Methylhexane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 90,
+    wasser: kaum,
+  }
+# siede: NIST 589-34-4; wasser: ungeprüft
+- {
+    kette: 6,
+    gruppe: keine,
+    zweige: [3],
+    name: { de: "3-Methylhexan", en: "3-Methylhexane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 92,
+    wasser: kaum,
+  }
+# siede: NIST 590-73-8; wasser: ungeprüft
+- {
+    kette: 6,
+    gruppe: keine,
+    zweige: [2, 2],
+    name: { de: "2,2-Dimethylhexan", en: "2,2-Dimethylhexane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 107,
+    wasser: kaum,
+  }
+# siede: NIST 584-94-1; wasser: ungeprüft
+- {
+    kette: 6,
+    gruppe: keine,
+    zweige: [2, 3],
+    name: { de: "2,3-Dimethylhexan", en: "2,3-Dimethylhexane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 116,
+    wasser: kaum,
+  }
+# siede: NIST 589-43-5; wasser: ungeprüft
+- {
+    kette: 6,
+    gruppe: keine,
+    zweige: [2, 4],
+    name: { de: "2,4-Dimethylhexan", en: "2,4-Dimethylhexane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 109,
+    wasser: kaum,
+  }
+# siede: NIST 592-13-2; wasser: ungeprüft
+- {
+    kette: 6,
+    gruppe: keine,
+    zweige: [2, 5],
+    name: { de: "2,5-Dimethylhexan", en: "2,5-Dimethylhexane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 109,
+    wasser: kaum,
+  }
+# siede: NIST 563-16-6; wasser: ungeprüft
+- {
+    kette: 6,
+    gruppe: keine,
+    zweige: [3, 3],
+    name: { de: "3,3-Dimethylhexan", en: "3,3-Dimethylhexane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 112,
+    wasser: kaum,
+  }
+# siede: NIST 583-48-2; wasser: ungeprüft
+- {
+    kette: 6,
+    gruppe: keine,
+    zweige: [3, 4],
+    name: { de: "3,4-Dimethylhexan", en: "3,4-Dimethylhexane" },
+    stoffklasse: { de: "Alkan", en: "Alkane" },
+    siede: 118,
+    wasser: kaum,
+  }

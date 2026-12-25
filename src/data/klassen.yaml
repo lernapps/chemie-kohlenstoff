@@ -1,0 +1,92 @@
+# Halbstrukturformeln CH3(CH2)mX und ihre Stoffklasse.
+- f: CH₃(CH₂)₂CH₃
+  klasse:
+    de: Alkan
+    en: Alkane
+  falle:
+    de: Alkanol
+    en: Alkanol
+- f: CH₃(CH₂)₂OH
+  klasse:
+    de: Alkanol
+    en: Alkanol
+  falle:
+    de: Alkan
+    en: Alkane
+- f: CH₃(CH₂)₂CHO
+  klasse:
+    de: Alkanal
+    en: Alkanal
+  falle:
+    de: Alkansäure
+    en: Alkanoic acid
+- f: CH₃(CH₂)₂COOH
+  klasse:
+    de: Alkansäure
+    en: Alkanoic acid
+  falle:
+    de: Alkanol
+    en: Alkanol
+- f: CH₃(CH₂)₄CH₃
+  klasse:
+    de: Alkan
+    en: Alkane
+  falle:
+    de: Alkanol
+    en: Alkanol
+- f: CH₃(CH₂)₄OH
+  klasse:
+    de: Alkanol
+    en: Alkanol
+  falle:
+    de: Alkan
+    en: Alkane
+- f: CH₃(CH₂)₄CHO
+  klasse:
+    de: Alkanal
+    en: Alkanal
+  falle:
+    de: Alkansäure
+    en: Alkanoic acid
+- f: CH₃(CH₂)₄COOH
+  klasse:
+    de: Alkansäure
+    en: Alkanoic acid
+  falle:
+    de: Alkanol
+    en: Alkanol
+- f: CH₃(CH₂)₆CH₃
+  klasse:
+    de: Alkan
+    en: Alkane
+  falle:
+    de: Alkanol
+    en: Alkanol
+- f: CH₃(CH₂)₆OH
+  klasse:
+    de: Alkanol
+    en: Alkanol
+  falle:
+    de: Alkan
+    en: Alkane
+- f: CH₃(CH₂)₆CHO
+  klasse:
+    de: Alkanal
+    en: Alkanal
+  falle:
+    de: Alkansäure
+    en: Alkanoic acid
+- f: CH₃(CH₂)₆COOH
+  klasse:
+    de: Alkansäure
+    en: Alkanoic acid
+  falle:
+    de: Alkanol
+    en: Alkanol
+- f: CH₃CH₂OH
+  klasse:
+    de: Alkanol
+    en: Alkanol
+  falle:
+    de: Alkan
+    en: Alkane

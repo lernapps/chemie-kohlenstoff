@@ -1,0 +1,471 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Weich, hart, elastisch
+  en: Soft, hard, elastic
+description:
+  de: Thermoplast, Duroplast und Elastomer am Bau der Ketten erkennen.
+  en: Tell thermoplastics, thermosets and elastomers apart by their chains.
+competencies:
+  - kunststoffe
+blocks:
+  - type: text
+    text:
+      de: >-
+        Flaschen, Reifen und Griffe landen irgendwann im Müll. In allen stecken Kunststoffe. Das sind Stoffe aus
+        sehr großen Molekülen. Was davon kann man einschmelzen?
+
+
+        **Danach kannst du** sagen, welcher Kunststoff sich einschmelzen lässt. Du weißt auch, wie die Moleküle in
+        einem Gegenstand gebaut sein müssen.
+      en: >-
+        Bottles, tyres and handles end up as waste sooner or later. They all contain plastics. These are substances
+        made of very large molecules. Which of them can be melted down?
+
+
+        **Afterwards you can** tell which plastic can be melted down. You also know how the molecules in an object
+        must be built.
+  - type: section
+    id: versuch
+    title:
+      de: "Versuch: Ein Gummi dehnen"
+      en: "Experiment: stretching a rubber band"
+    blocks:
+      - type: text
+        text:
+          de:
+            "Das kannst du zu Hause selbst tun: Nimm ein Haushaltsgummi. Zieh es nicht bis zum Reißen. Bei einer Latexallergie
+            fass es nicht an."
+          en: You can try this at home with a rubber band. Do not stretch it until it snaps. If you are allergic to
+            latex, do not touch it.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Du dehnst ein Gummi und lässt ein Ende langsam zurück. Wie ist es danach?"
+              en: "Guess first: you stretch a rubber band and slowly let one end back. What is it like afterwards?"
+            optionen:
+              - de: Länger als vorher
+                en: Longer than before
+              - de: Genauso lang wie vorher
+                en: As long as before
+              - de: Kürzer als vorher
+                en: Shorter than before
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
+          gefaess: keins
+          geraete: []
+          sicherheit: []
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit: {}
+          schritte:
+            - satz:
+                de: Ein Haushaltsgummi liegt entspannt da.
+                en: A rubber band lies relaxed.
+              inhalt:
+                gummi: 0.45
+              stand: {}
+            - satz:
+                de: "Du ziehst es vorsichtig auseinander: Es wird viel länger und dünner."
+                en: "You stretch it carefully: it gets much longer and thinner."
+              inhalt:
+                gummi: 1
+              stand: {}
+            - satz:
+                de: "Du lässt ein Ende langsam zurück: Es ist wieder so kurz wie vorher."
+                en: "You let one end go back slowly: it is as short as before."
+              inhalt:
+                gummi: 0.45
+              stand: {}
+          deutung:
+            de:
+              "So erklärst du es: Im Gummi liegen lange Ketten als Knäuel. Beim Ziehen strecken sie sich. Wenige Brücken
+              zwischen den Ketten verhindern, dass sie ganz aneinander vorbeigleiten. Danach knäulen sie sich wieder."
+            en: "How you explain it: in rubber long chains lie coiled. Pulling stretches them. A few bridges between
+              the chains stop them from sliding apart completely. Afterwards they coil up again."
+        nojs:
+          de: "Bild: Ein Haushaltsgummi wird gedehnt und zieht sich beim Loslassen wieder zusammen. So erklärst du es:
+            Die Ketten sind geknäult und an wenigen Stellen verbunden."
+          en:
+            "Picture: a rubber band is stretched and contracts when released. How you explain it: the chains are coiled
+            and joined at a few places."
+  - type: section
+    id: modell
+    title:
+      de: "Modell: drei Netze"
+      en: "Model: three networks"
+    blocks:
+      - type: text
+        text:
+          de: "Die drei Bilder zeigen Ausschnitte: Jede Wellenlinie ist eine lange Kette, jeder rote Strich eine Bindung
+            **zwischen** zwei Ketten, eine **Brücke**. Vergleiche, wie viele Brücken jedes Bild hat.
+
+
+            Ketten mit Brücken heißen **vernetzt**: **engmaschig** bei vielen Brücken, **weitmaschig** bei wenigen."
+          en: "The three pictures show sections: each wavy line is a long chain, each red stroke a bond **between**
+            two chains, a **bridge**. Compare how many bridges each picture has.
+
+
+            Chains with bridges are called **cross-linked**: **closely** with many bridges, **loosely** with few."
+      - type: figure
+        image:
+          de: images/ketten-netze-de.svg
+          en: images/ketten-netze-en.svg
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+        alt:
+          de:
+            "Drei Bilder: 1 drei Wellenketten ohne Verbindung; 2 drei Ketten mit zwei Brücken; 3 drei Ketten mit vielen
+            Brücken."
+          en: "Three pictures: 1 three wavy chains without connections; 2 three chains with two bridges; 3 three chains
+            with many bridges."
+        caption:
+          de: "**Teilchen:** dreimal Ketten, unterschiedlich oft verbunden."
+          en: "**Particles:** chains three times, joined more or less often."
+  - type: section
+    id: merke
+    title:
+      de: Merke
+      en: Remember
+    blocks:
+      - type: table
+        caption:
+          de: Welcher Bau passt zu welchem Verhalten?
+          en: Which structure gives which behaviour?
+        header:
+          - de: Kunststoff
+            en: Plastic
+          - de: Ketten
+            en: Chains
+          - de: beim Erhitzen
+            en: when heated
+        rows:
+          - - de: Thermoplast
+              en: Thermoplastic
+            - de: ohne Brücken
+              en: no bridges
+            - de: wird weich, neu formbar
+              en: softens, can be reshaped
+          - - de: Elastomer
+              en: Elastomer
+            - de: wenige Brücken
+              en: few bridges
+            - de: schmilzt nicht
+              en: does not melt
+          - - de: Duroplast
+              en: Thermoset
+            - de: viele Brücken
+              en: many bridges
+            - de: bleibt hart
+              en: stays hard
+          - - de: Wachs (kein Kunststoff)
+              en: Wax (not a plastic)
+            - de: kurze Moleküle
+              en: short molecules
+            - de: schmilzt, dünnflüssig
+              en: melts, runs like water
+      - type: text
+        text:
+          de: Ein Thermoplast wird weich, weil nur die schwache Anziehung zwischen den Ketten zu überwinden ist. Brücken
+            sind echte Bindungen. Sie halten auch in der Wärme. Bei zu großer Hitze zersetzen sich Kunststoffe.
+          en: A thermoplastic softens because only the weak attraction between the chains has to be overcome. Bridges
+            are real bonds. They hold even when warm. With too much heat plastics decompose.
+      - type: definition
+        term:
+          de: Thermoplast
+          en: Thermoplastic
+        explanation:
+          de: Kunststoff, der beim Erwärmen weich wird und sich immer wieder formen lässt.
+          en: A plastic that softens when heated and can be shaped again and again.
+      - type: definition
+        term:
+          de: Duroplast
+          en: Thermoset
+        explanation:
+          de: Kunststoff aus engmaschig vernetzten Ketten, der beim Erhitzen nicht weich wird.
+          en: A plastic of closely cross-linked chains that does not soften when heated.
+      - type: definition
+        term:
+          de: Elastomer
+          en: Elastomer
+        explanation:
+          de: Elastischer Kunststoff aus weitmaschig vernetzten Ketten.
+          en: An elastic plastic of loosely cross-linked chains.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: netz-zuordnen
+        text:
+          de: Ordne den Bildern 1 bis 3 im Abschnitt „Modell“ zu, was der Stoff beim Erwärmen oder Ziehen tut.
+          en: Match pictures 1 to 3 in the “Model” section with what the substance does when heated or pulled.
+        pairs:
+          - left:
+              de: Bild 1
+              en: picture 1
+            right:
+              de: wird warm knetbar
+              en: can be kneaded when warm
+          - left:
+              de: Bild 2
+              en: picture 2
+            right:
+              de: federt nach dem Dehnen zurück
+              en: springs back after stretching
+          - left:
+              de: Bild 3
+              en: picture 3
+            right:
+              de: bleibt hart und lässt sich nicht neu formen
+              en: stays hard and cannot be reshaped
+        explanation:
+          de: Je mehr Brücken, desto weniger können die Ketten aneinander vorbei.
+          en: The more bridges, the less the chains can slide past each other.
+        hint:
+          de: Wie viele Brücken hat jedes Bild?
+          en: How many bridges does each picture have?
+      - type: generated
+        id: bau-waehlen
+        given:
+          g:
+            pick: 1
+            from:
+              data: gegenstaende
+        task:
+          text:
+            de: "{{g.satz}} Wie müssen die Moleküle gebaut sein?"
+            en: "{{g.satz}} How must the molecules be built?"
+        answer:
+          value: g.art
+          compare:
+            choice:
+              - de: lange Ketten ohne Brücken (Thermoplast)
+                en: long chains without bridges (thermoplastic)
+              - de: kurze Moleküle (Wachs)
+                en: short molecules (wax)
+              - de: engmaschig vernetzt (Duroplast)
+                en: closely cross-linked (thermoset)
+              - de: weitmaschig vernetzt (Elastomer)
+                en: loosely cross-linked (elastomer)
+        mistakes:
+          - value: g.falle
+            message:
+              de: "Prüfe die Anforderung noch einmal: Soll der Gegenstand beim Erwärmen weich werden, flüssig werden, federn oder fest bleiben?"
+              en: "Check the requirement again: should the object soften when heated, turn runny, spring back or stay firm?"
+        hint:
+          de: "Überlege zuerst: Soll etwas schmelzen, federn oder fest bleiben?"
+          en: "First ask: should it melt, spring back or stay firm?"
+      - type: multiple-choice
+        id: einschmelzen
+        text:
+          de: Ein Sortierhof will Teile durch Einschmelzen neu formen. Welche eignen sich?
+          en: A recycling yard wants to reshape parts by melting. Which are suitable?
+        options:
+          - text:
+              de: ein alter Lichtschalter, der auch bei Hitze seine Form behielt
+              en: an old light switch that kept its shape even when hot
+            correct: false
+            info:
+              de: "Formstabil bei Hitze: Die Ketten können nicht vorbeigleiten."
+              en: "Keeps its shape when hot: the chains cannot slide."
+          - text:
+              de: Folie aus Polyethen
+              en: film made of polyethene
+            correct: true
+            info:
+              de: Polyethen ist ein Thermoplast.
+              en: Polyethene is a thermoplastic.
+          - text:
+              de: ein alter Autoreifen
+              en: an old car tyre
+            correct: false
+            info:
+              de: "Gummi ist vernetzt: Er schmilzt nicht."
+              en: "Rubber is cross-linked: it does not melt."
+          - text:
+              de: ein Becher aus Polypropen
+              en: a polypropene cup
+            correct: true
+            info:
+              de: Polypropen ist ein Thermoplast.
+              en: Polypropene is a thermoplastic.
+        explanation:
+          de: Einschmelzen und neu formen geht nur bei Thermoplasten.
+          en: Melting down and reshaping only works with thermoplastics.
+      - type: single-choice
+        id: duroplast-grund
+        text:
+          de:
+            "Ali will den Duroplast-Griff einer Pfanne biegen wie ein Kunststoffrohr und sagt: „Ich muss nur noch stärker
+            erhitzen.“ Was passiert?"
+          en:
+            "Ali wants to bend the thermoset handle of a pan like a plastic pipe and says: “I just have to heat it more.”
+            What happens?"
+        options:
+          - text:
+              de: Die Brücken werden bei genug Wärme weich, und der Griff lässt sich biegen.
+              en: With enough heat the bridges soften and the handle can be bent.
+            correct: false
+            info:
+              de: Brücken sind keine schwache Anziehung.
+              en: Bridges are not a weak attraction.
+          - text:
+              de: Die Ketten gleiten ab einer höheren Temperatur so wie beim Rohr.
+              en: From a higher temperature the chains slide just as in the pipe.
+            correct: false
+            info:
+              de: Vergleiche Bild 1 mit Bild 3.
+              en: Compare picture 1 with picture 3.
+          - text:
+              de: "Bevor Ketten gleiten können, müssten Bindungen brechen: Der Griff zersetzt sich."
+              en: "Before chains could slide, bonds would have to break: the handle decomposes."
+            correct: true
+            info:
+              de: Die Brücken sind echte Bindungen.
+              en: The bridges are real bonds.
+          - text:
+              de: Die Atome werden größer und drücken die Brücken auseinander, bis er nachgibt.
+              en: The atoms grow and push the bridges apart until it gives way.
+            correct: false
+            info:
+              de: Teilchen wachsen beim Erwärmen nicht.
+              en: Particles do not grow when heated.
+        explanation:
+          de: Stärkeres Erhitzen zerstört einen Duroplast.
+          en: Heating more destroys a thermoset.
+      - type: single-choice
+        id: kapitel-zwei-proben
+        text:
+          de: "Probe X wird bei Hitze weich und lässt sich neu formen. Probe Y bleibt hart und verkohlt schließlich. Welche Erklärung passt zu beiden?"
+          en: "Sample X softens when hot and can be reshaped. Sample Y stays hard and finally chars. Which explanation fits both?"
+        options:
+          - text:
+              de: "X hat kurze Ketten mit starken Bindungen, Y lange Ketten mit schwachen Bindungen."
+              en: "X has short chains with strong bonds, Y long chains with weak bonds."
+            correct: false
+            info:
+              de: "Kurze Ketten ergäben dünnflüssiges Wachs."
+              en: "Short chains would give runny wax."
+          - text:
+              de: "X hat keine Brücken, bei Y halten viele Brücken die Ketten fest, bis Bindungen brechen."
+              en: "X has no bridges, in Y many bridges hold the chains until bonds break."
+            correct: true
+            info:
+              de: "Brücken sind echte Bindungen: Verkohlen heißt, der Stoff zersetzt sich."
+              en: "Bridges are real bonds: charring means the substance decomposes."
+          - text:
+              de: "Bei X schmelzen die Atome, bei Y sind die Atome hitzefest."
+              en: "In X the atoms melt, in Y the atoms resist heat."
+            correct: false
+            info:
+              de: "Atome schmelzen nicht. Schmelzen ist eine Eigenschaft des Stoffs."
+              en: "Atoms do not melt. Melting is a property of the substance."
+          - text:
+              de: "In X ist Luft zwischen den Ketten, in Y nicht."
+              en: "X has air between its chains, Y does not."
+            correct: false
+            info:
+              de: "Zwischen den Teilchen ist keine Luft, die etwas weich macht."
+              en: "There is no air between particles that makes anything soft."
+        explanation:
+          de: "Vom Verhalten schließt du auf den Bau."
+          en: "From the behaviour you infer the structure."
+      - type: single-choice
+        id: kapitel-neues-monomer
+        text:
+          de: "Aus Chlorethen CH₂=CHCl entsteht der Kunststoff PVC. Welches Kettenstück passt?"
+          en: "The plastic PVC forms from chloroethene CH₂=CHCl. Which piece of chain fits?"
+        options:
+          - text:
+              de: "–CH₂–CH₂–CH₂–CH₂– und das Chlor entweicht als Gas"
+              en: "–CH₂–CH₂–CH₂–CH₂– and the chlorine escapes as a gas"
+            correct: false
+            info:
+              de: "Bei der Polymerisation bleiben alle Atome im Polymer."
+              en: "In polymerisation all atoms stay in the polymer."
+          - text:
+              de: "–CH₂=CHCl–CH₂=CHCl–"
+              en: "–CH₂=CHCl–CH₂=CHCl–"
+            correct: false
+            info:
+              de: "Von der Doppelbindung muss eine Bindung zum Nachbarn gehen."
+              en: "One bond of the double bond has to go to the neighbour."
+          - text:
+              de: "–CH₂–CHCl–CH₂–CHCl–"
+              en: "–CH₂–CHCl–CH₂–CHCl–"
+            correct: true
+            info:
+              de: "Die Doppelbindung klappt auf, alle Atome bleiben."
+              en: "The double bond opens, all atoms stay."
+          - text:
+              de: "–CHCl–CHCl–CHCl–CHCl–"
+              en: "–CHCl–CHCl–CHCl–CHCl–"
+            correct: false
+            info:
+              de: "Dafür fehlen Chlor-Atome: Jedes Monomer bringt nur eines mit."
+              en: "There are not enough chlorine atoms: each monomer brings only one."
+        explanation:
+          de: "Du kennst das Muster von Ethen und Propen: Es gilt auch für ein neues Monomer."
+          en: "You know the pattern from ethene and propene: it holds for a new monomer too."
+      - type: multiple-choice
+        id: kapitel-neues-alkan
+        text:
+          de: "Knobeln zum ganzen Kapitel: Welche Sätze stimmen für CH₃–C(CH₃)₂–CH₂–CH₃?"
+          en: "A challenge on the whole chapter: which sentences are true for CH₃–C(CH₃)₂–CH₂–CH₃?"
+        options:
+          - text:
+              de: "Er ist ein Isomer von Hexan."
+              en: "It is an isomer of hexane."
+            correct: true
+            info:
+              de: "Zähle alle C-Atome: längste Kette und Zweige."
+              en: "Count all C atoms: longest chain and branches."
+          - text:
+              de: "Seine längste Kette hat sechs C-Atome."
+              en: "Its longest chain has six C atoms."
+            correct: false
+            info:
+              de: "Die CH₃ in Klammern hängen seitlich."
+              en: "The CH₃ in brackets hang sideways."
+          - text:
+              de: "Er siedet tiefer als Hexan."
+              en: "It boils lower than hexane."
+            correct: true
+            info:
+              de: "Kompakte Moleküle berühren sich weniger."
+              en: "Compact molecules touch each other less."
+          - text:
+              de: "Er siedet tiefer, weil seine C–C-Bindungen leichter brechen."
+              en: "It boils lower because its C–C bonds break more easily."
+            correct: false
+            info:
+              de: "Beim Sieden bricht keine Bindung im Molekül."
+              en: "No bond inside the molecule breaks on boiling."
+        explanation:
+          de: "Erst die Kette finden, dann zählen, dann über die Berührungsfläche nachdenken."
+          en: "First find the chain, then count, then think about the contact area."
+      - type: text
+        text:
+          de: "Das war Kapitel 1. Als Nächstes: Was ändert ein Sauerstoff-Atom am Kettenende?"
+          en: "That was chapter 1. Next: what does an oxygen atom at the chain end change?"

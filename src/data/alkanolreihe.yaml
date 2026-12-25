@@ -1,0 +1,161 @@
+# Schritte in der homologen Reihe der Alkanole (unverzweigt, Gruppe am Ende).
+- k: 2
+  start:
+    de: Methanol
+    en: methanol
+  ziel:
+    de: Propan-1-ol
+    en: Propan-1-ol
+  falle:
+    de: Ethanol
+    en: Ethanol
+- k: 4
+  start:
+    de: Methanol
+    en: methanol
+  ziel:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
+  falle:
+    de: Butan-1-ol
+    en: Butan-1-ol
+- k: 7
+  start:
+    de: Methanol
+    en: methanol
+  ziel:
+    de: Octan-1-ol
+    en: Octan-1-ol
+  falle:
+    de: Heptan-1-ol
+    en: Heptan-1-ol
+- k: 1
+  start:
+    de: Ethanol
+    en: ethanol
+  ziel:
+    de: Propan-1-ol
+    en: Propan-1-ol
+  falle:
+    de: Ethanol
+    en: Ethanol
+- k: 3
+  start:
+    de: Ethanol
+    en: ethanol
+  ziel:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
+  falle:
+    de: Butan-1-ol
+    en: Butan-1-ol
+- k: 5
+  start:
+    de: Ethanol
+    en: ethanol
+  ziel:
+    de: Heptan-1-ol
+    en: Heptan-1-ol
+  falle:
+    de: Hexan-1-ol
+    en: Hexan-1-ol
+- k: 2
+  start:
+    de: Propan-1-ol
+    en: propan-1-ol
+  ziel:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
+  falle:
+    de: Butan-1-ol
+    en: Butan-1-ol
+- k: 5
+  start:
+    de: Propan-1-ol
+    en: propan-1-ol
+  ziel:
+    de: Octan-1-ol
+    en: Octan-1-ol
+  falle:
+    de: Heptan-1-ol
+    en: Heptan-1-ol
+- k: 1
+  start:
+    de: Butan-1-ol
+    en: butan-1-ol
+  ziel:
+    de: Pentan-1-ol
+    en: Pentan-1-ol
+  falle:
+    de: Butan-1-ol
+    en: Butan-1-ol
+- k: 4
+  start:
+    de: Butan-1-ol
+    en: butan-1-ol
+  ziel:
+    de: Octan-1-ol
+    en: Octan-1-ol
+  falle:
+    de: Heptan-1-ol
+    en: Heptan-1-ol
+- k: 6
+  start:
+    de: Butan-1-ol
+    en: butan-1-ol
+  ziel:
+    de: Decan-1-ol
+    en: Decan-1-ol
+  falle:
+    de: Nonan-1-ol
+    en: Nonan-1-ol
+- k: 3
+  start:
+    de: Pentan-1-ol
+    en: pentan-1-ol
+  ziel:
+    de: Octan-1-ol
+    en: Octan-1-ol
+  falle:
+    de: Heptan-1-ol
+    en: Heptan-1-ol
+- k: 6
+  start:
+    de: Propan-1-ol
+    en: propan-1-ol
+  ziel:
+    de: Nonan-1-ol
+    en: Nonan-1-ol
+  falle:
+    de: Octan-1-ol
+    en: Octan-1-ol
+- k: 8
+  start:
+    de: Ethanol
+    en: ethanol
+  ziel:
+    de: Decan-1-ol
+    en: Decan-1-ol
+  falle:
+    de: Nonan-1-ol
+    en: Nonan-1-ol
+- k: 1
+  start:
+    de: Methanol
+    en: methanol
+  ziel:
+    de: Ethanol
+    en: Ethanol
+  falle:
+    de: Methanol
+    en: Methanol
+- k: 3
+  start:
+    de: Methanol
+    en: methanol
+  ziel:
+    de: Butan-1-ol
+    en: Butan-1-ol
+  falle:
+    de: Propan-1-ol
+    en: Propan-1-ol

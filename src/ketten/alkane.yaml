@@ -1,0 +1,729 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Alkane bauen und benennen
+  en: Building and naming alkanes
+description:
+  de: Alkane im Baukasten bauen, ihre Formeln finden und die homologe Reihe benennen.
+  en: Build alkanes, find their formulas and name the homologous series.
+competencies:
+  - kohlenwasserstoffe-alkane
+blocks:
+  - type: text
+    text:
+      de: >-
+        Stell dir vor, du untersuchst im Chemielabor Dinge aus dem Alltag. Heute sind es Erdgas, Feuerzeuggas und
+        Benzin. Darin stecken Alkane. Das sind Stoffe aus Kohlenstoff und Wasserstoff. Wie sind ihre Moleküle
+        gebaut?
+
+
+        **Danach kannst du** solche Moleküle bauen, benennen und ihre Formeln angeben. C steht für Kohlenstoff, H
+        für Wasserstoff. Ein C-Atom hat vier Bindungen, ein H-Atom eine.
+      en: >-
+        Imagine you examine everyday things in a chemistry lab. Today they are natural gas, lighter gas and petrol.
+        They contain alkanes. These are substances made of carbon and hydrogen. How are their molecules built?
+
+
+        **Afterwards you can** build and name such molecules and give their formulas. C stands for carbon, H for
+        hydrogen. A C atom has four bonds, an H atom has one.
+  - type: section
+    id: versuch
+    title:
+      de: "Versuch: Öl und Wasser"
+      en: "Experiment: oil and water"
+    blocks:
+      - type: text
+        text:
+          de: "Über jedem Bild steht, wovon es spricht: **Stoff** (was man sieht und anfasst), **Teilchen** (Atome,
+            Moleküle) oder **Formel** (Schreibweise).
+
+
+            Dickflüssiges Paraffinöl ist ein klares, farbloses Öl. Was passiert, wenn man es mit Wasser schüttelt?
+
+
+            **Beobachtung** ist, was du siehst, hörst oder riechst. Die **Deutung** erklärt es („So erklärst du es“).
+            Die **Dichte** sagt, wie schwer ein Stoff bei gleichem Volumen ist."
+          en: "Each picture says what it is about: **Substance** (what you can see and touch), **Particle** (atoms,
+            molecules) or **Formula** (the notation).
+
+
+            Thick (viscous) paraffin oil is a clear, colourless oil. What happens if you shake it with water?
+
+
+            An **observation** is what you see, hear or smell. The **interpretation** explains it (“How you explain it”).
+            **Density** says how heavy a substance is for the same volume."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          vermutung:
+            frage:
+              de: "Vermute zuerst: Was siehst du nach dem Schütteln und Warten?"
+              en: "Guess first: what will you see after shaking and waiting?"
+            optionen:
+              - de: Eine einzige Flüssigkeit
+                en: A single liquid
+              - de: Wieder zwei Schichten
+                en: Two layers again
+              - de: Das Öl ist verschwunden
+                en: The oil has disappeared
+            hinweis:
+              de: Gemerkt. Klick jetzt durch den Versuch und vergleiche mit deiner Vermutung.
+              en: Noted. Now step through the experiment and compare it with your guess.
+          gefaess: reagenzglas
+          geraete: []
+          sicherheit:
+            - schutzbrille
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+            stopfen:
+              de: Mit Stopfen verschlossen
+              en: Closed with a stopper
+            unten:
+              de: Wasser
+              en: water
+            obenName:
+              de: Öl
+              en: oil
+          schritte:
+            - satz:
+                de: Im Reagenzglas ist Wasser.
+                en: There is water in the test tube.
+              inhalt:
+                fluessig: 0.4
+                farbe: wasser
+              stand: {}
+            - satz:
+                de: Paraffinöl kommt dazu. Es bleibt oben. Du siehst zwei Schichten mit einer Grenze.
+                en: Paraffin oil is added. It stays on top. You see two layers with a boundary.
+              inhalt:
+                fluessig: 0.4
+                farbe: wasser
+                oben: 0.3
+                obenFarbe: farblos
+              stand: {}
+            - satz:
+                de: Das Glas wird mit einem Stopfen verschlossen und kräftig geschüttelt. Alles ist trüb.
+                en: The tube is closed with a stopper and shaken hard. Everything is cloudy.
+              inhalt:
+                fluessig: 0.7
+                farbe: wasser
+                trueb: true
+              stand:
+                stopfen: true
+            - satz:
+                de: Das Glas steht eine Weile still. Wieder siehst du zwei Schichten.
+                en: The tube stands still for a while. Again you see two layers.
+              inhalt:
+                fluessig: 0.4
+                farbe: wasser
+                oben: 0.3
+                obenFarbe: farblos
+              stand:
+                stopfen: true
+          deutung:
+            de: "So erklärst du es: Öl und Wasser mischen sich nicht. Das Öl hat die kleinere Dichte, deshalb liegt
+              es oben."
+            en: "How you explain it: oil and water do not mix. The oil has the lower density, so it floats on top."
+        nojs:
+          de: "Bild: In einem Reagenzglas ist Wasser, darauf Paraffinöl. Es entstehen zwei Schichten. Nach kräftigem
+            Schütteln ist alles trüb. Nach einer Weile Ruhe sind es wieder zwei Schichten, das Öl oben. So erklärst
+            du es: Öl und Wasser mischen sich nicht, das Öl hat die kleinere Dichte."
+          en:
+            "Picture: a test tube holds water with paraffin oil on top. There are two layers. After hard shaking everything
+            is cloudy. After standing there are two layers again, with the oil on top. How you explain it: oil and water
+            do not mix, and the oil has the lower density."
+      - type: text
+        text:
+          de: Paraffinöl ist ein Gemisch. Seine Moleküle bestehen nur aus C- und H-Atomen. Wie sind solche Moleküle
+            gebaut?
+          en: Paraffin oil is a mixture. Its molecules consist only of C and H atoms. How are such molecules built?
+      - type: definition
+        term:
+          de: Kohlenwasserstoff
+          en: Hydrocarbon
+        explanation:
+          de: Ein Stoff, dessen Moleküle nur aus Kohlenstoff- und Wasserstoff-Atomen bestehen.
+          en: A substance whose molecules consist only of carbon and hydrogen atoms.
+  - type: section
+    id: modell
+    title:
+      de: "Modell: der Baukasten"
+      en: "Model: the building set"
+    blocks:
+      - type: definition
+        term:
+          de: Alkan
+          en: Alkane
+        explanation:
+          de: Ein Kohlenwasserstoff, in dem alle Atome durch Einfachbindungen verbunden sind (ohne Ringe).
+          en: A hydrocarbon in which all atoms are joined by single bonds (without rings).
+      - type: text
+        text:
+          de: "Ein C-Atom kann an ein anderes C-Atom binden, so entsteht eine Kette. Jede Bindung, die nicht zu einem
+            C-Atom führt, besetzt ein H-Atom.
+
+
+            **Das siehst du:** Strukturformel (jeder Strich ist eine Bindung), Name und Summenformel (wie viele Atome
+            jeder Sorte). **Das bedienst du:** „länger +“ und „− kürzer“. Baue Methan, Ethan und Propan. Vergleiche
+            jedes Mal die Zahl der H-Atome."
+          en: "A C atom can bond to another C atom, which makes a chain. Every bond that does not lead to a C atom holds
+            an H atom.
+
+
+            **What you see:** structural formula (each line is a bond), name and molecular formula (how many atoms of
+            each kind). **What you do:** “longer +” and “− shorter”. Build methane, ethane and propane. Compare
+            the number of H atoms each time."
+      - type: vue-component
+        component: MolekuelBaukasten
+        props:
+          molekuele:
+            data: molekuele
+          start:
+            kette: 1
+            gruppe: keine
+            zweige: []
+          regler:
+            - kette
+          gruppen:
+            - keine
+          maxKette: 10
+          ansichten:
+            - struktur
+            - summenformel
+          mitName: true
+          leiter: keine
+          ebene: formel
+          texte:
+            kette:
+              de: Kette
+              en: Chain
+            kuerzer:
+              de: − kürzer
+              en: − shorter
+            laenger:
+              de: länger +
+              en: longer +
+            zweigDazu:
+              de: Zweig dazu
+              en: Add a branch
+            zweigWeg:
+              de: Zweig weg
+              en: Remove branch
+            zweigOrt:
+              de: an C{n}
+              en: at C{n}
+            gruppe:
+              de: Gruppe am Kettenende
+              en: Group at the chain end
+            gruppeKeine:
+              de: keine (Alkan)
+              en: none (alkane)
+            gruppeOh:
+              de: -OH (Alkohol)
+              en: -OH (alcohol)
+            gruppeCho:
+              de: -CHO (Aldehyd)
+              en: -CHO (aldehyde)
+            gruppeCooh:
+              de: -COOH (Säure)
+              en: -COOH (acid)
+            zurueck:
+              de: Zurücksetzen
+              en: Reset
+            marke:
+              de: Formel
+              en: Formula
+            markeFormel:
+              de: Formel
+              en: Formula
+            markeStoff:
+              de: Stoff
+              en: Substance
+            summenformel:
+              de: Summenformel
+              en: Molecular formula
+            leiterTitel:
+              de: Siedetemperatur
+              en: Boiling temperature
+            leiterAchse:
+              de: Anzahl der C-Atome
+              en: Number of C atoms
+            siedeEinheit:
+              de: °C
+              en: °C
+            wasserGut:
+              de: gut
+              en: good
+            wasserMaessig:
+              de: mäßig
+              en: moderate
+            wasserKaum:
+              de: kaum
+              en: poor
+            status:
+              de: "{name}: {formel}"
+              en: "{name}: {formel}"
+        nojs:
+          de: "Baukasten: Bei Methan (CH₄) hängen vier H-Atome an einem C-Atom. Ethan (C₂H₆) hat zwei C-Atome mit je
+            drei H-Atomen. Bei Propan (C₃H₈) hat das mittlere C-Atom nur zwei H-Atome. Jedes weitere C-Atom bringt zwei
+            H-Atome mit."
+          en: "Building set: in methane (CH₄) four H atoms are attached to one C atom. Ethane (C₂H₆) has two C atoms
+            with three H atoms each. In propane (C₃H₈) the middle C atom has only two H atoms. Each further C atom brings
+            two H atoms."
+      - type: text
+        text:
+          de:
+            In der Zeichnung darf eine Kette auch abknicken. Es bleibt derselbe Stoff, solange die Atome gleich verbunden
+            sind. Zähle deshalb entlang der Bindungen.
+          en: In a drawing a chain may also bend. It is still the same substance as long as the atoms are connected
+            in the same way. So count along the bonds.
+  - type: section
+    id: merke
+    title:
+      de: Merke
+      en: Remember
+    blocks:
+      - type: definition
+        term:
+          de: Homologe Reihe
+          en: Homologous series
+        explanation:
+          de: Stoffe, deren Moleküle sich von Glied zu Glied um dieselbe Gruppe unterscheiden, bei den Alkanen um CH₂.
+          en: Substances whose molecules differ from one member to the next by the same group, CH₂ for alkanes.
+      - type: text
+        text:
+          de: "Jedes C-Atom der Kette trägt zwei H-Atome, die beiden Enden je eines mehr. Deshalb gilt für $n$ C-Atome:"
+          en: "Every C atom of the chain carries two H atoms, each of the two ends one more. So for $n$ C atoms:"
+      - type: formula
+        formula: \text{C}_n\text{H}_{2n+2}
+      - type: text
+        text:
+          de: 'Der Name endet bei allen Alkanen auf **-an**. Ab fünf C-Atomen verrät der Wortstamm die Zahl (penta =
+            fünf, hexa = sechs). Kurz schreibt man eine Kette auch so: $\text{CH}_3(\text{CH}_2)_2\text{CH}_3$ ist Butan.
+            Die Klammer mit der 2 heißt: zweimal CH₂ hintereinander.'
+          en: 'The name of every alkane ends in **-ane**. From five C atoms on, the first part of the name tells the
+            number (penta = five, hexa = six). A chain can be written briefly: $\text{CH}_3(\text{CH}_2)_2\text{CH}_3$
+            is butane. The bracket with the 2 means: CH₂ twice in a row.'
+      - type: table
+        caption:
+          de: Wie heißen die ersten zehn Alkane?
+          en: What are the first ten alkanes called?
+        header:
+          - de: C-Atome
+            en: C atoms
+          - de: Name
+            en: Name
+          - de: Summenformel
+            en: Formula
+        rows:
+          - - de: "1"
+              en: "1"
+            - de: Methan
+              en: Methane
+            - de: CH₄
+              en: CH₄
+          - - de: "2"
+              en: "2"
+            - de: Ethan
+              en: Ethane
+            - de: C₂H₆
+              en: C₂H₆
+          - - de: "3"
+              en: "3"
+            - de: Propan
+              en: Propane
+            - de: C₃H₈
+              en: C₃H₈
+          - - de: "4"
+              en: "4"
+            - de: Butan
+              en: Butane
+            - de: C₄H₁₀
+              en: C₄H₁₀
+          - - de: "5"
+              en: "5"
+            - de: Pentan
+              en: Pentane
+            - de: C₅H₁₂
+              en: C₅H₁₂
+          - - de: "6"
+              en: "6"
+            - de: Hexan
+              en: Hexane
+            - de: C₆H₁₄
+              en: C₆H₁₄
+          - - de: "7"
+              en: "7"
+            - de: Heptan
+              en: Heptane
+            - de: C₇H₁₆
+              en: C₇H₁₆
+          - - de: "8"
+              en: "8"
+            - de: Octan
+              en: Octane
+            - de: C₈H₁₈
+              en: C₈H₁₈
+          - - de: "9"
+              en: "9"
+            - de: Nonan
+              en: Nonane
+            - de: C₉H₂₀
+              en: C₉H₂₀
+          - - de: "10"
+              en: "10"
+            - de: Decan
+              en: Decane
+            - de: C₁₀H₂₂
+              en: C₁₀H₂₂
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: beobachtung-oel
+        text:
+          de: Lea schüttelt Speiseöl mit Essig. Welche Sätze sind Beobachtungen?
+          en: Lea shakes cooking oil with vinegar. Which sentences are observations?
+        options:
+          - text:
+              de: Oben liegt die Flüssigkeit mit der kleineren Dichte.
+              en: The liquid with the lower density is on top.
+            correct: false
+            info:
+              de: Die Dichte sieht man nicht. Sie erklärt, was man sieht.
+              en: You cannot see density. It explains what you see.
+          - text:
+              de: Kleine gelbe Tropfen steigen langsam nach oben.
+              en: Small yellow drops slowly rise.
+            correct: true
+            info:
+              de: Das kannst du mit den Augen verfolgen.
+              en: You can follow this with your eyes.
+          - text:
+              de: Die Öl-Moleküle meiden die Wasser-Moleküle.
+              en: The oil molecules avoid the water molecules.
+            correct: false
+            info:
+              de: Moleküle sieht man nicht. Das ist eine Deutung.
+              en: You cannot see molecules. This is an interpretation.
+          - text:
+              de: Nach zehn Minuten ist die untere Schicht wieder klar.
+              en: After ten minutes the lower layer is clear again.
+            correct: true
+            info:
+              de: Klarheit nimmst du direkt wahr.
+              en: You notice directly that it is clear.
+        explanation:
+          de: Eine Beobachtung nennt, was die Sinne wahrnehmen. Dichte und Moleküle gehören zur Erklärung.
+          en: An observation names what the senses notice. Density and molecules belong to the explanation.
+      - type: generated
+        id: name-kette
+        given:
+          a:
+            pick: 1
+            from:
+              data: alkane
+        task:
+          text:
+            de: Wie heißt dieses Alkan? $\text{CH}_3(\text{CH}_2)_{{{a.k}}}\text{CH}_3$
+            en: What is this alkane called? $\text{CH}_3(\text{CH}_2)_{{{a.k}}}\text{CH}_3$
+        answer:
+          value: a.name
+          compare:
+            choice: &id001
+              - de: Methan
+                en: Methane
+              - de: Ethan
+                en: Ethane
+              - de: Propan
+                en: Propane
+              - de: Butan
+                en: Butane
+              - de: Pentan
+                en: Pentane
+              - de: Hexan
+                en: Hexane
+              - de: Heptan
+                en: Heptane
+              - de: Octan
+                en: Octane
+              - de: Nonan
+                en: Nonane
+              - de: Decan
+                en: Decane
+        mistakes:
+          - value: a.falle
+            message:
+              de: "Zähle alle C-Atome: die beiden CH₃ und jedes CH₂ dazwischen."
+              en: "Count all C atoms: both CH₃ and every CH₂ in between."
+        hint:
+          de: Zähle alle C-Atome, auch die beiden in den CH₃-Gruppen.
+          en: Count all C atoms, including the two in the CH₃ groups.
+      - type: generated
+        id: reihe
+        given:
+          r:
+            pick: 1
+            from:
+              data: reihe
+        task:
+          text:
+            de: Ein Molekül hat {{r.k}} CH₂-Gruppen mehr als ein {{r.start}}-Molekül. Beide Stoffe gehören zur homologen
+              Reihe der Alkane. Wie heißt der Stoff?
+            en: A molecule has {{r.k}} more CH₂ groups than a molecule of {{r.start}}. Both belong to the homologous
+              series of alkanes. What is it called?
+        answer:
+          value: r.ziel
+          compare:
+            choice: *id001
+        mistakes:
+          - value: r.falle
+            message:
+              de: "Zähle noch einmal: Jeder CH₂-Schritt verlängert die Kette um genau ein C-Atom."
+              en: "Count again: every CH₂ step lengthens the chain by exactly one C atom."
+        hint:
+          de: Jede CH₂-Gruppe bringt ein C-Atom mehr.
+          en: Each CH₂ group adds one C atom.
+      - type: single-choice
+        id: strukturformel-butan
+        text:
+          de: Welche Zeichnung ist eine richtige Strukturformel von Butan?
+          en: Which drawing is a correct structural formula of butane?
+        material:
+          - type: figure
+            image:
+              de: images/butan-zeichnungen-de.svg
+              en: images/butan-zeichnungen-en.svg
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC0-1.0
+            alt:
+              de: "Vier Zeichnungen mit je vier C-Atomen in einer Reihe. A: Die beiden äußeren C tragen je oben, unten und seitlich ein H; die beiden inneren je oben, unten und schräg ein H. B: Außen je drei H, innen je oben und unten ein H, und zwischen dem zweiten und dritten C steht ein H in der Kette. C: Außen je drei H, innen je oben und unten ein H. D: An jedem C nur oben und unten ein H."
+              en: "Four drawings, each with four C atoms in a row. A: the two outer C atoms carry an H above, below and to the side; the two inner ones an H above, below and at a slant. B: three H on each outer C, an H above and below on each inner one, and an H in the chain between the second and third C. C: three H on each outer C, an H above and below on each inner one. D: only an H above and below on every C."
+            caption:
+              de: "**Formel:** vier Zeichnungen, A bis D."
+              en: "**Formula:** four drawings, A to D."
+        options:
+          - text:
+              de: Zeichnung A
+              en: Drawing A
+            correct: false
+            info:
+              de: "Zähle bei den mittleren C-Atomen die Striche: Wie viele Bindungen hat ein C-Atom?"
+              en: "Count the lines at the middle C atoms: how many bonds does a C atom have?"
+          - text:
+              de: Zeichnung B
+              en: Drawing B
+            correct: false
+            info:
+              de: "Schau auf jedes H-Atom in der Kette: Mit wie vielen Atomen darf es verbunden sein?"
+              en: "Look at every H atom in the chain: to how many atoms may it be joined?"
+          - text:
+              de: Zeichnung C
+              en: Drawing C
+            correct: true
+            info:
+              de: "Jedes C-Atom hat vier Striche, jedes H-Atom einen."
+              en: "Every C atom has four lines, every H atom one."
+          - text:
+              de: Zeichnung D
+              en: Drawing D
+            correct: false
+            info:
+              de: "Zähle an den beiden Enden der Kette die Striche am C-Atom."
+              en: "Count the lines at the C atom at each end of the chain."
+        explanation:
+          de: "Prüfe eine Strukturformel Atom für Atom: Ein C-Atom hat vier Bindungen, ein H-Atom eine."
+          en: "Check a structural formula atom by atom: a C atom has four bonds, an H atom one."
+        hint:
+          de: Zähle die Striche an jedem einzelnen Atom.
+          en: Count the lines at every single atom.
+      - type: single-choice
+        id: geknickte-kette
+        text:
+          de: Wie heißt der Stoff mit dieser Strukturformel?
+          en: What is the substance with this structural formula called?
+        material:
+          - type: figure
+            image:
+              de: images/kette-geknickt-de.svg
+              en: images/kette-geknickt-en.svg
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC0-1.0
+            alt:
+              de: "Strukturformel: eine Kohlenstoffkette mit allen H-Atomen. Von links: CH₃, CH₂, CH₂, dann nach unten
+                CH₂, CH₂, dann nach rechts CH₃."
+              en:
+                "Structural formula: a carbon chain with all H atoms. From the left: CH₃, CH₂, CH₂, then downwards CH₂,
+                CH₂, then to the right CH₃."
+            caption:
+              de: "**Formel:** eine Kette, die nicht gerade gezeichnet ist."
+              en: "**Formula:** a chain that is not drawn in a straight line."
+        explanation:
+          de: Zählt man entlang der Bindungen, sind es sechs C-Atome ohne Abzweig. Der Knick ändert nichts daran.
+          en: Counting along the bonds gives six C atoms without any branch. The bend does not change that.
+        options:
+          - text:
+              de: Pentan
+              en: Pentane
+            correct: false
+            info:
+              de: Pentan hat fünf C-Atome. Zähle noch einmal jedes C in der Zeichnung.
+              en: Pentane has five C atoms. Count every C in the drawing again.
+          - text:
+              de: Hexan
+              en: Hexane
+            correct: true
+            info:
+              de: Alle C-Atome liegen in einer Kette, auch um die Ecken.
+              en: All C atoms lie in one chain, also around the corners.
+          - text:
+              de: Kein Alkan, weil die Kette Ecken hat
+              en: Not an alkane, because the chain has corners
+            correct: false
+            info:
+              de: Alle Bindungen sind Einfachbindungen. Die Ecken sind nur die Art der Zeichnung.
+              en: All bonds are single bonds. The corners are only the way it is drawn.
+          - text:
+              de: Propan
+              en: Propane
+            correct: false
+            info:
+              de: So heißt eine Kette mit drei C-Atomen. Höre nicht am ersten Knick auf zu zählen.
+              en: That is a chain with three C atoms. Do not stop counting at the first bend.
+      - type: generated
+        id: h-atome
+        given:
+          n:
+            int:
+              - 11
+              - 80
+        task:
+          text:
+            de: Ein Alkan hat {{n}} C-Atome. Wie viele H-Atome hat ein Molekül?
+            en: An alkane has {{n}} C atoms. How many H atoms does one molecule have?
+        answer:
+          value: 2 * n + 2
+          compare:
+            number:
+              format: integer
+        mistakes:
+          - value: 2 * n
+            message:
+              de: Du hast pro C-Atom zwei H gerechnet. Schau dir die beiden Enden der Kette an.
+              en: You counted two H per C atom. Look at the two ends of the chain.
+          - value: 4 * n
+            message:
+              de: "Nicht jede Bindung trägt ein H: Manche verbinden zwei C-Atome."
+              en: "Not every bond carries an H: some of them join two C atoms."
+          - value: n + 2
+            message:
+              de: Die C-Atome in der Mitte tragen mehr als ein H. Zähle sie im Baukasten.
+              en: The C atoms in the middle carry more than one H. Count them in the building set.
+        hint:
+          de: Zwei H an jedem C-Atom, dazu die Enden.
+          en: Two H on every C atom, plus the ends.
+        steps:
+          - de: '$2 \cdot {{n}}$ H-Atome an den {{n}} C-Atomen, dazu je eines an beiden Enden: $2 \cdot {{n}} + 2 = {{answer}}$.'
+            en: '$2 \cdot {{n}}$ H atoms on the {{n}} C atoms, plus one at each of the two ends: $2 \cdot {{n}} + 2 =
+              {{answer}}$.'
+      - type: single-choice
+        id: fehler-formel
+        text:
+          de: Sam rechnet für das Alkan mit 16 C-Atomen C₁₆H₃₂. Was hat Sam übersehen?
+          en: For the alkane with 16 C atoms Sam gets C₁₆H₃₂. What did Sam miss?
+        options:
+          - text:
+              de: Die C-Atome in der Mitte tragen je drei H-Atome.
+              en: The C atoms in the middle carry three H atoms each.
+            correct: false
+            info:
+              de: In der Mitte sind schon zwei Bindungen für C-Nachbarn belegt.
+              en: In the middle two bonds are already taken by C neighbours.
+          - text:
+              de: Ab elf C-Atomen gilt eine andere Regel.
+              en: From eleven C atoms on a different rule applies.
+            correct: false
+            info:
+              de: Die homologe Reihe geht mit derselben Gruppe CH₂ weiter.
+              en: The homologous series goes on with the same group CH₂.
+          - text:
+              de: Die beiden Atome am Ende der Kette tragen je ein H mehr.
+              en: The two atoms at the chain ends carry one H more each.
+            correct: true
+            info:
+              de: An einem Ende gibt es nur einen C-Nachbarn.
+              en: At an end there is only one C neighbour.
+          - text:
+              de: Jede Bindung zwischen zwei C-Atomen trägt noch ein H.
+              en: Every bond between two C atoms carries another H.
+            correct: false
+            info:
+              de: Ein H-Atom hat nur eine Bindung und sitzt an einem C-Atom.
+              en: An H atom has only one bond and sits on one C atom.
+        explanation:
+          de: Sam hat nur 2 · 16 gerechnet. Die Enden haben Platz für ein H mehr.
+          en: Sam only worked out 2 · 16. The ends have room for one more H.
+      - type: generated
+        id: c-atome
+        given:
+          h:
+            int:
+              - 24
+              - 164
+            step: 2
+        task:
+          text:
+            de: Ein Alkan hat {{h}} H-Atome im Molekül. Wie viele C-Atome hat es?
+            en: An alkane has {{h}} H atoms in its molecule. How many C atoms does it have?
+        answer:
+          value: (h - 2) / 2
+          compare:
+            number:
+              format: integer
+        mistakes:
+          - value: h / 2
+            message:
+              de: Du hast die beiden zusätzlichen H an den Enden nicht abgezogen.
+              en: You did not take away the two extra H atoms at the ends.
+          - value: (h + 2) / 2
+            message:
+              de: Die zwei H an den Enden kommen vor dem Teilen weg, nicht dazu.
+              en: The two H at the ends are taken away before dividing, not added.
+          - value: h - 2
+            message:
+              de: Jedes C-Atom trägt zwei H. Teile noch.
+              en: Every C atom carries two H. You still need to divide.
+        hint:
+          de: Rechne die Regel rückwärts.
+          en: Work the rule backwards.
+        steps:
+          - de: "Zieh die zwei H an den Enden ab: ${{h}} - 2$. Je C-Atom bleiben zwei H, also teilst du durch 2: {{answer}}."
+            en: "Take away the two H at the ends: ${{h}} - 2$. Two H remain per C atom, so divide by 2: {{answer}}."
+      - type: text
+        text:
+          de: "Als Nächstes: Was ändert sich, wenn die Kette sich verzweigt?"
+          en: "Next: what changes when a chain branches?"

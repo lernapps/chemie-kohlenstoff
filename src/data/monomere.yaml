@@ -1,0 +1,49 @@
+# Monomer, Polymer und Zahl der Atome einer Sorte je Monomer.
+- monomer: &id001
+    de: Ethen (C₂H₄)
+    en: ethene (C₂H₄)
+  kunststoff: &id002
+    de: Polyethen
+    en: polyethene
+  atom: C
+  pro: 2
+- monomer: *id001
+  kunststoff: *id002
+  atom: H
+  pro: 4
+- monomer: &id003
+    de: Propen (C₃H₆)
+    en: propene (C₃H₆)
+  kunststoff: &id004
+    de: Polypropen
+    en: polypropene
+  atom: C
+  pro: 3
+- monomer: *id003
+  kunststoff: *id004
+  atom: H
+  pro: 6
+- monomer: &id005
+    de: Buten (C₄H₈)
+    en: butene (C₄H₈)
+  kunststoff: &id006
+    de: Polybuten
+    en: polybutene
+  atom: C
+  pro: 4
+- monomer: *id005
+  kunststoff: *id006
+  atom: H
+  pro: 8
+- monomer: &id007
+    de: Styrol (C₈H₈)
+    en: styrene (C₈H₈)
+  kunststoff: &id008
+    de: Polystyrol
+    en: polystyrene
+  atom: C
+  pro: 8
+- monomer: *id007
+  kunststoff: *id008
+  atom: H
+  pro: 8

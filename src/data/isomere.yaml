@@ -1,0 +1,111 @@
+# Verzweigtes Alkan und das unverzweigte Alkan mit gleicher Summenformel.
+- name:
+    de: 2-Methylpropan
+    en: 2-methylpropane
+  ziel:
+    de: Butan
+    en: Butane
+  c: 4
+  stamm:
+    de: Propan
+    en: Propane
+- name:
+    de: 2-Methylbutan
+    en: 2-methylbutane
+  ziel:
+    de: Pentan
+    en: Pentane
+  c: 5
+  stamm:
+    de: Butan
+    en: Butane
+- name:
+    de: 2,2-Dimethylpropan
+    en: 2,2-dimethylpropane
+  ziel:
+    de: Pentan
+    en: Pentane
+  c: 5
+  stamm:
+    de: Propan
+    en: Propane
+- name:
+    de: 2-Methylpentan
+    en: 2-methylpentane
+  ziel:
+    de: Hexan
+    en: Hexane
+  c: 6
+  stamm:
+    de: Pentan
+    en: Pentane
+- name:
+    de: 2,3-Dimethylbutan
+    en: 2,3-dimethylbutane
+  ziel:
+    de: Hexan
+    en: Hexane
+  c: 6
+  stamm:
+    de: Butan
+    en: Butane
+- name:
+    de: 3-Methylpentan
+    en: 3-methylpentane
+  ziel:
+    de: Hexan
+    en: Hexane
+  c: 6
+  stamm:
+    de: Pentan
+    en: Pentane
+- name:
+    de: 3-Methylhexan
+    en: 3-methylhexane
+  ziel:
+    de: Heptan
+    en: Heptane
+  c: 7
+  stamm:
+    de: Hexan
+    en: Hexane
+- name:
+    de: 2,4-Dimethylpentan
+    en: 2,4-dimethylpentane
+  ziel:
+    de: Heptan
+    en: Heptane
+  c: 7
+  stamm:
+    de: Pentan
+    en: Pentane
+- name:
+    de: 2,5-Dimethylhexan
+    en: 2,5-dimethylhexane
+  ziel:
+    de: Octan
+    en: Octane
+  c: 8
+  stamm:
+    de: Hexan
+    en: Hexane
+- name:
+    de: 3,3-Dimethylhexan
+    en: 3,3-dimethylhexane
+  ziel:
+    de: Octan
+    en: Octane
+  c: 8
+  stamm:
+    de: Hexan
+    en: Hexane
+- name:
+    de: 2,3-Dimethylhexan
+    en: 2,3-dimethylhexane
+  ziel:
+    de: Octan
+    en: Octane
+  c: 8
+  stamm:
+    de: Hexan
+    en: Hexane
